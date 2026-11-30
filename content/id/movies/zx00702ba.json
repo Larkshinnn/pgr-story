@@ -1,0 +1,40 @@
+{
+  "id": "zx00702ba",
+  "lines": {
+    "5": "Ini tampaknya reruntuhan dari suatu peradaban.",
+    "6": "Harap maju dengan hati-hati. Perangkat penggali di sini bertenaga tinggi dan bisa memicu gempa kecil.",
+    "9": "Ada reruntuhan di depan.",
+    "10": "Kita harus melewatinya. Targetnya ada di suatu tempat jauh di dalam.",
+    "11": "Kalau kita bertemu Corrupted, aku dan Bianca yang akan menghadapinya. Struktur reruntuhan yang sudah lapuk mungkin tidak akan kuat menahan seluruh skuad kita.",
+    "14": "Aku tahu harus apa. Nggak perlu diingatkan.",
+    "21": "Kita nggak seakrab itu sampai kau boleh memanggilku begitu!",
+    "25": "Semuanya, ada sesuatu yang mendekat!",
+    "26": "Corrupted, lebih dari satu.",
+    "30": "Urgh—",
+    "36": "Meleset?",
+    "39": "Bukan, sasarannya bukan kita—",
+    "42": "Langit-langitnya runtuh! Komandan, awas!",
+    "46": "Makhluk itu mau mengubur kita hidup-hidup.",
+    "18.0": "Bukan itu maksudnya, Karen.",
+    "43.0": "(Menghindar ke samping.)"
+  },
+  "speakers": {},
+  "src": {
+    "5": "31fe13d9",
+    "6": "1365d364",
+    "9": "f2a379a4",
+    "10": "3a3f5acd",
+    "11": "a44e719a",
+    "14": "b43abf12",
+    "21": "3a9bf0cc",
+    "25": "094a510c",
+    "26": "8cc00361",
+    "30": "c8bae16f",
+    "36": "8f7889d2",
+    "39": "cbcda870",
+    "42": "906fbef6",
+    "46": "f8710f3f",
+    "18.0": "6680c38a",
+    "43.0": "cc3964af"
+  }
+}

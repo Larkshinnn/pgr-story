@@ -1,0 +1,36 @@
+{
+  "id": "zx00603ba",
+  "lines": {
+    "9": "Corrupted di sini makin kuat.",
+    "10": "Dan ada beberapa jenis baru juga...",
+    "13": "Bangunan di sisi ini rusak parah... Kelihatannya dulu pernah ada pertempuran besar di sini.",
+    "14": "Ini jejak perlawanan warga.",
+    "17": "Survei dan penyelidikan biar diurus bocah Strike Hawk itu. Kita bereskan dulu musuh di depan.",
+    "25": "Musuh ini...",
+    "26": "Kita tidak tahu apa yang bisa dilakukannya.",
+    "27": "Sebentar lagi kita akan tahu.",
+    "30": "Ini yang kutunggu-tunggu!",
+    "33": "Cuma itu caranya, kurasa... Liv.",
+    "36": "Segera. Memindai karakteristik Corrupted dan menjalankan perbandingan profil...",
+    "39": "Kalian ini terlalu suka bertarung frontal...",
+    "40": "Baiklah. Aku akan urus yang kecil-kecil, kalian tangani yang besar.",
+    "43": "Kalau begitu, kami serahkan mereka padamu, Watanabe."
+  },
+  "speakers": {},
+  "src": {
+    "9": "b7704d92",
+    "10": "24839349",
+    "13": "ff321745",
+    "14": "619bbac3",
+    "17": "8806dfda",
+    "25": "063c903d",
+    "26": "bef9815a",
+    "27": "b90813b4",
+    "30": "f3c04b46",
+    "33": "78fe4c3b",
+    "36": "59330cff",
+    "39": "e5c10ebb",
+    "40": "b6631acd",
+    "43": "06ae44db"
+  }
+}

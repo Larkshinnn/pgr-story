@@ -1,0 +1,24 @@
+{
+  "id": "zx00803ba",
+  "lines": {
+    "3": "Sudah kuduga, makin jauh kita masuk, makin banyak Corrupted.",
+    "6": "Tidak bijak jika kita bertindak persis seperti yang mereka inginkan.",
+    "8": "Meski sudah menjadi Corrupted, mereka tetap hanya mekanoid biasa. Sensor mereka pun masih sebatas perangkat pemindai visual.",
+    "9": "Kalau kita bisa menyelinap di antara mereka, kita bisa menghindari pertempuran.",
+    "11": "Semuanya, sarungkan senjata. Manfaatkan titik buta mereka untuk masuk lebih dalam ke reruntuhan.",
+    "13": "Aku siap masuk mode siluman.",
+    "15": "Bergerak!",
+    "10.0": "Kalau begitu, ayo kita menyelinap melewati mereka."
+  },
+  "speakers": {},
+  "src": {
+    "3": "e3f37f75",
+    "6": "65dcd4ca",
+    "8": "4d18fd55",
+    "9": "6e59d75a",
+    "11": "1cef1481",
+    "13": "34c5f800",
+    "15": "658df413",
+    "10.0": "1aa52d15"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "zx00709ea",
+  "lines": {
+    "4": "M.I.N.D. mulai stabil... Komandan, Lucia berhasil!",
+    "7": "Kita harus segera bergerak. Jumlah Corrupted di sekitar sini makin banyak.",
+    "10": "Jumlah ini tidak normal.",
+    "14": "Tidak apa-apa, Komandan. Aku masih bisa bertarung.",
+    "15": "Mereka mulai mengepung kita—",
+    "16": "Lewat sini, akan kubuka jalan!",
+    "11.0": "Lucia, kamu perlu istirahat."
+  },
+  "speakers": {},
+  "src": {
+    "4": "383fa0f3",
+    "7": "fdcecd1b",
+    "10": "274709dd",
+    "14": "1a6793f6",
+    "15": "62c74a53",
+    "16": "23c81aad",
+    "11.0": "f8bea63d"
+  }
+}

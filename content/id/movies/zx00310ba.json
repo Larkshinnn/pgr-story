@@ -1,0 +1,38 @@
+{
+  "id": "zx00310ba",
+  "lines": {
+    "4": "Terlalu sepi di atas tangga.",
+    "6": "Situasi ini terasa familier, dan itu mengerikan.",
+    "8": "Kalian ingat apa yang terjadi pada regu Suzaku?",
+    "10": "Suzaku? Ah, yang dihancurkan para Ascendant itu... atau begitulah kata catatannya...",
+    "11": "Ascendant itu paham struktur tubuh Construct. Dia tahu cara menghancurkan komponen dan modul kita secara efektif, bahkan bisa memodifikasi Construct menjadi Corrupted yang unik.",
+    "12": "Sangat mungkin Ascendant itu bisa mengubah Construct ke bentuk lain, atau bahkan membuat mereka mengirim sinyal palsu, sambil tetap mempertahankan tanda-tanda vital mereka.",
+    "13": "Jadi...",
+    "14": "Jadi?",
+    "16": "Sebaiknya kita siapkan mental untuk... apa pun yang akan datang.",
+    "20": "Kita sudah sampai.",
+    "21": "Tidak ada musuh... Semua Construct di sini...",
+    "25": "Mereka masih hidup, dan belum menjadi Corrupted.",
+    "27": "Tapi kenapa mereka diam saja?",
+    "29": "Lucia, tetap waspada.",
+    "31": "Hmm..."
+  },
+  "speakers": {},
+  "src": {
+    "4": "f9065e3e",
+    "6": "b1a78bbb",
+    "8": "13c225d5",
+    "10": "3fdd588d",
+    "11": "b6534b23",
+    "12": "31b202e9",
+    "13": "e0005e93",
+    "14": "f1c05298",
+    "16": "f6379304",
+    "20": "294b9f4f",
+    "21": "af3df93f",
+    "25": "35f33724",
+    "27": "e19475a9",
+    "29": "1769109b",
+    "31": "1681e4fd"
+  }
+}

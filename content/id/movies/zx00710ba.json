@@ -1,0 +1,22 @@
+{
+  "id": "zx00710ba",
+  "lines": {
+    "5": "Musuh mengapit kita!",
+    "8": "Mereka bergerak secara terkoordinasi. Pasti ada seseorang di balik mereka.",
+    "11": "Mari kita fokus untuk lolos dari situasi sulit ini dulu.",
+    "13": "Babylonia sudah menyesuaikan orbitnya dan sedang menyiapkan dukungan tembakan. Masih dua sampai tiga menit lagi.",
+    "17": "Siap, Komandan!",
+    "12.0": "Berapa lama lagi sampai bantuan datang?",
+    "14.0": "(Isi peluru) Bersiap menerobos keluar!"
+  },
+  "speakers": {},
+  "src": {
+    "5": "73043501",
+    "8": "136a3818",
+    "11": "f351f2a1",
+    "13": "8b165c25",
+    "17": "9fad5685",
+    "12.0": "c21b6bcb",
+    "14.0": "99fee102"
+  }
+}

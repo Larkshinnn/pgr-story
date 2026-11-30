@@ -1,0 +1,24 @@
+{
+  "id": "zx00508ea",
+  "lines": {
+    "4": "Ketemu. Kesadaran seorang Forsaken yang terperangkap belum lama ini.",
+    "7": "Pasang ke proyektor!",
+    "11": "Watanabe! Kita terus kehilangan kawan...",
+    "14": "Tapi kita tidak punya pilihan lain. Kita bisa sampai ke tempat ini hanya karena pengorbanan mereka, jadi kita tidak boleh mengecewakan mereka.",
+    "17": "Aku tahu... Maju! Menuju wadah kesadaran pusat!",
+    "20": "Kami mengandalkanmu, Liv.",
+    "27": "Liv..."
+  },
+  "speakers": {
+    "Forsaken Soldier": "Prajurit Forsaken"
+  },
+  "src": {
+    "4": "ca8346c5",
+    "7": "88ccc191",
+    "11": "7679eb54",
+    "14": "83b24d77",
+    "17": "d5930614",
+    "20": "50090a81",
+    "27": "8ae4a316"
+  }
+}

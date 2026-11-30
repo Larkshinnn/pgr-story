@@ -1,0 +1,32 @@
+{
+  "id": "zx00607ba",
+  "lines": {
+    "4": "Ini seharusnya departemen perakitan pabrik.",
+    "7": "Di sinilah Corrupted dirakit satu per satu, lalu dikirim lewat lift ke permukaan untuk meneror Bumi...",
+    "10": "Bergerak sendirian dalam situasi seperti ini...",
+    "11": "Kita tidak bisa meninggalkan Kamui begitu saja, kan?",
+    "14": "Cepat putuskan. Beberapa Corrupted di jalur produksi sudah terbangun.",
+    "17": "Kalau mereka semua aktif bersamaan...",
+    "20": "Makanya kubilang cepat, tunggu... Di belakang juga...",
+    "24": "Corrupted memenuhi jalur yang kita lalui... Seperti gerombolan yang tak ada habisnya...",
+    "27": "Kalau begitu, cuma ada satu cara.",
+    "30": "...Gray Raven, maju!",
+    "33": "Hei hei hei! Nanami belum menyampaikan pendapat!",
+    "34": "Kalian bisa pakai pintu-pintu isolasi ini, kan? Halo? Ada nggak satu kata pun dari Nanami yang nyangkut di kepala kalian?"
+  },
+  "speakers": {},
+  "src": {
+    "4": "95f15c3a",
+    "7": "0f9acff1",
+    "10": "fd694001",
+    "11": "eaee2222",
+    "14": "0aeaf0d2",
+    "17": "3739b359",
+    "20": "b7b58b21",
+    "24": "82cda263",
+    "27": "75e65b2f",
+    "30": "e906c119",
+    "33": "29f1f023",
+    "34": "a65270fe"
+  }
+}

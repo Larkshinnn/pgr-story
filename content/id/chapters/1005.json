@@ -1,0 +1,54 @@
+{
+  "id": 1005,
+  "name": "05 Ilusi yang Hancur",
+  "stages": {
+    "100501": {
+      "name": "Jejak",
+      "description": "Tanpa Liv, Gray Raven hanya bisa bertahan di tempat dan menunggu hasil dari Kamui."
+    },
+    "100502": {
+      "name": "Pertarungan Buta",
+      "description": "Ini tidak terlihat seperti biosfer... Ini lebih mirip... M.I.N.D."
+    },
+    "100503": {
+      "name": "Menyingkap Ilusi",
+      "description": "Setelah Gray Raven memahami cara kerja proyektor EM, kini saatnya menemukan dan melumpuhkan semuanya."
+    },
+    "100504": {
+      "name": "Jalan Cerdik",
+      "description": "Ini suvenir pemberian Murray, sebuah detektor graviton mini."
+    },
+    "100505": {
+      "name": "Wujud Asli",
+      "description": "Karena mematikan perangkat satu per satu dengan tangan terlalu tidak efisien, Lucia mengusulkan untuk memakai cara Strike Hawk."
+    },
+    "100506": {
+      "name": "Ilusi yang Diredam",
+      "description": "Dengan bantuanku, proyektornya bakal hancur dua kali lebih cepat!"
+    },
+    "100507": {
+      "name": "Humanoid",
+      "description": "Para Corrupted tiba-tiba mundur dengan teratur. Gray Raven menyadari bahwa mereka mungkin dikendalikan oleh pihak lain."
+    },
+    "100508": {
+      "name": "Pengawas",
+      "description": "Milik siapakah kesadaran-kesadaran yang terkurung di Area Uji M.I.N.D. ini?"
+    },
+    "100509": {
+      "name": "Cahaya Sang Tujuh",
+      "description": "Itu sinyal kawan. Apa bantuan datang?"
+    },
+    "100510": {
+      "name": "Pedang yang Hilang",
+      "description": "Gray Raven menemukan para Forsaken dan Liv jauh di dalam Area Uji M.I.N.D."
+    },
+    "100511": {
+      "name": "Membalikkan Keadaan",
+      "description": "Watanabe, aku butuh penjelasan...!"
+    },
+    "100512": {
+      "name": "Kembalinya Liv",
+      "description": "Terhubunglah dengan M.I.N.D. Liv, Komandan. Sekarang hanya kamu yang bisa menyelamatkannya."
+    }
+  }
+}

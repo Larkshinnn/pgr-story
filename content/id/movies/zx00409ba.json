@@ -1,0 +1,18 @@
+{
+  "id": "zx00409ba",
+  "lines": {
+    "3": "Di sisi samping! Ada sinyal Corrupted berukuran besar!",
+    "5": "Menyebar! Ambil kendaraan!",
+    "7": "Lihat gayanya. Jangan-jangan dia pemimpin Forsaken, ya?",
+    "9": "Setelah dapat kendaraan, berkumpul di sini! Lalu tunggu perintah untuk menerobos!",
+    "11": "Sial! Dia sudah merencanakan semua ini..."
+  },
+  "speakers": {},
+  "src": {
+    "3": "e1934cc3",
+    "5": "753acd9c",
+    "7": "acfd84cb",
+    "9": "63e0b880",
+    "11": "b3fe6173"
+  }
+}

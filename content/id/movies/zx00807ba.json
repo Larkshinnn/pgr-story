@@ -1,0 +1,26 @@
+{
+  "id": "zx00807ba",
+  "lines": {
+    "4": "Lucia, Lee ada di sana!",
+    "5": "Hati-hati. Iron Maiden ada di dekatnya.",
+    "6": "Tunggu. Lee membidik kita!",
+    "9": "Di sebelah kanan.",
+    "10": "Lee... menyerang kita...?",
+    "11": "Liv, cari tahu penyebabnya. Aku akan menahan gerakannya.",
+    "12": "Corrupted lain mengepung kita.",
+    "13": "Jaga keselamatan Komandan.",
+    "7.0": "Lee tidak merespons koneksiku. Ada yang tidak beres."
+  },
+  "speakers": {},
+  "src": {
+    "4": "ee8ebb80",
+    "5": "22c0e207",
+    "6": "a9ef6223",
+    "9": "b4c1cd65",
+    "10": "0c65bdce",
+    "11": "4219b8c2",
+    "12": "dc4b0cbf",
+    "13": "2d91886a",
+    "7.0": "8081952d"
+  }
+}

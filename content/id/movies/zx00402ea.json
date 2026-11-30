@@ -1,0 +1,46 @@
+{
+  "id": "zx00402ea",
+  "lines": {
+    "3": "Lee, serangan jarak jauh kuserahkan padamu.",
+    "5": "Tidak masalah.",
+    "8": "Liv, gimana?",
+    "10": "Sedikit lagi... selesai!",
+    "12": "Wah, cepet banget!",
+    "14": "Analisis fondasi bangunan selesai. Memulai perhitungan waktu nyata.",
+    "15": "Perhitungan waktu nyata tersinkronisasi. Waktu tumpang tindih: 2 detik.",
+    "16": "Menentukan rute terbaik...",
+    "18": "Bagaimana hasilnya?",
+    "20": "Hasilnya... tidak ada rute...",
+    "21": "Bagaimana kalau... kita turunkan batas keamanannya tanpa mengurangi jumlah anggota?",
+    "22": "...Akan kucoba lagi.",
+    "24": "Perhitungan selesai.",
+    "25": "Rencana yang memungkinkan: 0.",
+    "27": "Masih 0?",
+    "29": "Untuk saat ini... ya.",
+    "30": "Sial... Aku nggak bakal terima rencana apa pun yang ninggalin seseorang!",
+    "31": "Kalau begitu, kita butuh informasi lain selain topografi. Apa ada cara lain..."
+  },
+  "speakers": {
+    "System": "Sistem"
+  },
+  "src": {
+    "3": "9143bbc7",
+    "5": "3d04d4e1",
+    "8": "25df8a90",
+    "10": "d56259ac",
+    "12": "9d4ad51e",
+    "14": "cb8b1dd9",
+    "15": "ce388dc9",
+    "16": "7bb16b01",
+    "18": "48eefdbc",
+    "20": "b12d460a",
+    "21": "255f32ab",
+    "22": "2c3f1f9d",
+    "24": "95ec95dc",
+    "25": "8ec49684",
+    "27": "93f87042",
+    "29": "714649f4",
+    "30": "62f87cac",
+    "31": "b0e0a834"
+  }
+}

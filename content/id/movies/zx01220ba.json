@@ -1,0 +1,46 @@
+{
+  "id": "zx01220ba",
+  "lines": {
+    "8": "Kereta Akdilek berguncang dan menderu di sepanjang rel. Karena tidak ada kursi penumpang, para Forsaken bersandar ke dinding untuk menjaga keseimbangan.",
+    "9": "Pintu menuju gerbong berikutnya perlahan terbuka, dan keluarlah seorang gadis yang memegang papan aneh—Sophia.",
+    "11": "Stasiun berikutnya, Kowloong Corp. Pintu akan dibuka di sisi kanan.",
+    "17": "Stasiun berikutnya, Kowloong Corp. Pintu akan dibuka di sisi kanan.",
+    "18": "Sekali bilang juga kami sudah dengar... Kau sedang mengumumkan pemberhentian?",
+    "20": "Meski heran dengan kebiasaan yang begitu kuno, Watanabe tahu betul gadis itu akan terus mengulang pengumuman stasiun sampai ia mengatakan sesuatu.",
+    "23": "Ya, saya Sophia, dan hari ini saya akan menjadi pramugari Anda. Jika Anda membutuhkan sesuatu, silakan beri tahu saya. Semua barang dan layanan dikenakan biaya tambahan 50%.",
+    "24": "Kalian pintar juga memeras turis... Omong-omong, aku tidak tahu kereta ini punya pramugari. Kukira semua gerbong kalian dipasangi pengeras suara untuk menyiarkan pengumuman.",
+    "25": "Memang ada, tapi Putri Jamilah bilang gerbong Forsaken harus hemat daya, jadi kami matikan.",
+    "28": "Tuan Watanabe, kita hampir sampai di tujuan. Apa langkah kita selanjutnya?",
+    "29": "Karena jumlah kita agak kurang, taktik serang-dan-mundur adalah pilihan terbaik. Lagi pula, laporan intel dari Babylonia menyebutkan bahwa Corrupted bergerak di sepanjang rute tertentu.",
+    "30": "...Dimengerti, akan saya sampaikan ke yang lain.",
+    "31": "Bagaimana rencana kalian? Petarung kalian cuma kau dan anak laki-laki itu, kan?",
+    "33": "Kami berdua sudah cukup.",
+    "34": "Percaya diri sekali. Pokoknya, begitu pintu terbuka, kami para Forsaken akan melompat turun dan mencegat musuh. Bisa tolong jaga barang bawaan kami selama kami pergi?",
+    "35": "Baik, tapi kami tidak bertanggung jawab atas barang yang hilang.",
+    "36": "Hah, perhitungan sekali... Seluruh personel, bersiap melompat turun di tikungan berikutnya. Target kita adalah Corrupted yang sedang berbaris.",
+    "40": "Siap, Pak!"
+  },
+  "speakers": {
+    "Forsaken Soldier": "Prajurit Forsaken"
+  },
+  "src": {
+    "8": "0254beb8",
+    "9": "5b9b1391",
+    "11": "47fe135c",
+    "17": "47fe135c",
+    "18": "e84f3c68",
+    "20": "6b3b9ff6",
+    "23": "fc9b7f09",
+    "24": "3d9c50da",
+    "25": "a72de086",
+    "28": "80746550",
+    "29": "6c301c12",
+    "30": "819f1d4e",
+    "31": "c92e9fd5",
+    "33": "623302fa",
+    "34": "d66ae995",
+    "35": "f2ccce67",
+    "36": "25412602",
+    "40": "6eab98b1"
+  }
+}

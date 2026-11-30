@@ -1,0 +1,22 @@
+{
+  "id": "zx00401ea",
+  "lines": {
+    "3": "Yap, data segini harusnya cukup buat kita!",
+    "5": "Giliranmu, Liv!",
+    "7": "Cuma sampai situ rencanamu?",
+    "8": "Eh, memangnya apa lagi...",
+    "11": "Kita perlu menyiapkan kondisi yang stabil agar Liv bisa melakukan perhitungan, setidaknya di tempat yang musuhnya lebih sedikit.",
+    "15": "Masuk akal!",
+    "18": "Ayo kita lindungi Liv bersama-sama. Kita mundur lewat sisi lain lorong ini."
+  },
+  "speakers": {},
+  "src": {
+    "3": "1c2fced0",
+    "5": "d9d66bd1",
+    "7": "04ad0ca4",
+    "8": "6f71d0b0",
+    "11": "473c8490",
+    "15": "e24abf18",
+    "18": "db1bd679"
+  }
+}

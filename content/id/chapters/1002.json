@@ -1,0 +1,54 @@
+{
+  "id": 1002,
+  "name": "02 Perjalanan Penuh Siksaan",
+  "stages": {
+    "100201": {
+      "name": "Teman Baru yang Aneh",
+      "description": "Benar sekali... Menapaki jalan langit... Construct yang akan menguasai segalanya... Namaku adalah... Nanami!"
+    },
+    "100202": {
+      "name": "Sinyal Aneh",
+      "description": "Sinyal ini... Nama Construct-nya \"Tifa\"?"
+    },
+    "100203": {
+      "name": "Kenalan Lama",
+      "description": "Di sini pemimpin skuad Cerberus."
+    },
+    "100204": {
+      "name": "Peninggalan",
+      "description": "Tidak, sekarang aku ingat... Ya, ini jelas ulahnya. Kita sudah dipermainkan."
+    },
+    "100205": {
+      "name": "Permainan Kata",
+      "description": "Inver-Device ini... Tifa sendiri yang melepasnya."
+    },
+    "100206": {
+      "name": "Hasrat Bertahan Hidup",
+      "description": "Itu... penyintas dari skuad Suzaku!"
+    },
+    "100207": {
+      "name": "Iso-Device",
+      "description": "Para Corrupted memperoleh kemampuan baru dengan menginfeksi Iso-Device."
+    },
+    "100208": {
+      "name": "Sinyal Penyelamatan",
+      "description": "Tim menerima sinyal dari sebuah Construct yang meminta bantuan. Tolong dia secepat mungkin."
+    },
+    "100209": {
+      "name": "Tekad Baja",
+      "description": "Tunggu aku, Tifa... Aku akan... membawamu kembali ke... Babylonia..."
+    },
+    "100210": {
+      "name": "Jalan Keluar yang \"Aman\"",
+      "description": "Ini area terakhir yang terhubung ke Portal. Rute aman hanya bisa dibuat di sini."
+    },
+    "100211": {
+      "name": "Keangkuhan",
+      "description": "Dasar bodoh. Dengan kekuatan Ascendant, aku akan memenuhi permintaan terakhir komandanku..."
+    },
+    "100212": {
+      "name": "Akhir Siksaan",
+      "description": "—dan melepaskan tembakan ke arahnya dari jarak dekat."
+    }
+  }
+}

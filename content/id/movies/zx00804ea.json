@@ -1,0 +1,18 @@
+{
+  "id": "zx00804ea",
+  "lines": {
+    "4": "Sudah tumbang...?",
+    "5": "Bahkan pola serangannya pun sama.",
+    "7": "Komandan benar. Meski ada banyak pertanyaan, kita harus menemukan Kamui dulu.",
+    "8": "Setelah misi selesai, sebaiknya kita mengambil beberapa mesin ini untuk diteliti.",
+    "6.0": "Tidak ada waktu untuk menyelidiki, ayo terus maju."
+  },
+  "speakers": {},
+  "src": {
+    "4": "34ad0899",
+    "5": "2c8ae698",
+    "7": "4ed8893f",
+    "8": "5f1e01d3",
+    "6.0": "7487f071"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "id": 1013,
+  "name": "13 Ascension Palsu",
+  "stages": {
+    "131301": {
+      "name": "Arus Tersembunyi_01",
+      "description": "Informasi tersimpan"
+    },
+    "131302": {
+      "name": "Arus Tersembunyi_02",
+      "description": "Informasi tersimpan"
+    },
+    "131303": {
+      "name": "Arus Tersembunyi_03",
+      "description": "Informasi tersimpan"
+    },
+    "131304": {
+      "name": "Ketinggian Keputusan",
+      "description": "77,3% mesin konvensional telah dimatikan secara paksa. Babylonia sedang jatuh!"
+    },
+    "131305": {
+      "name": "Pemandangan yang Tak Asing",
+      "description": "Ruang virtual ini tampak sepenuhnya normal, tetapi ada sesuatu yang tersembunyi di baliknya."
+    },
+    "131306": {
+      "name": "Petir di Siang Bolong",
+      "description": "Kamu menghadapi kejadian-kejadian tak terduga, baik dari kawan maupun lawan... baik yang diperintahkan maupun yang serba dadakan."
+    },
+    "131307": {
+      "name": "Persahabatan Palsu",
+      "description": "Yang palsu tetaplah palsu."
+    },
+    "131308": {
+      "name": "Profil Umpan",
+      "description": "Veritas berujung pada pengejaran."
+    },
+    "131309": {
+      "name": "Hubungan yang Rapuh",
+      "description": "Apakah hubungan dan ikatan antarmanusia itu kuat atau rapuh?"
+    },
+    "131310": {
+      "name": "Memecah Kebuntuan",
+      "description": "Akhirnya, ada harapan untuk memecah kebuntuan."
+    },
+    "131311": {
+      "name": "Penutupan",
+      "description": "Semua sinyal mendadak terhenti di sini."
+    },
+    "131312": {
+      "name": "Huaxu",
+      "description": "Untuk siapa pun \"ia\" bekerja, kamu harus menghentikannya."
+    },
+    "131313": {
+      "name": "Seperti Biasa",
+      "description": "Krisis di Babylonia untuk sementara teratasi. Dan semuanya kembali normal."
+    },
+    "131314": {
+      "name": "Memperkuat Inver-Device",
+      "description": "Kalau kamu melihat sesuatu yang terlalu berbahaya, jangan biarkan rasa penasaran menguasaimu."
+    },
+    "131315": {
+      "name": "Memulihkan Petunjuk",
+      "description": "Sepertinya kita akan terus melihat dengan sudut pandang ini sampai misi selesai."
+    },
+    "131316": {
+      "name": "Musuh di Depan Mata",
+      "description": "Proyeksi Corrupted, para Corrupted, pertumbuhan Punishing..."
+    },
+    "131317": {
+      "name": "Gelombang Merah Darah",
+      "description": "Kalian berempat menatap ke dalam gelombang merah kehidupan dan kematian, sebagaimana ia balas menatap kalian."
+    },
+    "131318": {
+      "name": "Bayang-Bayang Masa Lalu",
+      "description": "Sepertinya... komandan ini sudah tewas lebih dari seminggu."
+    },
+    "131319": {
+      "name": "Sang Peniup Seruling",
+      "description": "Mereka seolah terpikat oleh \"suara seruling\" dan tenggelam ke dalam lautan merah darah."
+    },
+    "131320": {
+      "name": "Hetero-Creature",
+      "description": "Para Corrupted ini mulai mengembangkan ciri-ciri biologis. Menyebut mereka sekadar \"Corrupted\" tidak lagi tepat."
+    },
+    "131321": {
+      "name": "Rampasan & Pengorbanan",
+      "description": "Demi bertahan hidup, kita harus memutuskan apa yang mesti diterima, seberat apa pun itu untuk ditanggung... Itulah harganya."
+    },
+    "131322": {
+      "name": "Masa Lalu & Masa Depan",
+      "description": "Tolong jangan benci aku."
+    },
+    "131323": {
+      "name": "Ikatan Darah",
+      "description": "...Apa aku akan menjadi seperti dia?"
+    },
+    "131324": {
+      "name": "Terus Melangkah",
+      "description": "Dengan hati-hati, Liv membuka sampul yang sudah pudar itu, dan sehelai kelopak putih jatuh ke tangannya."
+    },
+    "131325": {
+      "name": "Penuh Duri",
+      "description": "Masih ada jebakan lain di depan, jadi berhati-hatilah."
+    },
+    "131326": {
+      "name": "Kami Pernah di Sini",
+      "description": "Aku pasti masih menyimpan harapan bodoh kalau saja hal itu tidak pernah terjadi."
+    },
+    "131327": {
+      "name": "Kepingan yang Hancur",
+      "description": "Kamulah yang memutuskan kapan Lucia boleh mendapatkan kembali ingatan itu."
+    },
+    "131328": {
+      "name": "Kota Palsu",
+      "description": "Bukannya ditinggalkan... Tempat ini bahkan tidak pernah dihuni."
+    },
+    "131329": {
+      "name": "Tuntunan Red Tide",
+      "description": "Kembalilah ke sumbernya—ke dalam jurang."
+    },
+    "131330": {
+      "name": "Upacara Penyambutan",
+      "description": "Sisa-sisa yang hancur itu mengingatkanmu pada \"mayat\"."
+    },
+    "131331": {
+      "name": "Tirai",
+      "description": "Karena para tamu kita sudah tiba di depan pintu, tak ada alasan untuk tidak menjamu mereka."
+    },
+    "131332": {
+      "name": "Dukungan Tak Terduga",
+      "description": "Kalau begitu, mulai sekarang biar aku yang menjadi pendukung misi kalian."
+    },
+    "131333": {
+      "name": "Rahasia Ascension",
+      "description": "Seorang ratu bermata tertutup, seorang penasihat, dan seekor binatang buas."
+    },
+    "131334": {
+      "name": "Ujian",
+      "description": "Atau ini salah satu \"ujian\" Anda lagi?"
+    },
+    "131335": {
+      "name": "Pertanyaan",
+      "description": "Apa kau benar-benar sanggup menancapkan pedangmu itu ke jantung Luna?"
+    },
+    "131336": {
+      "name": "Amarah Sang Agen",
+      "description": "Kalau makhluk-makhluk lemah ini \"rencana terakhir\"-mu, harus kuakui aku cukup kecewa."
+    },
+    "131337": {
+      "name": "Pembawa Acara",
+      "description": "Nona Luna, inilah jawaban saya atas pertanyaan Anda—"
+    },
+    "131338": {
+      "name": "Menyeberangi Jembatan",
+      "description": "Terlihat ataupun tidak, Support Force selalu bekerja."
+    },
+    "131339": {
+      "name": "Proyeksi Huaxu",
+      "description": "Apa sebenarnya arti kemunculan proyeksi Huaxu di sini?"
+    },
+    "131340": {
+      "name": "Tamu",
+      "description": "Berhati-hatilah dengan Lucia itu."
+    },
+    "131341": {
+      "name": "Tekad Merah Darah",
+      "description": "Lucia... Cepat! Komandan bisa..."
+    },
+    "131342": {
+      "name": "Titik Percabangan",
+      "description": "Aku akan menerima segalanya darimu—rasa sakitmu, pilihan-pilihanmu."
+    },
+    "131343": {
+      "name": "Masa Lalu yang Tersegel",
+      "description": "Tenang saja, giliranmu berikutnya."
+    },
+    "131344": {
+      "name": "Serpihan Penyesalan",
+      "description": "Sebelum benar-benar terdiam, Lucia menggenggam erat pelat identitas di tangannya..."
+    },
+    "131345": {
+      "name": "Ingatan yang Kacau",
+      "description": "Serpihan ingatan mereka melintasi batas di antara keduanya, bagaikan pecahan kaca yang berguguran setelah hancur, berhamburan di depan mata mereka."
+    },
+    "131346": {
+      "name": "Hati yang Tersesat",
+      "description": "Banyak omong padahal kau begitu tersesat dan menyedihkan. Seperti itukah dirimu sekarang?"
+    },
+    "131347": {
+      "name": "Lucia",
+      "description": "Inilah hadiahmu karena telah menghadapi masa lalumu."
+    },
+    "131348": {
+      "name": "Menuju Masa Depan",
+      "description": "Selamat datang kembali, Lucia."
+    },
+    "131349": {
+      "name": "Jurang Polyphage",
+      "description": "Di bawah raksasa ini terbentang danau Red Tide yang berkilauan dengan cahaya merah yang mengerikan."
+    },
+    "131350": {
+      "name": "Penyamaran Sempurna?",
+      "description": "Kalau bukan Murray, lalu siapa?"
+    },
+    "131351": {
+      "name": "Analisis Audio",
+      "description": "Mustahil menemukan Lamia dengan mencari secara membabi buta, jadi inilah saatnya memeriksa petunjuk."
+    },
+    "131352": {
+      "name": "Hadiah Sang Putri Duyung",
+      "description": "Hihi, terimalah—ini sekadar perhatian kecil dari Lamia."
+    },
+    "131353": {
+      "name": "Putri Duyung Tertangkap",
+      "description": "Lamia tak punya tempat untuk lari."
+    },
+    "131354": {
+      "name": "Jejak yang Mengerikan",
+      "description": "Hanya bebatuan yang retak dan hancur yang tersisa saat kamu tiba di pusat guncangan."
+    },
+    "131355": {
+      "name": "Kanibalisme",
+      "description": "Nona Luna... Mohon jalankan tugas terakhir Anda sebagai agen..."
+    },
+    "131356": {
+      "name": "Tekad",
+      "description": "Lagi pula, Gray Raven paling hebat saat kita bersama, kan?"
+    },
+    "131357": {
+      "name": "Tujuan Sang Putri Duyung",
+      "description": "\"Pergi, selesaikan tugasmu.\""
+    },
+    "131358": {
+      "name": "Ancaman Raksasa",
+      "description": "Bertarung adalah satu-satunya pilihan melawan Polyphage yang meraung."
+    },
+    "131359": {
+      "name": "Pengakuan",
+      "description": "Kali ini, aku memilih percaya pada \"diriku sendiri\"."
+    },
+    "131360": {
+      "name": "Berpacu dengan Waktu",
+      "description": "Meski banyak musuh di depannya, Lucia tahu peluru dan sinar dari rekan-rekannya akan membukakan jalan baginya."
+    },
+    "131361": {
+      "name": "Bangkit dan Hancurkan",
+      "description": "Akhir... sudah dekat!"
+    },
+    "131362": {
+      "name": "Penyusup",
+      "description": "Pergi ke [Eden 16-B] Lantai 3 untuk menemukan event [Cordis Die 1]"
+    },
+    "131363": {
+      "name": "Operasi Multijalur",
+      "description": "Pergi ke [Dominick Memorial Park] Lantai 1 untuk menemukan event [Cordis Die 2]"
+    },
+    "131364": {
+      "name": "Paradoks",
+      "description": "Pergi ke [Anjungan Babylonia] Lantai 2 untuk menemukan event [Cordis Die 3]"
+    },
+    "131365": {
+      "name": "Titik Tumpu Bumi",
+      "description": "Pergi ke bagian terdalam [Anjungan Babylonia] Lantai 2 untuk menemukan event [Cordis Die 4]"
+    },
+    "131366": {
+      "name": "Jejak Kasar",
+      "description": "Pergi ke [Dominick Memorial Park] Lantai 4 untuk menemukan event [Cordis Die 5]"
+    },
+    "131367": {
+      "name": "Kucing & Tikus",
+      "description": "Pergi ke bagian terdalam [Dominick Memorial Park] Lantai 4 untuk menemukan event [Cordis Die 6]"
+    },
+    "131368": {
+      "name": "Scarab",
+      "description": "Pergi ke [Anjungan Babylonia] Lantai 2 untuk menemukan event [Yang Tersembunyi 1]"
+    },
+    "131369": {
+      "name": "Memanjat",
+      "description": "Pergi ke [Parliament Square] Lantai 2 untuk menemukan event [Yang Tersembunyi 2]"
+    },
+    "131370": {
+      "name": "\"Anak Nakal\"",
+      "description": "Pergi ke [Dominick Memorial Park] Lantai 3 untuk menemukan event [Yang Tersembunyi 3]"
+    },
+    "131371": {
+      "name": "Umpan",
+      "description": "Pergi ke [Dominick Memorial Park] Lantai 4 untuk menemukan event [Yang Tersembunyi 4]"
+    },
+    "131372": {
+      "name": "Pertanyaan",
+      "description": "Pergi ke bagian terdalam [Dominick Memorial Park] Lantai 4 untuk menemukan event [Yang Tersembunyi 5]"
+    },
+    "131373": {
+      "name": "Pengelana",
+      "description": "Pergi ke [Eden 16-B] Lantai 3 untuk menemukan event [Ujung Dunia 1]"
+    },
+    "131374": {
+      "name": "\"Antena Raksasa\"",
+      "description": "Pergi ke [Parliament Square] Lantai 2 untuk menemukan event [Ujung Dunia 2]"
+    },
+    "131375": {
+      "name": "Dialog",
+      "description": "Pergi ke [Anjungan Babylonia] Lantai 3 untuk menemukan event [Ujung Dunia 3]"
+    },
+    "131376": {
+      "name": "Perjalanan Berlanjut",
+      "description": "Pergi ke [Parliament Square] Lantai 3 untuk menemukan event [Ujung Dunia 4]"
+    },
+    "131377": {
+      "name": "Ingatan 1",
+      "description": "Pergi ke [Zona Aman] dan temukan [Tinjauan Tambahan] untuk membuka Ingatan 1"
+    },
+    "131378": {
+      "name": "Ingatan 2",
+      "description": "Pergi ke [Sektor Industri B01] Lantai 3 untuk menemukan event [Ingatan 2]"
+    },
+    "131379": {
+      "name": "Ingatan 3",
+      "description": "Pergi ke [Zona Aman] dan temukan [Tinjauan Tambahan] untuk membuka Ingatan 3"
+    },
+    "131380": {
+      "name": "Arah Arus 1",
+      "description": "Pergi ke bagian terdalam [Area Inti] Lantai 2 untuk menemukan event [Arah Arus 1]"
+    },
+    "131381": {
+      "name": "Arah Arus 2",
+      "description": "Pergi ke [Area Inti] Lantai 3 untuk menemukan event [Arah Arus 2]"
+    },
+    "131382": {
+      "name": "Arah Arus 3",
+      "description": "Pergi ke [Koridor Persimpangan B01] Lantai 4 untuk menemukan event [Arah Arus 3]"
+    },
+    "131383": {
+      "name": "Arah Arus 4",
+      "description": "Pergi ke bagian terdalam [Koridor Persimpangan B01] Lantai 4 untuk menemukan event [Arah Arus 4]"
+    },
+    "131384": {
+      "name": "Sumur Darah 1",
+      "description": "Pergi ke [Reruntuhan Kawasan Bisnis—Blok 3] untuk menemukan event [Sumur Darah 1]"
+    },
+    "131385": {
+      "name": "Sumur Darah 2",
+      "description": "Pergi ke [Alun-Alun Reruntuhan No. 97 Area A—Taman] untuk menemukan event [Sumur Darah 2]"
+    },
+    "131386": {
+      "name": "Diri Tanpa Suara 1",
+      "description": "Pergi ke [Pabrik Kimia Terbengkalai C-07—Zona Operasi] untuk menemukan event [Diri Tanpa Suara 1]"
+    },
+    "131387": {
+      "name": "Diri Tanpa Suara 2",
+      "description": "Pergi ke [Gerbong Pasokan] untuk menemukan event [Diri Tanpa Suara 2]"
+    },
+    "131388": {
+      "name": "Diri Tanpa Suara 3",
+      "description": "Pergi ke [Pabrik Kimia Terbengkalai C-07—Gudang] untuk menemukan event [Diri Tanpa Suara 3]"
+    },
+    "131389": {
+      "name": "Diri Tanpa Suara 4",
+      "description": "Pergi ke [Pabrik Kimia Terbengkalai C-07—Zona Operasi] untuk menemukan event [Diri Tanpa Suara 4]"
+    },
+    "131390": {
+      "name": "Penistaan 1",
+      "description": "Pergi ke [Platform Runtuh—Bagian Terdalam] untuk menemukan event [Penistaan 1]"
+    },
+    "131391": {
+      "name": "Penistaan 2",
+      "description": "Pergi ke [Zona Aman] untuk menemukan event [Penistaan 2]"
+    },
+    "131392": {
+      "name": "Dampak Buruk 1",
+      "description": "Pergi ke [Tangan Kiri Polyphage—Lantai 1] untuk menemukan event [Dampak Buruk 1]"
+    },
+    "131393": {
+      "name": "Dampak Buruk 2",
+      "description": "Pergi ke [Tangan Kiri Polyphage—Lantai 2] untuk menemukan event [Dampak Buruk 2]"
+    },
+    "131394": {
+      "name": "Pujian Iman 1",
+      "description": "Pergi ke [Tubuh Polyphage—Lantai 1] untuk menemukan event [Pujian Iman 1]"
+    },
+    "131395": {
+      "name": "Pujian Iman 2",
+      "description": "Pergi ke [Tubuh Polyphage—Lantai 3] untuk menemukan event [Pujian Iman 2]"
+    },
+    "131396": {
+      "name": "Pujian Iman 3",
+      "description": "Pergi ke [Tubuh Polyphage—Lantai 2] untuk menemukan event [Pujian Iman 3]"
+    },
+    "131397": {
+      "name": "Sang Pengukir 1",
+      "description": "Pergi ke [Tubuh Polyphage—Lantai 3] untuk menemukan event [Sang Pengukir 1]"
+    },
+    "131398": {
+      "name": "Sang Pengukir 2",
+      "description": "Pergi ke [Tubuh Polyphage—Lantai 2] untuk menemukan event [Sang Pengukir 2]"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "zx00806ea",
+  "lines": {
+    "4": "Kau menanamkannya di tubuhku sejak waktu itu?",
+    "5": "Ketahuan, ya?",
+    "6": "Kalau saja kami tidak terus-menerus menjalankan misi, aku tidak akan pernah membiarkannya bertahan di dalam tubuhku.",
+    "7": "Tapi di sisi lain, itu juga menjadi jalan bagiku untuk memahami dan meneliti dirimu.",
+    "8": "Banyak omong juga kau. Sayang sekali semuanya berakhir di sini.",
+    "9": "Kau bukan Tifa. Kau ini apa?",
+    "10": "Aku tidak punya alasan untuk menjawabmu."
+  },
+  "speakers": {},
+  "src": {
+    "4": "7ed79612",
+    "5": "f3d96bd0",
+    "6": "f44d2b09",
+    "7": "2d9bc4c9",
+    "8": "3d0613f3",
+    "9": "b0fd33a3",
+    "10": "d39feb0d"
+  }
+}

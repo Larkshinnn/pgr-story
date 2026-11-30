@@ -1,0 +1,26 @@
+{
+  "id": "zx00706ba",
+  "lines": {
+    "5": "Perangkat penggali itu makin dekat. Kalau terus begini, reruntuhan ini tidak akan bertahan.",
+    "6": "Semuanya serpihan mesin yang rusak dan bekas tembakan berat.",
+    "7": "Sepertinya Karen sudah sampai di sini.",
+    "10": "Reruntuhan ini penuh Corrupted yang berkeliaran. Ditambah strukturnya yang tidak stabil, bergerak sendirian sama sekali tidak ada untungnya.",
+    "12": "Maaf, tapi sepertinya sekarang saya tahu apa yang ingin dia lakukan.",
+    "13": "Dia mengejar Kamui seorang diri.",
+    "17": "A-ah, baik!",
+    "11.0": "Maju sendirian terlalu berbahaya!",
+    "14.0": "Liv, segera analisis datanya!"
+  },
+  "speakers": {},
+  "src": {
+    "5": "cb22b6ef",
+    "6": "e2cead36",
+    "7": "3a9c71fa",
+    "10": "ac45f1a9",
+    "12": "585554f7",
+    "13": "6690a94e",
+    "17": "f521a9e4",
+    "11.0": "611e17a4",
+    "14.0": "c5d0c9d6"
+  }
+}

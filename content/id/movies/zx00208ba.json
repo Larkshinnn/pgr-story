@@ -1,0 +1,40 @@
+{
+  "id": "zx00208ba",
+  "lines": {
+    "3": "Komandan, menurut data lokasi dari Babylonia, Tifa sedang mendekati posisi kita!",
+    "5": "Komandan, mohon perintahnya!",
+    "7": "Ah, tunggu! Ada... sinyal Corrupted lain juga!",
+    "9": "Masih ada lagi? Bukannya sudah kita habisi sepanjang jalan?",
+    "11": "Tifa...",
+    "15": "Itu Construct yang baru saja kita selamatkan, kenapa dia ada di sini?",
+    "16": "Virus sudah menginfeksi M.I.N.D.-nya. Karena itulah dia muncul sebagai Corrupted di radar.",
+    "18": "Kita bereskan?",
+    "21": "Tifa...",
+    "23": "Tunggu dulu! Dia masih mempertahankan sebagian dirinya... semata-mata dengan kekuatan tekadnya...",
+    "26": "Tolong... sembuhkan aku... Aku masih bisa... bertarung...",
+    "28": "Kalau kamu terus begini, kamu akan—",
+    "29": "Tidak masalah... Meski begitu... Aku harus... Aku harus membawa Tifa pulang dan memurnikannya...",
+    "31": "Memurnikan... Itu mustahil.",
+    "32": "Sepertinya dia sudah hampir hilang kendali, dia juga mulai berhalusinasi."
+  },
+  "speakers": {
+    "Suzaku Squad Construct": "Construct Skuad Suzaku"
+  },
+  "src": {
+    "3": "46115f54",
+    "5": "bc2e23f2",
+    "7": "9817ecf8",
+    "9": "55c6086d",
+    "11": "56c010b7",
+    "15": "131046f9",
+    "16": "dcb881c0",
+    "18": "bf15fbe0",
+    "21": "56c010b7",
+    "23": "dc263b31",
+    "26": "e5d1af2e",
+    "28": "ff2ab731",
+    "29": "9d71a89b",
+    "31": "b597f701",
+    "32": "54d50721"
+  }
+}

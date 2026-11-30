@@ -1,0 +1,66 @@
+{
+  "id": 1014,
+  "name": "14 Pandangan Terpenjara",
+  "stages": {
+    "131401": {
+      "name": "Permainan dalam Sangkar",
+      "description": "\"Jaga ucapan dan tindakan kalian. Jangan lakukan apa pun sekarang. Tunggu sampai pagi untuk memeriksa ruangan.\""
+    },
+    "131402": {
+      "name": "Disembunyikan",
+      "description": "\"Dari mana data Ascendant ini didapat?\""
+    },
+    "131403": {
+      "name": "Kembali ke Area Inti",
+      "description": "Rasanya kita sedang diawasi."
+    },
+    "131404": {
+      "name": "Tak Terlacak",
+      "description": "Mungkin ada cara yang lebih mudah dan lebih lugas."
+    },
+    "131405": {
+      "name": "Tatapan Jurang",
+      "description": "Bagaikan jurang yang gelap, kamera mata-mata lubang jarum pada kancing itu balas menatap Chrome yang menggenggamnya di telapak tangan."
+    },
+    "131406": {
+      "name": "Masalah Baru",
+      "description": "Mother... sedang beristirahat."
+    },
+    "131407": {
+      "name": "Tawanan Daur Ulang",
+      "description": "Kesempatan seperti ini tidak datang setiap hari. Biar kuberi kalian satu pertanyaan bonus."
+    },
+    "131408": {
+      "name": "Perfeksionisme",
+      "description": "Ia berbicara tanpa kata-kata muluk dan bersikap layaknya guru yang rendah hati di hadapan musuh-musuhnya."
+    },
+    "131409": {
+      "name": "Labirin Takdir",
+      "description": "Gemuruh di bawah lantai mengabarkan datangnya kematian bagaikan hitungan mundur."
+    },
+    "131410": {
+      "name": "Tak Ada Jawaban",
+      "description": "Kamui melihat senyum tipis di wajah Chrome sebelum Chrome benar-benar kehilangan kesadaran."
+    },
+    "131411": {
+      "name": "Proyek Winter",
+      "description": "Kalau urusan ini akhirnya tuntas, kami akan membutuhkan Komandan berbakat itu untuk membantu kami membangun masa depan bagi umat manusia."
+    },
+    "131412": {
+      "name": "Misi Tambahan",
+      "description": "Sepertinya ada yang benar-benar tidak mau melewatkan satu celah pun, sampai-sampai pesawat angkut kita juga disadap."
+    },
+    "131413": {
+      "name": "Area Tersembunyi",
+      "description": "Cahaya redup dari langit menyuburkan pohon-pohon merah di sekeliling, sementara pipa-pipa menyerupai akar melilit batang-batangnya, menghadirkan suasana yang damai sekaligus ganjil."
+    },
+    "131414": {
+      "name": "Hetero-Hive Mother",
+      "description": "Maaf... Karena membiarkanmu menghadapi hal seperti itu sendirian."
+    },
+    "131415": {
+      "name": "Langit Berbintang",
+      "description": "Meski sinyalnya terputus, meski harapan nyaris tiada, aku akan tetap berlari menujumu apa pun yang terjadi. Itulah penyelamatan, sekaligus caraku menyelamatkan diri sendiri."
+    }
+  }
+}

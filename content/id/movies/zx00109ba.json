@@ -1,0 +1,32 @@
+{
+  "id": "zx00109ba",
+  "lines": {
+    "4": "Kita sudah menembus garis depan Corrupted. Model Nozzle sudah terlihat!",
+    "8": "Koordinatnya menunjukkan ia sudah cukup lama berada di sini... Apa ia sedang melukis lagi?",
+    "9": "Ada cukup banyak Corrupted yang melindunginya. Mungkin mereka pengikutnya—Sebaiknya kita bersiap bertempur.",
+    "11": "Grafiti ini ternyata memikat banyak Corrupted, tapi itu tetap tidak mengubah kenyataan bahwa tampilannya jelek.",
+    "14": "(Ternyata Lee bisa menyimpan dendam soal hal-hal yang aneh...)",
+    "17": "Sekarang tidak ada pilihan lain selain bersiap untuk serangan frontal habis-habisan.",
+    "18": "Kita pakai formasi rapat. Komandan, tolong ikuti dari dekat.",
+    "20": "(Mengangguk)",
+    "21": "Lucia menarik napas dalam-dalam.",
+    "22": "Ayo bergerak.",
+    "19.0": "(Mengangguk)",
+    "19.1": "(Isi peluru)"
+  },
+  "speakers": {},
+  "src": {
+    "4": "e7c5578d",
+    "8": "21f1d20d",
+    "9": "73de5889",
+    "11": "dd90e44b",
+    "14": "a17a9cac",
+    "17": "70f772db",
+    "18": "5a1a00ce",
+    "20": "56928e78",
+    "21": "0cc1a6e3",
+    "22": "f233db91",
+    "19.0": "27b45e53",
+    "19.1": "6da602dc"
+  }
+}

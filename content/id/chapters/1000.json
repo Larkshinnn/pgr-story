@@ -1,0 +1,22 @@
+{
+  "id": 1000,
+  "name": "00 Prolog",
+  "stages": {
+    "100001": {
+      "name": "Memasuki Prolog",
+      "description": "Misi untuk merebut kembali Bumi dimulai sekarang. —Hassen"
+    },
+    "100002": {
+      "name": "Prolog 01",
+      "description": "Serahkan sisanya padaku."
+    },
+    "100003": {
+      "name": "Prolog 02",
+      "description": "Dengan Serum Imun dan reseptor rasa sakit yang telah diputus, kita bisa terus menjalankan misi kita."
+    },
+    "100004": {
+      "name": "Prolog 03",
+      "description": "Bukalah matamu dan lihatlah manusia yang sebenarnya melalui orang ini. Aku menantikan pilihanmu setelah kau mengetahui kebenarannya..."
+    }
+  }
+}

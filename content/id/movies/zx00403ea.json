@@ -1,0 +1,36 @@
+{
+  "id": "zx00403ea",
+  "lines": {
+    "3": "Oh, kayaknya berhasil!",
+    "5": "Kau sendiri tidak yakin... Jadi, perangkat elektronik apa yang mau kau ganggu?",
+    "6": "Ssst... Dengar!",
+    "9": "Ada... suara dari lantai bawah?",
+    "12": "Haha! Kelihatannya berhasil!",
+    "15": "Apa...",
+    "17": "Dari perhitungan Liv tadi, aku lihat ada mekanoid raksasa yang belum terinfeksi tepat di bawah kita.",
+    "18": "Tebakanku, dia salah satu penjaga di sini, tapi entah kenapa dia ditahan oleh semacam perangkat elektromagnetik.",
+    "19": "Yang barusan kita lakukan itu melepaskannya.",
+    "20": "Begitu dia mulai bertarung dengan para Corrupted menyebalkan itu...",
+    "21": "Kita tinggal menyelinap lewat!",
+    "23": "Ada kemungkinan dia juga akan menyerang kita. Jadi, kita mau berjudi di sini?",
+    "25": "Dia sudah mulai bertarung dengan para Corrupted!",
+    "28": "Ayo, ayo, ayo! Kita turun lewat celah ini dan buntuti dia!"
+  },
+  "speakers": {},
+  "src": {
+    "3": "b7d27e06",
+    "5": "ffcf32e2",
+    "6": "7e83505e",
+    "9": "17fbd8ad",
+    "12": "dd66ce2f",
+    "15": "497a9e2b",
+    "17": "84984342",
+    "18": "d097955d",
+    "19": "3bd8067e",
+    "20": "07219136",
+    "21": "cfdb50d0",
+    "23": "8d97c291",
+    "25": "9f8b8273",
+    "28": "8e9a2b8d"
+  }
+}

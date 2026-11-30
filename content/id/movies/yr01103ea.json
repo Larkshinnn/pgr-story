@@ -1,0 +1,30 @@
+{
+  "id": "yr01103ea",
+  "lines": {
+    "3": "Kapten, lihat... Di laut!",
+    "4": "Besar banget...!",
+    "5": "Kapalnya raksasa sekali!",
+    "8": "Aku sudah menelusuri database berdasarkan tipe mekanoid dan mendapatkan data tentang Musashi IX serta mekanoid tak dikenal yang kita temui tadi.",
+    "9": "Entri database E20 hanya berisi berkas teks. Semua data audio dan citranya hilang.",
+    "10": "Musashi IX adalah model robot keamanan yang diekspor oleh Kowloong Chamber of Commerce pada Zaman Keemasan. Sementara itu, mekanoid tak dikenal yang kita temui adalah boneka mekanis penampil dari Acrobatics Series buatan General Toys Company setelah perusahaan itu diakuisisi pada Zaman Keemasan.",
+    "13": "Kata kuncinya adalah... \"Kowloong Chamber of Commerce\".",
+    "14": "Kapal dagang dari Timur yang hanya berlabuh pada malam hari... The Nighter.",
+    "18": "Aku nggak begitu paham, tapi setidaknya target misi pengintaian kita sudah muncul. Iya, kan?!",
+    "20": "Ayo, Kapten!",
+    "23": "Tunggu..."
+  },
+  "speakers": {},
+  "src": {
+    "3": "2d63c796",
+    "4": "663aee93",
+    "5": "98e34e67",
+    "8": "0988253e",
+    "9": "11514091",
+    "10": "c5f5bb15",
+    "13": "f2df81f6",
+    "14": "27f048e3",
+    "18": "049ddc20",
+    "20": "2625f2ed",
+    "23": "3936f1c6"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1004,
+  "name": "04 Pasir yang Terlupakan",
+  "stages": {
+    "100401": {
+      "name": "Pelarian Malam",
+      "description": "Setelah Kamui sadar kembali, tugas yang tersisa bagi Gray Raven adalah mencari cara untuk kabur dari sini."
+    },
+    "100402": {
+      "name": "Deduksi",
+      "description": "Hasil perhitungannya... tidak ada rute..."
+    },
+    "100403": {
+      "name": "Pihak yang Diuntungkan",
+      "description": "Berlindung! Si mungil ini mau meledak!"
+    },
+    "100404": {
+      "name": "Menerobos",
+      "description": "Mesin berat pertanian itu jatuh ke tanah dengan suara berdebum. Pengeras suaranya terus mengulang sesuatu, seolah memanggil seseorang."
+    },
+    "100405": {
+      "name": "Pasir yang Mengintai",
+      "description": "Ada reaksi Punishing Virus di bawah pasir!"
+    },
+    "100406": {
+      "name": "Penyelaman Panik",
+      "description": "Vassago, sejenis Cacing Pasir bionik yang agresif."
+    },
+    "100407": {
+      "name": "Forsaken",
+      "description": "Identitas... pembelot?"
+    },
+    "100408": {
+      "name": "Negosiasi",
+      "description": "Lain kali kita bertemu, kita akan jadi musuh."
+    },
+    "100409": {
+      "name": "Tertinggal",
+      "description": "Saat Gray Raven nyaris berhasil kabur, Liv ditangkap oleh Forsaken."
+    },
+    "100410": {
+      "name": "Penculikan",
+      "description": "Anda menculik saya. Karena itu, Anda menghadapi risiko perang dengan Babylonia."
+    },
+    "100411": {
+      "name": "Kebisingan",
+      "description": "Demi merebut Liv kembali, Gray Raven memutuskan untuk berpencar."
+    },
+    "100412": {
+      "name": "Kebenaran Berdarah",
+      "description": "Hadiah itu—sekotak mint liar."
+    }
+  }
+}

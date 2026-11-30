@@ -1,0 +1,38 @@
+{
+  "id": "zx00110ba",
+  "lines": {
+    "4": "Kau sudah terkunci. Percuma saja lari.",
+    "7": "Hehe... Lari?",
+    "10": "Kau terus menyebut-nyebut \"Ascendant\". Apa itu?",
+    "11": "Aku tidak punya... alasan untuk... menjawab...",
+    "12": "...Aku tidak meminta pendapatmu. Kalau tidak kau katakan sekarang, cepat atau lambat akan kukorek darimu.",
+    "13": "Kalian, semua... hanyalah... perusak dan penjarah... hehe...",
+    "14": "Kalian tidak suka karyaku... tapi kalian tidak merusaknya...",
+    "15": "Jadi... kalian masih layak... jadi penonton... Aku tidak akan membunuh kalian... hehe...",
+    "16": "Tapi... sekarang... kalian mengganggu... alur kreatifku... Kalian kehilangan... kelayakan... sebagai penonton...",
+    "17": "Aku... terpaksa... menghapus kalian... hehe...",
+    "20": "Psssh—",
+    "22": "Kami sudah tahu trikmu. Ini tidak akan mempan lagi pada kami.",
+    "23": "Hehe... ini cuma... sedikit... pewarnaan dasar...",
+    "24": "Begitu? Berarti akhirnya kau memutuskan berhenti lari. Begitu baru... benar."
+  },
+  "speakers": {
+    "Graffiti Artist": "Seniman Grafiti"
+  },
+  "src": {
+    "4": "953d72a7",
+    "7": "c20773f1",
+    "10": "77b91bc7",
+    "11": "50fac866",
+    "12": "ee2c5939",
+    "13": "5d1ad305",
+    "14": "48ec2891",
+    "15": "168ab80c",
+    "16": "370caa36",
+    "17": "08962c04",
+    "20": "ea4e3cb6",
+    "22": "30cd9da6",
+    "23": "2b6a4dc1",
+    "24": "d6334468"
+  }
+}

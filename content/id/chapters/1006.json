@@ -1,0 +1,54 @@
+{
+  "id": 1006,
+  "name": "06 Kontaminasi Aloi",
+  "stages": {
+    "100601": {
+      "name": "Melacak Ascendant",
+      "description": "Setelah beristirahat semalam di kamp Forsaken, Gray Raven menerima misi baru dari Babylonia."
+    },
+    "100602": {
+      "name": "Jauh di Bawah Tanah",
+      "description": "Gray Raven harus menuju City 019 yang berjarak sekitar 30 km."
+    },
+    "100603": {
+      "name": "Misteri",
+      "description": "Ini jejak perlawanan warga."
+    },
+    "100604": {
+      "name": "Bala Bantuan Tangguh",
+      "description": "Nanami tiba-tiba muncul dan ikut dalam pertarungan antara Gray Raven dan Corrupted jenis baru."
+    },
+    "100605": {
+      "name": "Derau Pikiran",
+      "description": "Konsentrasi Punishing Virus melonjak drastis seiring tim bergerak makin jauh ke dalam. Liv menyadari ada perilaku tidak normal pada salah satu anggota."
+    },
+    "100606": {
+      "name": "Berpisah Jalan",
+      "description": "Kamui tiba-tiba pergi tanpa sepatah kata penjelasan pun."
+    },
+    "100607": {
+      "name": "Ancaman yang Lebih Besar",
+      "description": "Cepat putuskan. Beberapa Corrupted di jalur produksi sudah terbangun."
+    },
+    "100608": {
+      "name": "Peledakan",
+      "description": "...Nanami, aku perintahkan kamu untuk membantu Watanabe!"
+    },
+    "100609": {
+      "name": "Pembersihan",
+      "description": "Men... deteksi... reaksi... panas... murnikan..."
+    },
+    "100610": {
+      "name": "Mundur",
+      "description": "Pimpin semua orang keluar setelah peledakan."
+    },
+    "100611": {
+      "name": "Cerberus",
+      "description": "Kamui, sejak kapan kamu terinfeksi?"
+    },
+    "100612": {
+      "name": "Purifying Force",
+      "description": "Tepat sebelum Purifying Force menjalankan misinya, sambungan dari Strike Hawk masuk."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": 1012,
+  "name": "12 Metropolis Kowloong",
+  "stages": {
+    "101201": {
+      "name": "Kabut",
+      "description": "Setelah penantian yang seolah tak berujung, Nighter akhirnya akan berlabuh."
+    },
+    "101202": {
+      "name": "Penolakan",
+      "description": "Para awak tidak disambut, malah ditolak."
+    },
+    "101203": {
+      "name": "Berkumpul",
+      "description": "Huaxu yang asli tidak boleh jatuh ke tangan para Ascendant. Pasukan Babylonia mulai berkumpul."
+    },
+    "101204": {
+      "name": "Memecah Kebekuan",
+      "description": "Di tanah Arktik, si nelayan mendesak si pelaut agar bergegas. Forest Guard sedang memburu para Corrupted."
+    },
+    "101205": {
+      "name": "Kekacauan",
+      "description": "Semua pihak punya rencana masing-masing. Kecuali Babylonia."
+    },
+    "101206": {
+      "name": "Elang & Anjing Pemburu",
+      "description": "Operasi gabungan Cerberus dan Strike Hawk tampaknya tidak berjalan mulus."
+    },
+    "101207": {
+      "name": "Keputusan Perang",
+      "description": "Tindakan berbagai pihak justru makin mempercepat jalannya perang."
+    },
+    "101208": {
+      "name": "Frankenstein",
+      "description": "Kota Kowloong benar-benar kacau balau. Tampaknya mereka telah meremehkan para Ascendant."
+    },
+    "101209": {
+      "name": "Senyuman",
+      "description": "Perang sudah di depan mata. Gray Raven membuat sebuah janji."
+    },
+    "101210": {
+      "name": "Support Force",
+      "description": "Jangan pernah meremehkan Support Force! —Bridget"
+    },
+    "101211": {
+      "name": "Saudari",
+      "description": "Kedua Lucia bertemu kembali di Kota Kowloong."
+    },
+    "101212": {
+      "name": "Akumulasi",
+      "description": "Terluka parah, Lucia ditarik dari garis depan untuk dipulihkan, sementara Gray Raven mendapat bala bantuan tak terduga."
+    },
+    "101213": {
+      "name": "Tiket",
+      "description": "Dua pemimpin sedang bercakap-cakap di sebuah stasiun."
+    },
+    "101214": {
+      "name": "Racun Lamia",
+      "description": "Sebagai Ascendant, Lamia ahli memanipulasi musuh-musuhnya."
+    },
+    "101215": {
+      "name": "Korporasi",
+      "description": "Qu memutuskan untuk melangkah lebih jauh demi Korporasi."
+    },
+    "101216": {
+      "name": "Perburuan Sang Elang",
+      "description": "Demi menyelamatkan rekan-rekan mereka, Strike Hawk terpaksa berhadapan dengan Lamia."
+    },
+    "101217": {
+      "name": "Putri Duyung Kebencian",
+      "description": "Upaya Strike Hawk tidak sia-sia. Para penjaga Kowloong memutuskan untuk bergabung melawan Lamia."
+    },
+    "101218": {
+      "name": "Perisai",
+      "description": "Lucia sudah dalam perjalanan, jadi Strike Hawk memutuskan untuk membuka jalan lebih dulu."
+    },
+    "101219": {
+      "name": "Krisis",
+      "description": "Serbuk emas terlihat di medan pertempuran antara Cerberus dan Roland."
+    },
+    "101220": {
+      "name": "Hiburan dalam Perjalanan",
+      "description": "Kereta itu kian mendekati Kowloong—"
+    },
+    "101221": {
+      "name": "Janji",
+      "description": "Jauh dari medan pertempuran, Lucia terbangun—"
+    },
+    "101222": {
+      "name": "Di Dalam Dinding Cahaya",
+      "description": "Gray Raven berhasil menembus dinding cahaya, tetapi justru disambut oleh pasukan pertahanan Kowloong."
+    },
+    "101223": {
+      "name": "Di Ambang Pintu",
+      "description": "Di dalam dinding cahaya pun ada perbedaan pendapat. Apa yang akan terjadi...?"
+    },
+    "101224": {
+      "name": "Sang Penjaga",
+      "description": "Gray Raven bertemu Qu di menara dan mengetahui niat Kowloong yang sebenarnya."
+    },
+    "101225": {
+      "name": "Plume",
+      "description": "Di atas Observatory, Plume bersinar terang."
+    },
+    "101226": {
+      "name": "Harapan",
+      "description": "Semuanya sudah berakhir... Untuk saat ini."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "zx00204ba",
+  "lines": {
+    "3": "Komandan, kita sudah dekat dengan sumber sinyal.",
+    "5": "Kalau kita berhasil menembus para Corrupted ini, kita seharusnya akan bertemu target.",
+    "7": "Tunggu... Sepi. Terlalu sepi...",
+    "8": "Kalau ini target mereka, Cerberus pasti sudah menyerbu habis-habisan. Ini mencurigakan.",
+    "12": "Sinyalnya menunjukkan Cerberus masih bergerak dan tidak mendekati lokasi ini.",
+    "13": "Kita mendahului mereka?",
+    "16": "Bukan, aku baru ingat... Ini modus operandi perempuan itu. Kita termakan tipuannya mentah-mentah.",
+    "18": "Cih.",
+    "4.0": "Sinyal Inver-Device itu makin kuat."
+  },
+  "speakers": {},
+  "src": {
+    "3": "2b8650de",
+    "5": "ce250526",
+    "7": "283b5afe",
+    "8": "2d72037a",
+    "12": "09b345c0",
+    "13": "eae28490",
+    "16": "ed0307bb",
+    "18": "2882e49d",
+    "4.0": "6f181273"
+  }
+}

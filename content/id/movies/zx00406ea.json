@@ -1,0 +1,26 @@
+{
+  "id": "zx00406ea",
+  "lines": {
+    "3": "Sepertinya dia masuk ke bawah tanah lagi.",
+    "5": "Hampir saja... Baru kali ini aku melihat Corrupted seperti itu.",
+    "8": "Liv, bisa carikan informasi tentang Vassago? Kita butuh strategi yang lebih efektif kalau bertemu dengannya lagi.",
+    "10": "Tentu. Vassago, mekanoid bionik dari sebuah proyek eksperimen tingkat tinggi, bersifat ganas...",
+    "11": "Seluruh tubuhnya dipasangi sensor yang sangat peka terhadap gerakan, panas, bau, dan sinyal komunikasi gelombang pendek.",
+    "12": "Tapi sensor visualnya biasa saja. Kalau ingin menghindari Vassago, disarankan memasang umpan.",
+    "14": "Saat ini tidak ada yang bisa kita pakai sebagai umpan, kecuali...",
+    "16": "Lee, Kamui itu rekan kita, dan kita tidak meninggalkan rekan...",
+    "18": "Aku cuma bercanda."
+  },
+  "speakers": {},
+  "src": {
+    "3": "0ee4a548",
+    "5": "2693065c",
+    "8": "20477809",
+    "10": "56f0004a",
+    "11": "f7bd721d",
+    "12": "7fd746f8",
+    "14": "79f83da6",
+    "16": "a2dcf627",
+    "18": "7eecf8d3"
+  }
+}

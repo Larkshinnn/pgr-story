@@ -1,0 +1,32 @@
+{
+  "id": "zx00312ba",
+  "lines": {
+    "2": "Urgh...",
+    "4": "Sudah tidak sanggup lagi?",
+    "5": "Baiklah, untuk seseorang yang tak dikenal, kau memang tampil cukup baik.",
+    "6": "Anjing yang baik hanyalah anjing yang rela mati demi tuannya.",
+    "8": "Hah... hah...",
+    "10": "Kamui!",
+    "12": "Nggak apa-apa... Aku cuma...",
+    "14": "Sebaiknya kau istirahat, Nak.",
+    "15": "Hmph.",
+    "16": "Roland melirik penuh arti ke arah Kamui yang terengah-engah.",
+    "17": "Nah, kalau begitu... berikutnya..."
+  },
+  "speakers": {
+    "Estate Butler": "Kepala Pelayan Kediaman"
+  },
+  "src": {
+    "2": "d68213a5",
+    "4": "13922ad3",
+    "5": "a3650f23",
+    "6": "ee4858b8",
+    "8": "11d60097",
+    "10": "0674e41d",
+    "12": "e196f9e4",
+    "14": "e5ee134d",
+    "15": "8789dc28",
+    "16": "b4bf39b2",
+    "17": "245a73eb"
+  }
+}

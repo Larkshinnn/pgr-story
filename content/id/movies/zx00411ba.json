@@ -1,0 +1,22 @@
+{
+  "id": "zx00411ba",
+  "lines": {
+    "3": "Sinyal Liv menghilang di sekitar sini.",
+    "5": "Ada kendaraan Forsaken di sekitar fasilitas ini.",
+    "6": "Sisa-sisa Corrupted di sini memang tampak seperti ulah Forsaken.",
+    "7": "Kita makin dekat dengan Liv.",
+    "8": "Tunggu dulu, mungkin masih ada Corrupted yang bersembunyi di dalam pasir.",
+    "9": "Kita tidak mau terjepit di antara Forsaken dan Corrupted. Sebaiknya kita bersiap dulu sebelum masuk. Waktunya seharusnya masih cukup.",
+    "10": "...Ba...iklah."
+  },
+  "speakers": {},
+  "src": {
+    "3": "77aedce5",
+    "5": "8688df59",
+    "6": "1ff4d02a",
+    "7": "e61511b8",
+    "8": "24a3debe",
+    "9": "74354906",
+    "10": "f5efcbaa"
+  }
+}

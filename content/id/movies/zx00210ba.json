@@ -1,0 +1,34 @@
+{
+  "id": "zx00210ba",
+  "lines": {
+    "2": "Duar—",
+    "3": "Ledakan demi ledakan bergema dari belakang skuad Gray Raven.",
+    "5": "Citra satelit sudah tidak berguna, Liv, kita butuh rute baru!",
+    "7": "Baik! Memindai sebaran geografis dan menghitung ulang rute baru!",
+    "9": "Ketemu, ayo!",
+    "15": "Ini... stasiun kereta bawah tanah?",
+    "16": "Ya, cuma ini satu-satunya jalan di sekitar sini.",
+    "19": "Kereta bawah tanah... biasanya area dengan kepadatan virus rendah... tapi hasil pembacaan di sini tingginya tidak wajar.",
+    "20": "Pasti itu sebabnya Iron Maiden begitu sulit dilacak. Dia pasti bersembunyi di bawah tanah.",
+    "22": "Di sini tidak aman. Kalau kita tidak menemukan jalan keluar sebelum tempat ini runtuh...",
+    "24": "Lucia, ada sinyal Corrupted khusus yang bergerak ke arah kita dengan kecepatan tinggi!",
+    "26": "Mengerti...",
+    "27": "Bersihkan area ini dan bersiap untuk bertempur!"
+  },
+  "speakers": {},
+  "src": {
+    "2": "fead1b7a",
+    "3": "5d53bc63",
+    "5": "621325f8",
+    "7": "82b49b12",
+    "9": "2d45c3cb",
+    "15": "352dfca0",
+    "16": "3d2eb14a",
+    "19": "bf58fefe",
+    "20": "523c4af7",
+    "22": "a6660e56",
+    "24": "7414d3a3",
+    "26": "8e3d8e78",
+    "27": "043df1db"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "zx01622ba",
+  "lines": {
+    "3": "Menyusuri rute yang telah ditentukan, kalian berempat berjalan dengan waspada di antara reruntuhan yang bobrok.",
+    "7": "Tempat ini sama sekali berbeda dengan yang kuingat. Sudah berapa lama, ya?",
+    "8": "Benarkah? Bagiku, tempat ini terasa makin tidak asing, tapi aku tidak ingat kenapa.",
+    "9": "Mungkin kamu juga pernah ke sini, Lucia. Bahkan mungkin belum selama aku.",
+    "10": "Apa ini ada hubungannya dengan ingatanku yang disembunyikan?",
+    "11": "Lucia menunduk sambil memikirkan masalah itu.",
+    "13": "Awas!",
+    "15": "Liv menahannya tepat saat ia hendak menginjak ubin batu yang longgar.",
+    "16": "Sepertinya masih ada jebakan di sini.",
+    "17": "Lee menginjak sekilas salah satu ubin batu, membuat ubin yang retak itu jatuh ke dalam lubang. Saat melongok ke dalam lubang, kamu melihat dasarnya dipenuhi paku-paku merah.",
+    "18": "Kalau ada yang menginjaknya, ia pasti sudah jatuh tertusuk paku-paku itu.",
+    "19": "Jalan yang runtuh ini tidak bisa diputari... Ayo cari bahan untuk membuat jembatan darurat.",
+    "21": "Maaf, aku lengah. Sepertinya jebakan masih tersebar di sepanjang jalan. Kita harus berhati-hati.",
+    "22": "Kamu benar. Cari pasokan yang bisa kita pakai untuk melewati jebakan. Ayo, Komandan.",
+    "20.0": "(Mengangguk)"
+  },
+  "speakers": {},
+  "src": {
+    "3": "8610d3c4",
+    "7": "aac5c78e",
+    "8": "aa7a0708",
+    "9": "4316e8f0",
+    "10": "70dcd5da",
+    "11": "43384f2d",
+    "13": "a36c3007",
+    "15": "979aa5b5",
+    "16": "356e696c",
+    "17": "22497653",
+    "18": "c6d30f17",
+    "19": "6c35e7a5",
+    "21": "db6604b2",
+    "22": "7cf0ba61",
+    "20.0": "27b45e53"
+  }
+}

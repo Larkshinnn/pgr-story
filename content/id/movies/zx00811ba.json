@@ -1,0 +1,42 @@
+{
+  "id": "zx00811ba",
+  "lines": {
+    "4": "Liv, bisakah kamu menganalisis komposisi material di dalam ruang energi itu?",
+    "5": "Aku tidak bisa mengidentifikasi sifatnya, tapi aku sudah merekam semua data pengamatan. Nanti akan kuserahkan ke Markas.",
+    "7": "Warna ruang energinya berubah!",
+    "8": "Dari merah menjadi ungu.",
+    "10": "Apa yang harus kita lakukan?",
+    "11": "Sekarang kita tidak bisa berbuat apa-apa selain menunggu.",
+    "12": "Mari kita percaya pada Kamui.",
+    "17": "Rekan-rekanmu menunggu kepulanganmu.",
+    "18": "Tapi mereka tidak tahu apa yang selama ini kau alami.",
+    "19": "...Jangan omong kosong, setidaknya rencanaku sudah tuntas.",
+    "20": "Kau masih saja naif. Memang, kau sudah menahan infeksi virus dengan kekuatan Tenebrion, tapi apa kau benar-benar bisa mengklaim semua itu sebagai jasamu sendiri?",
+    "21": "Aku akui, aku memang butuh bantuanmu waktu itu...",
+    "22": "Bukan, bukan itu maksudku.",
+    "23": "Kita selalu satu, tapi keberadaanmu telah membuktikan betapa rapuhnya tubuh ini.",
+    "24": "Tapi aku, aku berbeda. Yang kudambakan adalah kekuatan mutlak.",
+    "25": "Dan karena itulah, aku lebih kuat darimu.",
+    "9.0": "Kelihatannya menyeramkan."
+  },
+  "speakers": {},
+  "src": {
+    "4": "87b53a12",
+    "5": "cd8a7ade",
+    "7": "c93c5426",
+    "8": "2fe4ce42",
+    "10": "e47adb1c",
+    "11": "e92f7d57",
+    "12": "97015658",
+    "17": "2da61472",
+    "18": "d9da0193",
+    "19": "3b95b24d",
+    "20": "264c2205",
+    "21": "7453a155",
+    "22": "a0b63570",
+    "23": "fd5c7eb2",
+    "24": "3a475a17",
+    "25": "5b61d0c6",
+    "9.0": "9b96dc8d"
+  }
+}

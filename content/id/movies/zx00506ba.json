@@ -1,0 +1,32 @@
+{
+  "id": "zx00506ba",
+  "lines": {
+    "5": "Ah, ini...",
+    "8": "Proyektornya nyala lagi sendiri?",
+    "11": "Sepertinya perangkat ini tidak serapuh yang kita kira.",
+    "12": "Efek EMP-nya cuma bertahan sekitar satu menit.",
+    "13": "Dan persediaan kita tinggal sedikit.",
+    "16": "Bisakah kita mencari Liv selagi proyektornya memulai ulang?",
+    "17": "Kecil kemungkinannya, tapi kita bisa mencoba mencari sumber kendali proyektor-proyektor ini.",
+    "20": "Oke, saatnya beraksi!",
+    "23": "Dengan bantuanku, proyektornya bakal hancur dua kali lebih cepat!",
+    "25": "Kamui! Tunggu!",
+    "28": "Lucia...",
+    "29": "Jangan biarkan Kamui lepas dari pengawasan."
+  },
+  "speakers": {},
+  "src": {
+    "5": "27eaa62a",
+    "8": "6440dda6",
+    "11": "aee692f8",
+    "12": "23bbe77d",
+    "13": "092f982e",
+    "16": "233ef501",
+    "17": "e6b90ee2",
+    "20": "e8393ba1",
+    "23": "ff63748f",
+    "25": "8ea6f26d",
+    "28": "d56ae069",
+    "29": "20e6d09b"
+  }
+}

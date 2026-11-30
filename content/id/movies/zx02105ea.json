@@ -1,0 +1,22 @@
+{
+  "id": "zx02105ea",
+  "lines": {
+    "3": "Satu Corrupted mencoba menyelinap dari belakangmu, tapi Vera memakukannya ke dinding logam perahu dengan tombak panjinya sebelum benda itu sempat menyentuhmu.",
+    "4": "Setelah memastikan benda itu tidak bergerak lagi, dia menendangnya keluar dari perahu.",
+    "7": "Sebagian dari mereka bukan mekanoid asli kota ini.",
+    "8": "Aneh. Kalau begitu, dari mana sebenarnya asal Corrupted yang kita temui tadi?",
+    "10": "Kawanan Corrupted mendekati kota, mengepungnya dengan teratur.",
+    "11": "Pemandangan itu saja sudah cukup untuk membuat siapa pun bergidik.",
+    "5.0": "Corrupted ini..."
+  },
+  "speakers": {},
+  "src": {
+    "3": "6752376b",
+    "4": "a86fd826",
+    "7": "5b423042",
+    "8": "df91190f",
+    "10": "0cebf3cf",
+    "11": "7f5585d1",
+    "5.0": "4c17a3d2"
+  }
+}

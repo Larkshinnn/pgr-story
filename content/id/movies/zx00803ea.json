@@ -1,0 +1,26 @@
+{
+  "id": "zx00803ea",
+  "lines": {
+    "4": "Hmph.",
+    "5": "Perlawanan yang sia-sia.",
+    "7": "Kau sungguh mengira bisa menahan infeksi virus sekaligus Tenebrion hanya dengan tekadmu?",
+    "8": "...Aku juga nggak pernah berpikir begitu.",
+    "9": "Lalu pernahkah kau memikirkan, tanpa bantuanku, kau akan berada di mana sekarang?",
+    "10": "Apa pun yang terjadi, aku nggak akan berhenti berharap. Aku nggak akan pernah jadi Corrupted.",
+    "11": "Hah, omong kosong belaka. Yah, setidaknya itu satu kelebihanmu.",
+    "13": "Tumben kau mau memujiku.",
+    "15": "Aku akan menikmati saat-saat kejatuhanmu."
+  },
+  "speakers": {},
+  "src": {
+    "4": "8789dc28",
+    "5": "526c4711",
+    "7": "a4977be1",
+    "8": "54e65933",
+    "9": "8db935d5",
+    "10": "a54f7267",
+    "11": "013bb44e",
+    "13": "3816284f",
+    "15": "1012cbae"
+  }
+}

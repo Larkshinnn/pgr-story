@@ -1,0 +1,28 @@
+{
+  "id": "zx00911ba",
+  "lines": {
+    "3": "Semua platform sudah distabilkan...",
+    "5": "Denyut energi terdeteksi di inti pusat!",
+    "8": "Petir merah tua menyambar permukaan platform, menciptakan banyak musuh yang terbentuk dari Punishing Heteromer—",
+    "11": "Kami akan mengurus musuh-musuh ini...",
+    "12": "Kalian fokus saja pada inti itu.",
+    "13": "Gray Raven, kami mengandalkan kalian!",
+    "15": "Hmph. Kalau benda ini memang punya kesadaran sendiri...",
+    "16": "Ayo kita tunjukkan tekad kuat kita padanya!",
+    "17": "Ayo!"
+  },
+  "speakers": {
+    "Construct Squad Leader": "Pemimpin Regu Construct"
+  },
+  "src": {
+    "3": "1f9adbab",
+    "5": "564fabdd",
+    "8": "77345287",
+    "11": "662f1cab",
+    "12": "42207321",
+    "13": "73b7f004",
+    "15": "2a217cab",
+    "16": "39a8de7e",
+    "17": "58c13cfd"
+  }
+}

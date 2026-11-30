@@ -1,0 +1,47 @@
+{
+  "id": "zx01003ea",
+  "lines": {
+    "3": "Setelah memecahkan atap kaca, para anggota Gray Raven melompat masuk ke gerbong, mengejutkan para penumpang di dalamnya.",
+    "5": "Yang menyambutmu bukanlah kompartemen sempit dan pengap seperti yang kamu bayangkan—",
+    "6": "Gerbong bertingkat dua yang luas dan mewah itu dihiasi deretan lukisan di sepanjang dindingnya. Bahkan tangga yang menghubungkan kedua lantainya pun terbuat dari kayu berkualitas tinggi.",
+    "7": "Orang-orang ini masih menjalani hidup bermewah-mewahan, padahal mereka berada di kereta yang dibuat untuk melarikan diri dari bencana.",
+    "9": "...Rasanya seperti Zaman Keemasan hidup kembali...",
+    "10": "Sungguh... mewah.",
+    "11": "S-siapa mereka?!",
+    "12": "Apa mereka tadi bertarung di atas kereta?",
+    "13": "Apa mereka...",
+    "14": "Mohon tenang sebentar.",
+    "15": "Seorang pria jangkung yang tampaknya adalah pemimpin mereka langsung membungkam kerumunan hanya dengan satu kalimat.",
+    "17": "Saya Aston. Yang berdiri di samping saya adalah pemimpin Akdilek Commercial Alliance, Jamilah.",
+    "18": "Gadis muda anggun yang berdiri di sampingnya mengangguk pelan. Tak seorang pun bisa melihat ekspresinya karena wajahnya tertutup cadar putih.",
+    "19": "Izinkan kami menyampaikan sambutan terhangat, Babylonia.",
+    "20": "Selamat datang di Asslam, Sang Mesin Abadi.",
+    "8.0": "Wah, ini di luar dugaan...",
+    "8.1": "Wah, berkilauan!",
+    "16.0": "Lalu, Anda siapa?"
+  },
+  "speakers": {
+    "Noble Woman": "Wanita Bangsawan",
+    "Noble Man": "Pria Bangsawan"
+  },
+  "src": {
+    "3": "f17da94e",
+    "5": "88724a37",
+    "6": "394960f5",
+    "7": "78b73e8e",
+    "9": "0b02b915",
+    "10": "58a07d6e",
+    "11": "6e55dbb5",
+    "12": "a64836c5",
+    "13": "5ea34655",
+    "14": "ebceeb72",
+    "15": "4482d9c3",
+    "17": "5630797c",
+    "18": "d8298cd6",
+    "19": "00f58df5",
+    "20": "3fd0c8d1",
+    "8.0": "27a161c4",
+    "8.1": "2a988736",
+    "16.0": "32eb6d20"
+  }
+}

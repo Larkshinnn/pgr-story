@@ -1,0 +1,38 @@
+{
+  "id": "zx00612ea",
+  "lines": {
+    "4": "Ugh... kekuatan... macam apa ini...",
+    "7": "Sudah kubilang, jangan macam-macam denganku.",
+    "10": "Lucia... sudah cukup... terima kasih...",
+    "13": "Kalau begitu, misi pemurnian dimulai. Target: anggota Strike Hawk, Kamui.",
+    "15": "Menghubungkan—",
+    "18": "Tunggu, Bianca.",
+    "22": "...Anda datang untuk memohon ampun baginya?",
+    "26": "Bisa dibilang begitu.",
+    "29": "Chrome...",
+    "30": "Kamui, aku tahu apa yang kamu rencanakan... Beri aku waktu, bertahanlah.",
+    "34": "Saya rasa tidak ada yang bisa mengubah hasilnya, Pemimpin Strike Hawk.",
+    "38": "Ada, hanya saja tingkat izin keamanannya agak tinggi...",
+    "43": "Itu tidak lebih dari sekadar hipotesis...",
+    "47": "Benar, tapi tindakan para Ascendant sudah membuktikan keberadaannya. Itu bisa membantu kondisi Kamui.",
+    "48": "Aku akan mencoba mengurus pengajuan dan dokumennya..."
+  },
+  "speakers": {},
+  "src": {
+    "4": "e1af537d",
+    "7": "3f34ba64",
+    "10": "246223dd",
+    "13": "bb607bc9",
+    "15": "d0e67629",
+    "18": "b6e1dcd8",
+    "22": "e10d8d17",
+    "26": "e5b545b8",
+    "29": "ad0e577f",
+    "30": "6b786690",
+    "34": "ad0813dc",
+    "38": "316611c4",
+    "43": "af44743b",
+    "47": "e8307456",
+    "48": "d674b1d4"
+  }
+}

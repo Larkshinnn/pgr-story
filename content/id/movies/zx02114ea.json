@@ -1,0 +1,20 @@
+{
+  "id": "zx02114ea",
+  "lines": {
+    "3": "Setelah menyingkirkan semua rintangan di jalan, kalian menemukan jejak Lamia di jalur menuju observatorium.",
+    "4": "Goresan panjang dan dalam membekas di dinding logam, jejak yang hanya bisa dibuat oleh pedang kembarnya.",
+    "6": "Dia memang mengincar data reaktor titik nol.",
+    "8": "Benarkah?",
+    "9": "Mau tak mau, kamu bertanya pada dirimu sendiri.",
+    "10": "Hanya saja, tak seorang pun bisa menjawabmu sekarang."
+  },
+  "speakers": {},
+  "src": {
+    "3": "0053c915",
+    "4": "3ece51be",
+    "6": "103320f4",
+    "8": "a1f05094",
+    "9": "cf63a535",
+    "10": "0f999e50"
+  }
+}

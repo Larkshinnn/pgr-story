@@ -1,0 +1,38 @@
+{
+  "id": "zx00412ea",
+  "lines": {
+    "4": "Hah... Hah... Akhirnya...",
+    "5": "Kok Vassago bisa melacak kita dari sejauh itu, ganas banget pula? Apa karena kita pernah menghajarnya sekali?",
+    "6": "Tentu saja. Ini rencana Watanabe, memanfaatkan sifat Vassago... Harusnya aku sudah sadar.",
+    "7": "Eh? Sifat apa?",
+    "9": "...Kurasa bukan itu yang sebenarnya mereka incar.",
+    "10": "Benar.",
+    "11": "Waktu itu, dia bersikeras memberi hadiah kepada Komandan. Sekotak mint liar yang baunya menyengat.",
+    "12": "Ternyata itu memang rencananya sejak awal.",
+    "13": "Sekarang aku ngerti! Tega-teganya dia?! Padahal kelihatannya cuma bapak-bapak paruh baya yang nggak berbahaya!",
+    "16": "Sekarang sudah terlambat. Inilah akibatnya mempercayai Watanabe.",
+    "17": "Aku tidak akan membiarkan Liv terancam bahaya lebih jauh lagi.",
+    "18": "Mereka belum mengajukan syarat apa pun, artinya mereka tidak membuka ruang negosiasi. Dalam situasi seperti ini, aku hanya melihat satu akhir...",
+    "20": "Perang.",
+    "8.0": "Peka terhadap getaran.",
+    "8.1": "Peka terhadap bau."
+  },
+  "speakers": {},
+  "src": {
+    "4": "0120127e",
+    "5": "5878410a",
+    "6": "a1c7034b",
+    "7": "eefae35e",
+    "9": "bf4b6f61",
+    "10": "fa5dffad",
+    "11": "93d412f2",
+    "12": "dc16f7a8",
+    "13": "87fb2626",
+    "16": "95e94d06",
+    "17": "365d8b02",
+    "18": "85bb4199",
+    "20": "c7a0bb51",
+    "8.0": "53fc566a",
+    "8.1": "03c8f694"
+  }
+}

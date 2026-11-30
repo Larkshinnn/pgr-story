@@ -1,0 +1,42 @@
+{
+  "id": "zx00605ba",
+  "lines": {
+    "5": "Kepadatan virus di area ini tiba-tiba melonjak...",
+    "6": "Ugh...",
+    "7": "Kamui, kamu baik-baik saja?",
+    "8": "Aku nggak apa-apa. Mungkin Inver-Device-ku nggak bisa beradaptasi secepat punya kalian...",
+    "11": "Seharusnya tidak apa-apa, laju kenaikan kepadatan ini semestinya belum kritis.",
+    "12": "Tapi kita tetap harus memeriksanya untuk berjaga-jaga. Liv, bisa tolong pantau status M.I.N.D. semua orang di sini?",
+    "16": "Dimengerti.",
+    "17": "Hm...?",
+    "20": "Ada apa?",
+    "23": "Gelombang M.I.N.D. Kamui... aneh...",
+    "26": "Maksudmu \"aneh\" apa? Hei, aku nggak minta dilahirkan begini!",
+    "30": "Haha, ketahuan juga aku.",
+    "31": "Hebat, Liv. Kau memang Construct yang luar biasa.",
+    "34": "Kau bilang apa?! Nggak akan kubiarkan tiran sepertimu menampakkan diri.",
+    "37": "Konsentrasi Punishing Virus-ku meningkat pesat belakangan ini... Sekarang aku bisa bergerak jauh lebih lama...",
+    "38": "Kau tahu apa artinya ini?",
+    "41": "Aku tahu waktuku nggak banyak lagi. Nggak perlu kau kasih tahu!"
+  },
+  "speakers": {},
+  "src": {
+    "5": "2acbd1f3",
+    "6": "848a5fe3",
+    "7": "e3aef132",
+    "8": "ce9e90c6",
+    "11": "5411876e",
+    "12": "9b95726a",
+    "16": "0b597c16",
+    "17": "0a072b89",
+    "20": "ce8533df",
+    "23": "7da0bfcd",
+    "26": "efa2e504",
+    "30": "8165c812",
+    "31": "5adddba0",
+    "34": "fc8b7523",
+    "37": "08697168",
+    "38": "5f82878b",
+    "41": "02bb15a0"
+  }
+}

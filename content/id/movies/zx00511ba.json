@@ -1,0 +1,50 @@
+{
+  "id": "zx00511ba",
+  "lines": {
+    "4": "Watanabe dan para Forsaken berdiri diam dalam kegelapan. Liv berdiri di belakang mereka dengan mata terpejam, tak bergerak seperti batu.",
+    "5": "Banyak kabel menjulur dari Inver-Device milik Liv, menghubungkannya ke wadah kesadaran pusat.",
+    "8": "Watanabe, aku butuh penjelasan...",
+    "11": "Dia... menghubungkan dirinya ke wadah kesadaran pusat dan menyelamatkan semua kesadaran orang-orangku yang ada di dalamnya.",
+    "12": "Tapi dia sendiri... tidak berhasil lolos.",
+    "13": "Kami sudah mencoba. Tapi dengan teknologi kami, kami tidak bisa terhubung ke M.I.N.D.-nya untuk menyelamatkannya.",
+    "14": "Apa kalian memaksanya melakukan itu?",
+    "17": "Lucia, itu tidak penting sekarang—",
+    "18": "Kamui, awasi mereka! Jangan biarkan siapa pun kabur sebelum kita selesai!",
+    "21": "Siap!",
+    "24": "Sekarang hanya kita, Gray Raven, yang bisa menyelamatkan Liv.",
+    "27": "Komandan, kami butuh bantuanmu. Ayo selamatkan Liv.",
+    "30": "Aktivitas output Mind Beacon telah diatur ke maksimum...",
+    "31": "Menginisialisasi modul tautan kesadaran...",
+    "32": "Protokol tautan kesadaran terkirim...",
+    "33": "Menyinkronkan Construct (1/3)...",
+    "34": "Menyinkronkan Construct (2/3)...",
+    "35": "Menyinkronkan Construct (3/3)...",
+    "36": "Nomor Versi Target: BPN-08",
+    "28.0": "(Aktifkan Mind Beacon)"
+  },
+  "speakers": {
+    "System": "Sistem"
+  },
+  "src": {
+    "4": "a18f1aef",
+    "5": "26f49c38",
+    "8": "822098d5",
+    "11": "430ea601",
+    "12": "93ec9ad4",
+    "13": "25234c33",
+    "14": "896ff034",
+    "17": "e8554863",
+    "18": "0d7b69c2",
+    "21": "8bff84ae",
+    "24": "e22a7df0",
+    "27": "86a62aef",
+    "30": "e76dc52c",
+    "31": "3b6d213d",
+    "32": "81ffc41e",
+    "33": "c9d4c29a",
+    "34": "96b0aadf",
+    "35": "2d84fa1c",
+    "36": "22aacc4c",
+    "28.0": "7735be51"
+  }
+}

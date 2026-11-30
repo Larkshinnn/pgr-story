@@ -1,0 +1,26 @@
+{
+  "id": "zx00701ea",
+  "lines": {
+    "5": "Sepertinya tidak ada pemulung di sekitar sini.",
+    "6": "Hanya ada Corrupted.",
+    "7": "Perangkat-perangkat itu awalnya milik Sicilian Energy Station, dipakai untuk menyurvei dan mengekstraksi sumber daya bawah tanah.",
+    "8": "Tapi stasiun itu sudah meninggalkan perangkat-perangkat tersebut.",
+    "9": "Maksudmu, ada yang mencurinya lalu menaruhnya di sini?",
+    "10": "Kemungkinan besar.",
+    "13": "Kalau ditelusuri dari sini, ini tidak mungkin rencana Kamui. Artinya, ada pihak lain yang sudah mengincar area ini jauh sebelum Kamui.",
+    "16": "Aku khawatir mungkin ada fasilitas seperti kuil waktu itu... Aku akan memperluas area pengawasan semaksimal mungkin untuk menjamin keamanan kita.",
+    "17": "Sinyal lokasi menunjukkan Kamui bergerak makin jauh ke dalam. Kita harus terus bergerak."
+  },
+  "speakers": {},
+  "src": {
+    "5": "c18d45f3",
+    "6": "c2485547",
+    "7": "fc196997",
+    "8": "0c6ad5cd",
+    "9": "ad350f49",
+    "10": "56d0c461",
+    "13": "e631525f",
+    "16": "4d5e8c24",
+    "17": "f43063fc"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "zx00505ba",
+  "lines": {
+    "5": "Tidak bisa begini. Mematikannya satu per satu dengan tangan terlalu tidak efisien. Mungkin ada sampai ratusan perangkat seperti ini di sini.",
+    "6": "Bagaimana kalau kita pakai granat EMP seperti di Museum Estate?",
+    "7": "Itu perlengkapan Strike Hawk. Bukan Gray Raven.",
+    "8": "Tapi aku tahu kamu punya kebiasaan menyimpan setidaknya satu dari setiap perangkat baru yang kamu temukan.",
+    "10": "Kau memang lain dari yang lain, Kapten.",
+    "11": "Tapi satu EMP saja tidak akan banyak membantu. Itu juga harus diledakkan di lokasi yang tepat.",
+    "12": "Kita coba saja."
+  },
+  "speakers": {},
+  "src": {
+    "5": "738af665",
+    "6": "7ade38c2",
+    "7": "4e77c909",
+    "8": "357df834",
+    "10": "c42779f0",
+    "11": "d01b0aff",
+    "12": "7eed707c"
+  }
+}

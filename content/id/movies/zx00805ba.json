@@ -1,0 +1,34 @@
+{
+  "id": "zx00805ba",
+  "lines": {
+    "4": "Ada yang datang dari belakang!",
+    "7": "Penyergapan?",
+    "8": "Mekanoid baru... Itu...!",
+    "9": "Kepala pelayan dari Museum Estate. Modelnya sama.",
+    "11": "Hati-hati. Mereka tidak datang dengan niat damai.",
+    "13": "Ini makin membuktikan bahwa mesin-mesin ini ditinggalkan Roland untuk menghentikan langkah kita.",
+    "14": "Sepertinya Roland benar-benar tidak ingin kita mencapai Kamui lebih dulu darinya.",
+    "16": "Kita tidak boleh membiarkan Kamui jatuh ke tangan para Ascendant.",
+    "20": "Akan kumanfaatkan sebaik-baiknya frame baru pemberian Markas ini.",
+    "21": "Ingat waktunya, kita harus menyelesaikan ini dengan cepat.",
+    "23": "Saya tidak akan membiarkan kalian menghalangi jalan tuan saya.",
+    "24": "Saya Roseblade, dan kalian tidak akan bisa lewat.",
+    "17.0": "Kalahkan dia, lalu lanjut."
+  },
+  "speakers": {},
+  "src": {
+    "4": "aa8e6d1a",
+    "7": "c9c4ed4b",
+    "8": "b1267018",
+    "9": "28254404",
+    "11": "a5e8d887",
+    "13": "a5558a64",
+    "14": "1720d58f",
+    "16": "530b19c4",
+    "20": "c111adf0",
+    "21": "8d619b89",
+    "23": "1472d823",
+    "24": "96f971b3",
+    "17.0": "8e051f92"
+  }
+}

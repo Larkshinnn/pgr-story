@@ -1,0 +1,52 @@
+{
+  "id": "zx01210ba",
+  "lines": {
+    "3": "Tak lama setelah perang dimulai, lingkar luar kota sudah terjerumus dalam kekacauan. Jeritan riuh para Corrupted dan dentang senjata menjadi satu-satunya hal yang memenuhi udara.",
+    "4": "Awalnya, skuad-skuad Babylonia tidak terlalu kesulitan menangkis para Corrupted, tetapi kemudian mereka mulai berdatangan berbondong-bondong. Jumlah Corrupted terus bertambah, dan keadaan pun tak terkendali.",
+    "7": "Seandainya aku masih punya senjata...",
+    "8": "Jadi beginilah akhirnya...",
+    "10": "Kedua Construct ini terpisah dari skuad mereka. Kewalahan oleh gempuran Corrupted, mereka terlepas dari formasi dan dikejar sampai ke sebuah sudut jalan.",
+    "13": "Urgh!",
+    "17": "Jangan berani-berani menyerah, dasar bodoh!",
+    "18": "Satu Corrupted hendak menyerang kedua Construct itu ketika sebongkah beton bertulang menghantamnya hingga terlempar ke udara. Keduanya tertegun, sebelum menyadari bahwa mereka telah diselamatkan.",
+    "19": "Saat menoleh ke arah datangnya bongkahan itu, mereka melihat seorang wanita bertubuh tegap berlari menghampiri. Dia membantu mereka berdiri dan mulai memeriksa luka-luka mereka.",
+    "22": "Terima kasih... Eh, boleh saya tahu Anda siapa?",
+    "24": "Aku pemimpin salah satu skuad di Support Force. Panggil saja aku Bridget.",
+    "25": "Support Force!?",
+    "29": "Otot sebesar itu cuma buat support?!",
+    "30": "Kata \"Support Force\" memunculkan pertanyaan tak terhitung di benak kedua Construct itu. Sepengetahuan para Construct, Support Force terdiri dari prajurit biasa atau rekrutan baru.",
+    "31": "Bahwa Construct sekuat Bridget bisa menjadi anggota Support Force sama sekali di luar bayangan mereka.",
+    "35": "Yah, harus ada yang mengerjakan tugas support di sini.",
+    "36": "Bridget tampaknya sudah terbiasa dengan pertanyaan semacam ini. Dia mengutak-atik kedua Construct itu sambil menjawab.",
+    "37": "Eh, iya... masuk akal.",
+    "38": "Kedua Construct itu mengangguk ragu, masih linglung. Begitu selesai memperbaiki mereka, Bridget bergegas pergi.",
+    "39": "Bos, Gray Raven dan beberapa skuad sudah tiba di titik pencegatan!",
+    "41": "Kalau begitu, ayo cepat ke lokasi bantuan berikutnya!"
+  },
+  "speakers": {
+    "Support Force Member": "Anggota Support Force"
+  },
+  "src": {
+    "3": "042a13e6",
+    "4": "8476ab42",
+    "7": "67c03435",
+    "8": "7f119506",
+    "10": "88d30a1a",
+    "13": "93882e00",
+    "17": "f7d83816",
+    "18": "a55f16b2",
+    "19": "3134bc0b",
+    "22": "71a19098",
+    "24": "b63d33a8",
+    "25": "e524cbf3",
+    "29": "6f8ba0be",
+    "30": "b4afb5e5",
+    "31": "4f57ad2e",
+    "35": "62851051",
+    "36": "c03e1699",
+    "37": "a21ca9c5",
+    "38": "49ef4919",
+    "39": "948bf0d7",
+    "41": "69837c2c"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "zx00111ba",
+  "lines": {
+    "5": "Apa yang ingin kau sampaikan lewat grafiti-grafiti ini?",
+    "6": "K-kau... meminta... seorang seniman...",
+    "7": "...menjelaskan... karyanya... sendiri...? Dasar... amatir... hehe...",
+    "9": "Percuma... kalian... mencoba... mencari makna... di Bumi ini...",
+    "10": "Karena... manusia sudah gagal... Bumi... bukan lagi... milik manusia... Kalian saja yang... tidak bisa menerimanya...",
+    "11": "Zaman baru... para... mesin... sudah mulai... berputar rodanya... di Bumi...",
+    "13": "Maksudmu semua mesin akan diperbudak Punishing Virus? Mimpi saja sana... Ini cuma buang-buang waktu.",
+    "14": "Begitu... ya...? Hehe...",
+    "15": "Aku... adalah... mesin... yang bebas... berkehendak bebas... Aku telah... dicerahkan... oleh... Sagemachina...",
+    "16": "Tidakkah kalian... sadar? Hehe...",
+    "17": "Sang Sage... telah meramalkan... kehendak mesin... sebagai satu-satunya kehendak di masa depan...",
+    "20": "Apa kamu pernah melihat \"Sagemachina\" ini?",
+    "21": "B-belum... Hehe...",
+    "25": "Tapi... aku sudah... melihat... jejak-jejak... filosofinya...",
+    "26": "Aku akan... menyebarkannya... lebih jauh...",
+    "27": "Kalian semua... hanyalah beberapa... kerikil... tak berarti... di jalan...",
+    "28": "Jangan... lagi... menginvasi... dunia baru kami..."
+  },
+  "speakers": {
+    "Graffiti Artist": "Seniman Grafiti"
+  },
+  "src": {
+    "5": "cbfa0a0c",
+    "6": "bd40e26e",
+    "7": "002f6b63",
+    "9": "364ae610",
+    "10": "a51ba34b",
+    "11": "3bf54a9c",
+    "13": "aa463881",
+    "14": "0fdaf4bf",
+    "15": "30b55b95",
+    "16": "5ddefa53",
+    "17": "cab9f95e",
+    "20": "860ab8ca",
+    "21": "c22036c9",
+    "25": "5c0050e9",
+    "26": "b65b9dac",
+    "27": "e3f4ae1a",
+    "28": "0c483edf"
+  }
+}

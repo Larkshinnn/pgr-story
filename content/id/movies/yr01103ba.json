@@ -1,0 +1,42 @@
+{
+  "id": "yr01103ba",
+  "lines": {
+    "3": "Pelabuhan No.9 - Malam.",
+    "6": "...L'Isle-Adam... Datanya hilang. Lupakan saja. Chrome, frame-mu dimodifikasi lagi. Bagaimana rasanya?",
+    "9": "Sangat baik.",
+    "12": "Kamu sangat menjanjikan. Saya tahu misi ini diberikan oleh Hassen, tapi kamu belum lupa kepada siapa kamu harus melapor, bukan?",
+    "15": "Saya akan menjalankan tugas dan melaporkan hasilnya sesuai pedoman.",
+    "18": "Sudah kamu pastikan rute \"kapal itu\"?",
+    "21": "Pelabuhan tujuannya sudah ditemukan. Kami telah mengurai sisa data dari awal Zaman Keemasan dan memperkirakan \"kapal\" itu akan berlabuh pukul 7.00 malam ini.",
+    "24": "Pokoknya, awasi timmu dengan ketat. Jangan biarkan mereka...",
+    "28": "*Derau statis*—",
+    "32": "Kapteeen!!!!",
+    "34": "Eh? Tersambung! Sudah kuduga, membanjiri kanal tim pasti berhasil!",
+    "40": "Ada apa, Kapten? Kau kelihatan kurang baik. Ada Corrupted di dekat situ? Tenang saja, aku segera ke sana!",
+    "43": "...Tidak. Kamu tersesat lagi, Kamui?",
+    "46": "Aku sudah di pelabuhan! Kau di mana? Di sini gelap gulita...",
+    "49": "...Nyalakan penglihatan malammu.",
+    "52": "Ah! Benar juga... Tunggu, ada sekumpulan mesin yang mengendap-endap... Hmm? Sepertinya aku tidak mendeteksi Corrupted di sekitar sini...",
+    "55": "Kirimkan koordinatmu, Kamui."
+  },
+  "speakers": {},
+  "src": {
+    "3": "9ce05a49",
+    "6": "4da61b52",
+    "9": "4e755aa4",
+    "12": "22e7f255",
+    "15": "83dd5b46",
+    "18": "a4b2ff3c",
+    "21": "c8ff5fb8",
+    "24": "31350d0c",
+    "28": "ca15282a",
+    "32": "36571bb1",
+    "34": "e98d7e1e",
+    "40": "231ea99a",
+    "43": "5d01a442",
+    "46": "d421d082",
+    "49": "19fc9fb6",
+    "52": "ed782b7b",
+    "55": "48f6c1b0"
+  }
+}

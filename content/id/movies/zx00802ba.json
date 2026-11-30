@@ -1,0 +1,18 @@
+{
+  "id": "zx00802ba",
+  "lines": {
+    "3": "Koneksi M.I.N.D. dengan frame baru stabil. Belum ada masalah.",
+    "4": "Lewat sini.",
+    "5": "Jumlah Corrupted di jalur kita terus bertambah. Kemungkinan besar sengaja ditinggalkan Roland untuk menghambat kita.",
+    "7": "Aku akan membuka jalan. Ayo, ikuti aku.",
+    "6.0": "Sebisa mungkin hindari pertarungan."
+  },
+  "speakers": {},
+  "src": {
+    "3": "6aafa495",
+    "4": "4d135bac",
+    "5": "7f6a361f",
+    "7": "d5ab454e",
+    "6.0": "06092132"
+  }
+}

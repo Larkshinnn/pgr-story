@@ -1,0 +1,26 @@
+{
+  "id": "zx01612ba",
+  "lines": {
+    "3": "Tak lama setelah meninggalkan kendaraan suplai, kamu mendapati jalanan dipenuhi duri-duri merah dan genangan cairan merah.",
+    "6": "Apa itu?",
+    "7": "Mungkin itu manifestasi dari Punishing Virus. Aku pernah melihat gambar serupa di basis data.",
+    "8": "Liv membentuk kubus dengan tangannya.",
+    "9": "Jauhi duri dan cairan itu. Keduanya mengandung virus berkonsentrasi tinggi.",
+    "11": "Ini menandakan kita sudah mendekati Zona Mati, jadi kita tidak boleh menyentuhnya.",
+    "12": "Kalau terlalu dekat dengan cairan merah itu, kamu akan mulai menunjukkan gejala infeksi. Sebaiknya hindari saja apa pun yang terjadi.",
+    "13": "Dimengerti. Bergerak dengan hati-hati.",
+    "10.0": "\"Jangan sampai rasa penasaran mengalahkan akal sehat...\""
+  },
+  "speakers": {},
+  "src": {
+    "3": "1abe48ba",
+    "6": "ce8533df",
+    "7": "e7ba1fff",
+    "8": "f3a688a0",
+    "9": "af14e495",
+    "11": "10d2f4b4",
+    "12": "9a02df16",
+    "13": "5735c395",
+    "10.0": "000564ae"
+  }
+}

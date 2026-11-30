@@ -1,0 +1,48 @@
+{
+  "id": "zx00103ba",
+  "lines": {
+    "4": "Semuanya, kita sudah sampai di koordinat pasokan senjata—ah, ini...",
+    "7": "Pemandangan yang menyeramkan.",
+    "8": "Para Construct di sini hancur berkeping-keping, dan bagian-bagian tubuh mereka berlumuran cat.",
+    "11": "Manusia... yang... menjijikkan itu...",
+    "12": "Apa... mereka datang... untuk merusak... karyaku lagi...?",
+    "16": "Lee berlutut, lalu menyentuh dan memeriksa grafiti itu dengan jarinya.",
+    "17": "Sebagian besar terdiri dari cairan vital Construct... dicampur pewarna industri, zat fluoresens, dan campuran pendingin.",
+    "18": "...Sepertinya mereka memakai cairan Construct bukan cuma untuk melukis grafiti jelek ini, tapi juga sebagai senjata.",
+    "21": "J-jelek...? Si dungu itu... Dia bilang karyaku... jelek...",
+    "24": "Senjata?",
+    "27": "Ya, senjata. Yang meledakkan para Construct ini kemungkinan besar adalah bom dari cat bertekanan.",
+    "28": "Setelah meledak, bom ini akan menurunkan suhu hampir seketika, sehingga target yang terkena jadi melambat.",
+    "31": "Memang. Mereka sampai menempuh cara sekeji ini untuk melawan umat manusia.",
+    "32": "Setuju.",
+    "35": "Memang tidak bisa berharap ada sedikit pun hati nurani pada para Corrupted...",
+    "36": "Tidak ada kata damai antara kita dan mereka... Liv, pemindaian areanya sudah selesai?",
+    "39": "Sudah! Komponen Levi-Gun yang disebut regu pemasok tadi ada di dekat sini.",
+    "29.0": "Sepertinya ia terus belajar dan berevolusi.",
+    "29.1": "Benar-benar monster."
+  },
+  "speakers": {
+    "Voice in the dark": "Suara dalam Kegelapan"
+  },
+  "src": {
+    "4": "3c544346",
+    "7": "57525660",
+    "8": "61298d0b",
+    "11": "c7c96f7f",
+    "12": "cea6f8b8",
+    "16": "253a36d2",
+    "17": "9f6a2a2c",
+    "18": "fb8994f2",
+    "21": "0678c791",
+    "24": "16921755",
+    "27": "9b25f047",
+    "28": "e341f379",
+    "31": "f70bdc85",
+    "32": "a4046c31",
+    "35": "676564a5",
+    "36": "09bcdf2f",
+    "39": "e9069f55",
+    "29.0": "76e3c691",
+    "29.1": "6d270af4"
+  }
+}

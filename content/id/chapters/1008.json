@@ -1,0 +1,54 @@
+{
+  "id": 1008,
+  "name": "08 Ditelan Kegelapan",
+  "stages": {
+    "100801": {
+      "name": "Fajar",
+      "description": "Dengan wewenang Dewan Babylonia, saya perintahkan skuad Gray Raven untuk segera mundur!"
+    },
+    "100802": {
+      "name": "Potensi yang Terbuka",
+      "description": "Dengan \"bantuan\" sang presiden, Gray Raven memperoleh pasokan dan melanjutkan perjalanan."
+    },
+    "100803": {
+      "name": "Rintangan",
+      "description": "Situasinya makin memburuk. Gray Raven memutuskan untuk menyusup dengan cara khusus."
+    },
+    "100804": {
+      "name": "Tiruan",
+      "description": "Jauh di dalam reruntuhan, Gray Raven bertemu Nozzle, robot yang seharusnya sudah diamankan."
+    },
+    "100805": {
+      "name": "Mawar yang Menangis",
+      "description": "Setelah Nozzle, muncul robot kepala pelayan dengan model yang sama seperti kepala pelayan di Museum Estate. Tampaknya \"seseorang\" tidak ingin Gray Raven menemukan Kamui."
+    },
+    "100806": {
+      "name": "Jalan Siksaan",
+      "description": "Terbukti bahwa para Corrupted itu dibuat oleh Roland dengan cara yang tidak diketahui. Tiba-tiba, Lee meninggalkan tim, seperti yang pernah dilakukan Kamui."
+    },
+    "100807": {
+      "name": "Sisa-Sisa",
+      "description": "Lee tidak merespons koneksiku, ada yang tidak beres."
+    },
+    "100808": {
+      "name": "Ujian Siksaan",
+      "description": "Kau akan membayar semua ini."
+    },
+    "100809": {
+      "name": "Keadilan",
+      "description": "Bagaimana kau bisa menjamin yang keluar dari kaleng itu bukan monster?"
+    },
+    "100810": {
+      "name": "Perlawanan",
+      "description": "Aku nggak akan goyah oleh apa pun, aku cuma akan mengikuti tekadku sendiri. Aku belum kalah!"
+    },
+    "100811": {
+      "name": "Dilahap",
+      "description": "Aku melakukannya dengan tekadku sendiri, dan aku sudah berjuang seperti itu dari awal sampai sekarang!"
+    },
+    "100812": {
+      "name": "Cahaya dan Bayangan",
+      "description": "Karena kau adalah aku, dan aku adalah kau. Kita berdua sama-sama Kamui."
+    }
+  }
+}

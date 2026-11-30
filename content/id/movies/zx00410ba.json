@@ -1,0 +1,50 @@
+{
+  "id": "zx00410ba",
+  "lines": {
+    "4": "Watanabe memegang kemudi dan melaju pergi.",
+    "5": "Liv diam menatap cakrawala yang bergelombang oleh hawa panas. Rambutnya yang halus bak sutra berkibar diterpa angin panas, sementara tubuhnya terguncang mengikuti laju kendaraan yang tak rata.",
+    "7": "Kau jauh lebih tenang daripada yang kukira.",
+    "11": "Hei, Tuan Watanabe sedang bicara padamu.",
+    "13": "Saya menunggu permintaan maaf dari Tuan Watanabe.",
+    "15": "Apa? Kau—",
+    "19": "Hah, ternyata kau lebih tangguh daripada kelihatannya.",
+    "20": "Anda menculik saya. Karena itu, Anda menghadapi risiko perang dengan Babylonia.",
+    "21": "Ini bukan risiko yang sanggup Anda tanggung. Tidak untuk organisasi seukuran Forsaken.",
+    "22": "Kalau Anda butuh bantuan saya, seharusnya Anda memintanya kepada kami.",
+    "23": "Tapi Anda malah memisahkan kami dan membahayakan teman-teman saya.",
+    "29": "Kami tidak berniat menyakitimu.",
+    "30": "Tapi kami juga tidak peduli dengan keselamatanmu, dan tidak takut akan akibat dari perbuatan kami.",
+    "31": "Babylonia terlalu banyak berutang pada kami. Dan kami selalu siap untuk perang terbuka.",
+    "32": "Tapi saat ini, kami perlu memastikan peristiwa yang akan datang berhasil.",
+    "33": "Untuk itu, membahayakan teman-temanmu demi memperlambat para Corrupted—semua itu bagian dari rencana.",
+    "34": "Sejak awal, kau tidak punya pilihan lain selain mengikuti kami...",
+    "35": "Tuan Watanabe. Tolong hentikan mobilnya, saya akan pergi dari sini.",
+    "36": "...Tapi—",
+    "37": "Kalau kau memutuskan untuk membantu kami, setelah semua ini selesai, aku bisa mempertimbangkan... untuk meminta maaf padamu dan teman-temanmu."
+  },
+  "speakers": {
+    "Forsaken Soldier": "Prajurit Forsaken"
+  },
+  "src": {
+    "4": "19af667c",
+    "5": "a05d92fa",
+    "7": "2864b3ea",
+    "11": "270f131b",
+    "13": "b7c02383",
+    "15": "e92ae6bd",
+    "19": "a096d534",
+    "20": "3891def7",
+    "21": "a1542aa4",
+    "22": "8d0516a3",
+    "23": "941c18ed",
+    "29": "d97a58de",
+    "30": "3628c450",
+    "31": "90472bc5",
+    "32": "ffa54e33",
+    "33": "8ccd387a",
+    "34": "6176ee9e",
+    "35": "fd0eefe4",
+    "36": "1428dc04",
+    "37": "a0edf44b"
+  }
+}

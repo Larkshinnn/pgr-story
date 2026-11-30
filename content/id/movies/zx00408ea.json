@@ -1,0 +1,36 @@
+{
+  "id": "zx00408ea",
+  "lines": {
+    "3": "Beres!",
+    "5": "Hmph, kelihatannya kau masih saja nekat seperti dulu, Kamui.",
+    "7": "Liv, kau bisa menghubungi Babylonia sekarang...",
+    "10": "Apa?!",
+    "12": "Ledakan di pintu depan?",
+    "16": "Watanabe... Tunggu!",
+    "18": "Ck, dia kabur!",
+    "20": "Sekarang bukan waktunya mikirin Watanabe, lihat pemandangan di sini...",
+    "24": "Kayak banjir aja... Corrupted sebanyak ini, kau yakin ini bukan rencananya?",
+    "26": "Oi! Kalian mau mati di sini, orang-orang Babylonia? Lewat sini!",
+    "30": "Aku tahu di mana kita bisa dapat kendaraan untuk kabur dari sini. Lewat sini!",
+    "32": "Watanabe, kau yakin?",
+    "34": "Aku tahu apa yang kulakukan."
+  },
+  "speakers": {
+    "Forsaken Soldier": "Prajurit Forsaken"
+  },
+  "src": {
+    "3": "162f9c06",
+    "5": "fb0b0a47",
+    "7": "1a3a7514",
+    "10": "c99ab2e3",
+    "12": "87372fe3",
+    "16": "e5190ec8",
+    "18": "740dcf75",
+    "20": "ba49a354",
+    "24": "b1b9b7ec",
+    "26": "b8abd0d7",
+    "30": "85e3f348",
+    "32": "398c7c89",
+    "34": "d3890c0f"
+  }
+}

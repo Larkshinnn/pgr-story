@@ -1,0 +1,42 @@
+{
+  "id": "zx01634ba",
+  "lines": {
+    "4": "Komandan baik-baik saja?!",
+    "7": "Granat kejut Roland tidak menimbulkan luka apa pun. Sepertinya ia hanya bermaksud menghambat laju kalian.",
+    "9": "Jalan menuju Area Inti diblokir dari dalam. Tidak ada yang bisa kita lakukan dari sisi ini.",
+    "12": "Dengan jarak sejauh ini... kita tidak mungkin menyeberang tanpa peralatan terbang.",
+    "13": "Kalau begitu, percuma menunggu di sini. Ayo kembali ke permukaan dan lihat apakah Support Force membawa peralatan yang bisa kita pakai.",
+    "14": "Tidak kusangka dia lolos lagi... Sebenarnya apa yang dia incar?",
+    "18": "...Dimengerti. Kalau begitu, kita mundur dulu, Komandan.",
+    "22": "Lift di Area Inti bergemuruh saat bergerak turun.",
+    "27": "Fluktuasi energi abnormal pada frame-nya paling kentara dalam pertarungan barusan.",
+    "28": "Ini pernah terjadi sebelumnya, dan semakin sering. Meski belum menimbulkan masalah serius, dalam pertarungan itu sempat ada saat ketika Luna tidak bisa mengendalikan kekuatannya.",
+    "29": "Ia mengernyit, diam-diam memeriksa frame-nya, tidak mampu memahami dari mana anomali itu berasal.",
+    "30": "Sementara itu, Gabriel berdiri diam di belakang Luna, mengamatinya.",
+    "33": "Lift berhenti di lantai paling bawah. Gabriel melepas topinya dan memegangnya di depan dada, lalu mengangkat lengannya yang lain.",
+    "34": "Dengan gerakan anggun bak pembawa acara pertunjukan, kegelapan tersibak seperti tirai panggung, perlahan menyingkap wujud yang selama ini bersembunyi di dalam gelap.",
+    "36": "Semua ini demi Ascension-Network.",
+    "37": "Nona Luna, inilah jawaban saya atas pertanyaan Anda—",
+    "5.0": "Aku baik-baik saja."
+  },
+  "speakers": {},
+  "src": {
+    "4": "4ffdc1f4",
+    "7": "aa864b7f",
+    "9": "258fa41c",
+    "12": "8fcde30c",
+    "13": "d1c4bdc1",
+    "14": "e3bded37",
+    "18": "dd7e14da",
+    "22": "aba075fa",
+    "27": "87784497",
+    "28": "617112cb",
+    "29": "8c661d28",
+    "30": "661f1a98",
+    "33": "1cf4f27d",
+    "34": "88f43d0c",
+    "36": "349dd775",
+    "37": "9c4734b7",
+    "5.0": "53cf60ae"
+  }
+}

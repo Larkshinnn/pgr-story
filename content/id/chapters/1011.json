@@ -1,0 +1,66 @@
+{
+  "id": 1011,
+  "name": "11 Nona Ouroboros",
+  "stages": {
+    "101101": {
+      "name": "Pelayaran Malam",
+      "description": "Sepertinya kalian dalam masalah besar, Gray Raven."
+    },
+    "101102": {
+      "name": "Ruang Pelarian",
+      "description": "Begitu membuka mata, yang terlihat bukan langit-langit yang biasa. Tempat ini adalah ruang rahasia yang terkunci, dan ada tanda-tanda koneksi yang tidak biasa."
+    },
+    "101103": {
+      "name": "Pelabuhan",
+      "description": "Satu-satunya teks terkait membahas \"Opera\", sebuah bentuk seni yang pernah ada di dunia manusia sebelum pandemi."
+    },
+    "101104": {
+      "name": "Pasar Malam",
+      "description": "Kepompong kalengan! Tiga grub sekaleng!"
+    },
+    "101105": {
+      "name": "Waktu Tutup",
+      "description": "Siapa yang menculik Komandan? Jawabannya mungkin tersembunyi di kapal yang telah meninggalkan pelabuhan."
+    },
+    "101106": {
+      "name": "Muatan",
+      "description": "Bukan, benda itu namanya \"Huaxu\"."
+    },
+    "101107": {
+      "name": "Kendali",
+      "description": "Lucia, kamu cantik sekali dengan pakaian ini!"
+    },
+    "101108": {
+      "name": "Naik Panggung",
+      "description": "Para penonton memanjakan mata dengan sepasang perwujudan kecantikan Timur ini."
+    },
+    "101109": {
+      "name": "Si Bodoh",
+      "description": "Dan bagaimana kau bisa begitu yakin? Mesin hanyalah ciptaan manusia yang tak bernyawa, tanpa emosi dan pikiran."
+    },
+    "101110": {
+      "name": "Siapa yang Bermimpi",
+      "description": "Dengan Lucia sebagai wadahnya, Huaxu akan menjadi eksistensi yang sempurna."
+    },
+    "101111": {
+      "name": "Kebebasan",
+      "description": "Aku tidak memahami cinta. Akulah yang merampas kebebasanmu, yang selalu mengendalikanmu..."
+    },
+    "101112": {
+      "name": "Kowloong",
+      "description": "Kapal itu terapung-apung. Semua orang mengarahkan pandangan ke permukaan laut, bagai lukisan biru langit yang berkilauan di bawah matahari pagi."
+    },
+    "101113": {
+      "name": "Masa Depan yang Tak Diketahui",
+      "description": "Tim di Babylonia sedang bersiap untuk eksperimen frame baru sambil membahas arah ke depan."
+    },
+    "101114": {
+      "name": "Persiapan Matang",
+      "description": "Selain frame baru, Asimov juga sedang menyiapkan senjata rahasia lain untuk Nikola."
+    },
+    "101115": {
+      "name": "Penangkap di Ladang Gandum",
+      "description": "Para Ascendant berkumpul dan bersiap menuju pertempuran yang akan menentukan nasib mereka."
+    }
+  }
+}

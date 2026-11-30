@@ -1,0 +1,26 @@
+{
+  "id": "zx00611ba",
+  "lines": {
+    "4": "Menyedihkan, keluar dari sini saja kau tak bisa...",
+    "7": "Diam!",
+    "8": "Begitu aku menemukan \"Tenebrion\" dan membersihkan virus di dalam diriku, aku nggak akan butuh kau lagi... dan setelah itu...",
+    "11": "Masih saja bermimpi di siang bolong...",
+    "12": "Lihat, mereka makin dekat...",
+    "13": "Dan kalau mereka melihatmu dalam keadaan begini...",
+    "14": "Kita berdua akan \"didaur ulang\"...",
+    "17": "Aku nggak akan membiarkanmu... keluar lagi...",
+    "18": "Ngh..."
+  },
+  "speakers": {},
+  "src": {
+    "4": "32791ebe",
+    "7": "37fb578b",
+    "8": "9ca8755b",
+    "11": "fe5281da",
+    "12": "77b5288c",
+    "13": "5249fd7e",
+    "14": "bb879dfa",
+    "17": "dea6835f",
+    "18": "ccfd299c"
+  }
+}

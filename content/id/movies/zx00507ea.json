@@ -1,0 +1,36 @@
+{
+  "id": "zx00507ea",
+  "lines": {
+    "4": "Udah belum?",
+    "7": "...Mau kau saja yang mengerjakannya?",
+    "10": "...Aku nggak cocok buat menganalisis data.",
+    "11": "Kalau begitu diam dan tunggu. Tanpa Liv, inilah analisis tercepat yang bisa kita lakukan.",
+    "12": "Oh!",
+    "17": "Sudah selesai.",
+    "18": "Jadi?",
+    "22": "Corrupted jenis ini dulunya mekanoid bionik yang disebut pengawal kerajaan. Mereka dibuat untuk bekerja di Cultural Restoration Exhibition Hall, bertugas menampilkan berbagai budaya dan mengoperasikan proyektor-proyektor ini.",
+    "24": "Setelah virus mewabah, riset teknologi M.I.N.D. menjadi prioritas.",
+    "25": "Fasilitas ini diubah menjadi laboratorium M.I.N.D. yang menangani sebagian proses riset.",
+    "26": "Pengawal kerajaan ini mungkin tidak dipasangi sistem M.I.N.D. sendiri, tapi mereka tetap bisa mengekstrak kesadaran Construct dari M.I.N.D. mereka dan mengunggahnya ke semacam wadah kesadaran pusat.",
+    "27": "Satu yang kita temui tadi saja sudah mengunggah lebih dari sepuluh kesadaran.",
+    "30": "Kalau melihat pola Corrupted selama ini, mestinya mereka langsung menghancurkan kesadaran itu.",
+    "33": "Hm... Jadi kita hanya bisa berasumsi ini ulah campur tangan pihak luar."
+  },
+  "speakers": {},
+  "src": {
+    "4": "1e553701",
+    "7": "a47c7c66",
+    "10": "db848bdc",
+    "11": "5e875663",
+    "12": "3cc0ee79",
+    "17": "46da5ec2",
+    "18": "f1c05298",
+    "22": "234e82e9",
+    "24": "75972d17",
+    "25": "d06965eb",
+    "26": "dc991913",
+    "27": "5663ce04",
+    "30": "c482163c",
+    "33": "16aef152"
+  }
+}

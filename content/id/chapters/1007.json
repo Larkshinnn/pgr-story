@@ -1,0 +1,54 @@
+{
+  "id": 1007,
+  "name": "07 Inver-Collapse",
+  "stages": {
+    "100701": {
+      "name": "Ditinggalkan",
+      "description": "Pemimpin Strike Hawk sudah bertekad menyelamatkan Kamui. Demi memecah kebuntuan, Bianca bersedia mengalah untuk sementara dan membantu mencari Kamui di reruntuhan."
+    },
+    "100702": {
+      "name": "Terkubur Hidup-Hidup",
+      "description": "Gray Raven berhadapan dengan sekelompok Corrupted agresif di bawah tanah."
+    },
+    "100703": {
+      "name": "Menyusun Ulang",
+      "description": "Akibat gangguan para Corrupted, Gray Raven terpaksa kembali ke pintu masuk. Mereka harus memetakan rute terbaik untuk melanjutkan perjalanan."
+    },
+    "100704": {
+      "name": "Sekutu Tak Terduga",
+      "description": "Ini Rohacchi, sobatnya Nanami!"
+    },
+    "100705": {
+      "name": "Terpecah",
+      "description": "Karena tak menemukan jejak Kamui sedikit pun, Karenina diam-diam memisahkan diri dari tim."
+    },
+    "100706": {
+      "name": "Pelacakan",
+      "description": "Dia pergi mengejar Kamui seorang diri."
+    },
+    "100707": {
+      "name": "Pertemuan",
+      "description": "Saat mengikuti jejak Karenina, tampak bekas-bekas pertarungan antara Karenina dan Kamui di sepanjang jalan."
+    },
+    "100708": {
+      "name": "Energi Abnormal",
+      "description": "Saat Gray Raven menemukan Karenina, ia sudah tak sadarkan diri. Liv menemukan energi abnormal di dalam dirinya... sama seperti yang ada di dalam diri Kamui."
+    },
+    "100709": {
+      "name": "Kesadaran yang Mendidih",
+      "description": "Suatu bentuk energi sedang berusaha menyusup ke M.I.N.D. Karen."
+    },
+    "100710": {
+      "name": "Terkepung",
+      "description": "Musuh langsung menyerbu Gray Raven begitu kondisi Karenina stabil. Melihat gerakan mereka yang terkoordinasi, pasti ada seseorang di balik semua ini."
+    },
+    "100711": {
+      "name": "Dua Garis Depan",
+      "description": "Kita bertemu lagi, orang-orang Babylonia."
+    },
+    "100712": {
+      "name": "Ujung Jalan",
+      "description": "Kalahkan Ascendant itu lebih dulu!"
+    }
+  }
+}

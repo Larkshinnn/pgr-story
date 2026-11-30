@@ -1,0 +1,26 @@
+{
+  "id": "zx01609ba",
+  "lines": {
+    "4": "...Kehadiran musuh terdeteksi di sekitar.",
+    "7": "Sepertinya kami tidak bisa begitu saja memintamu menghentikan invasi ini sendiri, ya?",
+    "9": "Anda tidak memiliki wewenang untuk memberikan perintah tersebut.",
+    "11": "...Kalau begitu, kami tidak punya pilihan lain.",
+    "13": "Jika Anda terus bersikap bermusuhan, saya juga tidak punya pilihan lain selain membalas dengan kekuatan.",
+    "15": "Majulah.",
+    "16": "Entah demi Babylonia atau demi mengungkap kebenaran, kami akan menghentikanmu.",
+    "18": "Jika Anda terus menghalangi saya, tindakan yang diperlukan... akan dilaksanakan.",
+    "5.0": "...Ketemu."
+  },
+  "speakers": {},
+  "src": {
+    "4": "76306d84",
+    "7": "6977c4d2",
+    "9": "ac14f7ef",
+    "11": "763d715e",
+    "13": "473757e4",
+    "15": "9c863351",
+    "16": "7e997c6a",
+    "18": "089f0b35",
+    "5.0": "8f609312"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "zx00712ea",
+  "lines": {
+    "5": "Sudah berakhir!",
+    "6": "Betapa, cerobohnya aku...",
+    "7": "Meski begitu, aku akan...",
+    "9": "Embusan pasir tiba-tiba menyelimuti udara, menutupi sebagian besar jarak pandang.",
+    "12": "Apa ini?!",
+    "14": "Gelombang Punishing Virus?",
+    "15": "Bukan, ini cuma pasir. Tapi kepadatannya terlalu tinggi, dan jarak pandang terus menurun. Komandan, tolong tetap di belakangku.",
+    "16": "Tipuan Roland?",
+    "18": "Badai pasir itu tidak berlangsung lama dan segera mereda. Jarak pandang kembali jernih seperti semula.",
+    "21": "Dia menghilang...",
+    "22": "Komandan, sinyal Ascendant Roland sudah benar-benar lenyap dari area ini.",
+    "24": "Siap!",
+    "23.0": "Ayo cari Kamui, mungkin dia juga pergi ke arah sana!"
+  },
+  "speakers": {},
+  "src": {
+    "5": "28dc1db7",
+    "6": "18ddbfbe",
+    "7": "1b5f0082",
+    "9": "f7a89543",
+    "12": "730256eb",
+    "14": "0a260235",
+    "15": "23328a3c",
+    "16": "22e23c0c",
+    "18": "b740ba69",
+    "21": "143d48fb",
+    "22": "bade6815",
+    "24": "2f1e44eb",
+    "23.0": "6a7d747c"
+  }
+}

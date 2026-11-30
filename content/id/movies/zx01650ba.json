@@ -1,0 +1,26 @@
+{
+  "id": "zx01650ba",
+  "lines": {
+    "3": "Hanya bebatuan yang retak dan hancur yang tersisa saat kalian tiba di pusat guncangan.",
+    "5": "Ada pertarungan di sini.",
+    "7": "Hanya Ascendant yang mampu menimbulkan kehancuran sebesar ini.",
+    "9": "Tapi yang mana?",
+    "11": "Dilihat dari bekas yang ditinggalkannya, kurasa ini ulah Nona Luna.",
+    "13": "...Luna!",
+    "16": "Kalau itu aku nggak tahu. Eh, tunggu dulu—aku nggak lagi menipu kalian, sumpah... Tapi, kalau kalian bisa menangkap Hetero-Creature yang tadi ada di sekitar sini, mungkin aku bisa mencari tahu sesuatu...",
+    "14.0": "Tapi dia bertarung melawan siapa?",
+    "17.0": "Kalau begitu, ayo kita tangkap satu."
+  },
+  "speakers": {},
+  "src": {
+    "3": "60495ce0",
+    "5": "ce03f24d",
+    "7": "8607258b",
+    "9": "4265675e",
+    "11": "0748f806",
+    "13": "2bec87b6",
+    "16": "204255dd",
+    "14.0": "7f340eb0",
+    "17.0": "a3056675"
+  }
+}

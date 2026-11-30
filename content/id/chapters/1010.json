@@ -1,0 +1,66 @@
+{
+  "id": 1010,
+  "name": "10 Mesin Abadi",
+  "stages": {
+    "101001": {
+      "name": "Doa",
+      "description": "Orang-orang berdoa kepada suatu sosok agar mereka menemukan kedamaian di akhir perjalanan mereka."
+    },
+    "101002": {
+      "name": "Menuju Akdilek",
+      "description": "Akdilek Commercial Alliance... Tunggu, diagram ini... sebuah kereta?"
+    },
+    "101003": {
+      "name": "Construct di Bumi",
+      "description": "Kaget? Teknologi Construct bukan sesuatu yang hanya dimiliki Babylonia."
+    },
+    "101004": {
+      "name": "Transaksi dengan Akdilek",
+      "description": "Bagaimanapun juga, itu barang dagangan kami yang paling berharga."
+    },
+    "101005": {
+      "name": "Pilihan",
+      "description": "Kita tidak bisa menunggu lebih lama lagi."
+    },
+    "101006": {
+      "name": "Pertanda",
+      "description": "Sistem Golden Apple, aktifkan!"
+    },
+    "101007": {
+      "name": "Seseorang dan Bianca",
+      "description": "Yah, kamu nggak pakai motor yang khusus kusiapkan buatmu? Padahal desainnya keren banget..."
+    },
+    "101008": {
+      "name": "Tak Berdaya",
+      "description": "Aku tidak berniat menelantarkan seorang pun dari kalian... Aku tidak ingin ada yang terluka."
+    },
+    "101009": {
+      "name": "Menumpang",
+      "description": "Tidak ada gunanya mencari siapa yang bersalah sekarang... Mari cari jalan menuju gerbong itu."
+    },
+    "101010": {
+      "name": "Para Penembak",
+      "description": "Seperti yang diduga, Sophia telah menemukan jawaban yang \"memuaskan\" di dalam hatinya."
+    },
+    "101011": {
+      "name": "Tekad",
+      "description": "Aku juga bisa jadi pedagang yang baik!"
+    },
+    "101012": {
+      "name": "Mulai Sekarang",
+      "description": "Sang Mesin Abadi kembali melaju di jalurnya setelah \"barang\" itu dihancurkan."
+    },
+    "101013": {
+      "name": "Keabadian",
+      "description": "Takdir tidak pernah memihak siapa pun... Keabadian itu tidak ada, Aston."
+    },
+    "101014": {
+      "name": "Pengiriman",
+      "description": "Saya sudah memastikan kondisi \"barang\" itu. Apakah Anda siap untuk pengiriman?"
+    },
+    "101015": {
+      "name": "Pelabuhan",
+      "description": "The Nighter. Kapal dari Timur yang hanya merapat pada malam hari."
+    }
+  }
+}

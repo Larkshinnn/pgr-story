@@ -1,0 +1,50 @@
+{
+  "id": "zx00403ba",
+  "lines": {
+    "2": "Perhitungan selesai.",
+    "3": "Rute yang tersedia: 0.",
+    "5": "O-oke... Kayaknya dicoba ulang pun nggak bakal berhasil.",
+    "7": "Kau punya peralatan lain yang mungkin bisa membantu?",
+    "8": "Peralatan lain... Coba kulihat...",
+    "11": "(Mendekat) Komandan, kurasa sudah saatnya kita juga menambah ragam peralatan untuk misi...",
+    "15": "Cuma tinggal beberapa granat EMP...",
+    "18": "EMP... Apa itu bisa membantu dalam situasi sekarang, Komandan?",
+    "22": "Komandan, jawabanmu terlalu samar! Ya jelas membantu, dong!",
+    "23": "Tapi wajar sih kalau Komandan ragu. Komandan kan jarang pakai barang-barang mungil ini!",
+    "26": "Kukira kau benar-benar punya ide...",
+    "28": "EMP tidak akan berguna di sini.",
+    "29": "Bukan cuma kita, tapi juga para Corrupted, bahkan pintunya. Semuanya sudah dirancang tahan EMP.",
+    "31": "Bum—Reruntuhan terus berjatuhan...",
+    "34": "Bukannya ada pepatah? Yang sederhana itu yang terbaik! Eh, gitu bukan sih bunyinya? Pokoknya, nggak ada waktu buat jelasin.",
+    "36": "Kita cuma perlu pasang di beberapa titik penting...",
+    "37": "Di sekitar sini isinya reruntuhan semua... Kau mau menghanguskan sesuatu di balik dinding?",
+    "39": "Hahaha, kau memang ahlinya, Lee si teknisiku.",
+    "19.0": "Kurasa tidak.",
+    "19.1": "Mungkin."
+  },
+  "speakers": {
+    "System": "Sistem"
+  },
+  "src": {
+    "2": "95ec95dc",
+    "3": "5f803092",
+    "5": "b8cf1c1a",
+    "7": "daeac42a",
+    "8": "1073bc70",
+    "11": "29196a67",
+    "15": "45458f07",
+    "18": "4e40b868",
+    "22": "b76962fd",
+    "23": "ae2265f6",
+    "26": "231c0fac",
+    "28": "55841006",
+    "29": "02e26217",
+    "31": "c7ce5e8a",
+    "34": "0a268f88",
+    "36": "6b4b821e",
+    "37": "b12d638c",
+    "39": "eb0f0b39",
+    "19.0": "cddb04a2",
+    "19.1": "99917a50"
+  }
+}

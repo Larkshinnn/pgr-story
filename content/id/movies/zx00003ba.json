@@ -1,0 +1,40 @@
+{
+  "id": "zx00003ba",
+  "lines": {
+    "3": "Di bawah sinar matahari menyilaukan yang menerobos pintu masuk gereja, sesosok perempuan misterius berambut kelabu pucat melangkah maju.",
+    "4": "Itu... Construct—kawan kita?",
+    "5": "Dalam sekejap, aliran listrik—merah pucat bak hantu—berkilat di sekelilingnya.",
+    "6": "Bukan... Ini... reaksi Punishing Virus berkepadatan tinggi! Dia Corrupted!",
+    "12": "Komandan... Aku merasa... aneh...",
+    "14": "Aku... tidak bisa melihat wujudnya dengan jelas... Ada gangguan pada sinyal visualku dan... pikiranku... kacau...",
+    "18": "Tapi aku bisa melihatnya dengan normal...",
+    "19": "Sepertinya cuma Lucia.",
+    "20": "Tunggu... Stabilitas M.I.N.D. Lucia menurun! Dan itu bukan karena Punishing Virus! Apa yang sebenarnya terjadi?",
+    "23": "Lucia...",
+    "24": "Kesalahan ini, cacat ini, harus berakhir di sini...",
+    "25": "Ia melangkah tanpa terburu-buru ke arah Lucia, sembari menghunus pedang merah darah dari pinggangnya.",
+    "27": "Sial...",
+    "13.0": "Ada apa?",
+    "13.1": "Lucia, tenanglah!"
+  },
+  "speakers": {
+    "Unknown Construct α": "Construct Tak Dikenal α"
+  },
+  "src": {
+    "3": "4f289737",
+    "4": "3e0ddcb8",
+    "5": "ca7f5b9f",
+    "6": "5ac6e0ca",
+    "12": "b5da0e48",
+    "14": "73d58025",
+    "18": "f74df2e3",
+    "19": "04170d50",
+    "20": "d2f3cc82",
+    "23": "d56ae069",
+    "24": "e8e6e10d",
+    "25": "0c67f3f8",
+    "27": "2f71609d",
+    "13.0": "fad50cec",
+    "13.1": "fcbc034d"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "zx00206ba",
+  "lines": {
+    "3": "Masih 2 km lagi sampai pusat kota.",
+    "5": "Ledakan-ledakan itu...",
+    "7": "Pasti Cerberus dan Tifa—keributan seperti ini memang gaya mereka.",
+    "11": "Ah, ada Construct kawan di depan.",
+    "12": "Tapi kenapa dia tidak mengirim sinyal identifikasi?",
+    "14": "Ngh...",
+    "16": "Itu... penyintas dari skuad Suzaku!",
+    "17": "Menurut catatan, semua perlengkapan mereka sudah hancur, termasuk alat komunikasinya.",
+    "19": "Dia menuju gerombolan Corrupted sendirian...",
+    "21": "Jangan sampai dia terkepung, cepat!"
+  },
+  "speakers": {
+    "Construct Soldier": "Prajurit Construct"
+  },
+  "src": {
+    "3": "1852269a",
+    "5": "d24775a4",
+    "7": "d8431a44",
+    "11": "48617170",
+    "12": "9a01e254",
+    "14": "ccfd299c",
+    "16": "729d270e",
+    "17": "681e9a8b",
+    "19": "4ca348ea",
+    "21": "21534c25"
+  }
+}

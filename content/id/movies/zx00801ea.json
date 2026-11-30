@@ -1,0 +1,42 @@
+{
+  "id": "zx00801ea",
+  "lines": {
+    "4": "Masih utuh?",
+    "5": "Di dalamnya ada banyak serum, dan sebuah frame baru.",
+    "6": "Ini frame untuk Lucia!",
+    "8": "Tumben Markas murah hati kali ini.",
+    "11": "Aku... Permisi sebentar.",
+    "15": "Komandan, pertanyaanmu aneh-aneh saja...",
+    "18": "Ehem, aku lebih baik tidak menjawab.",
+    "23": "Beberapa saat kemudian.",
+    "26": "Penyesuaiannya lancar?",
+    "28": "Frame yang bagus.",
+    "30": "Cocok sekali untukmu, Lucia—",
+    "32": "Begitu... ya... Hanya saja penampilannya... agak...",
+    "35": "Maaf menyela, tapi sebaiknya kita melanjutkan pelacakan Kamui.",
+    "36": "Sinyal Kamui sudah cukup lama tidak bergerak.",
+    "9.0": "Silakan, Lucia.",
+    "12.0": "Dia sedang apa?",
+    "33.0": "Sesekali berubah itu bagus."
+  },
+  "speakers": {},
+  "src": {
+    "4": "627de348",
+    "5": "56c9d613",
+    "6": "05682e70",
+    "8": "d460907e",
+    "11": "4f63e1ef",
+    "15": "f0579fd3",
+    "18": "14b47018",
+    "23": "4477ccd7",
+    "26": "ba218c71",
+    "28": "ef247aff",
+    "30": "da47bd43",
+    "32": "ff5abb3d",
+    "35": "23e54253",
+    "36": "c35f5a73",
+    "9.0": "0d58d653",
+    "12.0": "db36c5d1",
+    "33.0": "b6b14400"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "zx00602ea",
+  "lines": {
+    "4": "Target pemusnahan?! Kau dari Purifying Force?!",
+    "6": "Hahaha! Ojisan gampang banget dikibulin!",
+    "7": "Mana mungkin Nanami masuk Purifying Force. Nanami cuma menirukan obasan cerewet dari Purifying Force itu.",
+    "9": "Obasan? Ah, sepertinya aku tahu siapa yang kau maksud.",
+    "11": "HA!",
+    "15": "Hei! Berhenti! Aku masih punya urusan yang belum beres denganmu soal pertemuan terakhir kita!",
+    "19": "Dia sudah pergi...",
+    "20": "...Sepertinya para Forsaken juga pernah merasakan ulah Nanami."
+  },
+  "speakers": {},
+  "src": {
+    "4": "916e3cdd",
+    "6": "76e50901",
+    "7": "ac7f8d2d",
+    "9": "705949ee",
+    "11": "0298de99",
+    "15": "1e264862",
+    "19": "f80a4028",
+    "20": "1edbd827"
+  }
+}

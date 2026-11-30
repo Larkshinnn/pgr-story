@@ -1,0 +1,20 @@
+{
+  "id": "zx00412ba",
+  "lines": {
+    "4": "Seharusnya hampir bersih.",
+    "6": "Tunggu! Kayaknya aku dengar suara teman lama!",
+    "9": "Itu Vassago. Dia mendekati kita!",
+    "12": "Dia mengikuti kita sejauh ini?",
+    "16": "Kalau ada Liv di sini, kita pasti bisa mendeteksi jalurnya di dalam pasir.",
+    "17": "Liv..."
+  },
+  "speakers": {},
+  "src": {
+    "4": "c15ac0f5",
+    "6": "ee33aafd",
+    "9": "0a72ddd6",
+    "12": "afa5460a",
+    "16": "00cc6499",
+    "17": "8ae4a316"
+  }
+}

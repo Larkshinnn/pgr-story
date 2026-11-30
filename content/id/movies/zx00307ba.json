@@ -1,0 +1,32 @@
+{
+  "id": "zx00307ba",
+  "lines": {
+    "3": "Menurut navigasi, kita akan sampai di pelataran setelah melewati tempat ini. Taman itu adalah area inti, sekaligus titik terjauh yang pernah dicapai regu pengintai.",
+    "4": "Duar—",
+    "7": "Ada pertempuran di bagian lain kediaman ini.",
+    "8": "Komandan, aku menemukan sinyal Construct kawan di pelataran!",
+    "9": "Mereka... sedang melawan Corrupted yang sangat kuat! Corrupted yang kekuatannya berlipat-lipat di atas Tifa...",
+    "11": "Itu pasti Ascendant.",
+    "12": "Sejak pertempuran melawan Tifa, kita juga sudah berkembang.",
+    "13": "Kita juga unggul jumlah. Kita pasti berhasil.",
+    "15": "Lucia, kau masih segarang waktu latihan dulu!",
+    "16": "Latihan...? Maaf, sepertinya aku tidak banyak ingat soal masa itu.",
+    "17": "Dulu kau sepelupa ini, ya...?",
+    "18": "Aduh, rasanya nggak enak banget dilupain orang!"
+  },
+  "speakers": {},
+  "src": {
+    "3": "638cbab0",
+    "4": "fead1b7a",
+    "7": "e49b66b4",
+    "8": "aa995a87",
+    "9": "6d408bf3",
+    "11": "4f72c218",
+    "12": "8f4ef9c6",
+    "13": "ac4bcae5",
+    "15": "09e97854",
+    "16": "51e4ed85",
+    "17": "b0826bc0",
+    "18": "adb3ab18"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zx91648ba",
+  "lines": {
+    "4": "Mengikuti jejak yang ditinggalkan Lamia, kalian berempat segera tiba di sebuah platform di area terbuka.",
+    "6": "Lamia ada di sini?",
+    "8": "Ada yang aneh...",
+    "11": "Tiba-tiba, asap muncul di mana-mana dan menyelimuti platform itu.",
+    "13": "Ini jebakan! Mundur!"
+  },
+  "speakers": {},
+  "src": {
+    "4": "d7e253cd",
+    "6": "95e020ee",
+    "8": "ed25f79c",
+    "11": "547cb849",
+    "13": "7626670f"
+  }
+}

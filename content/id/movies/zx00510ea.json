@@ -1,0 +1,30 @@
+{
+  "id": "zx00510ea",
+  "lines": {
+    "4": "Ini ruang M.I.N.D. terakhir.",
+    "5": "Pemberhentian berikutnya adalah wadah kesadaran pusat.",
+    "8": "Jalan keluarnya di mana?",
+    "11": "Lee membidikkan senjatanya dan menembak ke arah torii.",
+    "12": "Peluru itu melesat melewati deretan torii dan mengenai proyektor yang tersembunyi di dalamnya.",
+    "15": "Pemandangannya mulai terpelintir...",
+    "18": "Setelah kegelapan sesaat...",
+    "20": "Gray Raven...?",
+    "24": "Watanabe!",
+    "27": "Liv ada di sana!",
+    "30": "Apa yang kalian lakukan padanya?!"
+  },
+  "speakers": {},
+  "src": {
+    "4": "61d4c9ae",
+    "5": "e6d06840",
+    "8": "7f802a30",
+    "11": "7faba547",
+    "12": "5b57e813",
+    "15": "d7aca5d1",
+    "18": "39417881",
+    "20": "e838c7f7",
+    "24": "ed1dfe31",
+    "27": "d31df39d",
+    "30": "906badac"
+  }
+}

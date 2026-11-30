@@ -1,0 +1,26 @@
+{
+  "id": "zx00405ea",
+  "lines": {
+    "2": "Menghubungkan—",
+    "5": "Gray Raven dan Kamui... Syukurlah kalian semua baik-baik saja.",
+    "6": "Saat ini kami sedang mengirim pesawat lain untuk menjemput kalian.",
+    "9": "Gurun ini penuh Corrupted. Kami harus terus bergerak supaya tidak diserang.",
+    "10": "Tentu. Saya akan terus mengabarkan lokasi kalian saat ini kepada para pilot.",
+    "11": "Terima kasih.",
+    "12": "Oh, iya, misi kali ini cukup lama. Kalian semua sudah bekerja keras. Saya akan siapkan air panas untuk menyambut kalian pulang.",
+    "13": "Terima kasih, Nona Celica... Hm? Air panas?"
+  },
+  "speakers": {
+    "System": "Sistem"
+  },
+  "src": {
+    "2": "d0e67629",
+    "5": "c0f6bb73",
+    "6": "d2d23d7c",
+    "9": "034b1ca5",
+    "10": "5e0d8e24",
+    "11": "fa18b162",
+    "12": "53b4530f",
+    "13": "dfb90f4c"
+  }
+}

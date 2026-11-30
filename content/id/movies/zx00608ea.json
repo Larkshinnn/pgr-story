@@ -1,0 +1,32 @@
+{
+  "id": "zx00608ea",
+  "lines": {
+    "4": "Watanabe, struktur di sisimu sudah tidak kuat lagi! Tolong cepat menjauh dari sana! Kamu dengar aku, Watanabe...",
+    "8": "Pak tua di sana itu mau bunuh diri dengan ledakan!",
+    "10": "Hm-hm, ini pertama kalinya Nanami lihat manusia marah!",
+    "11": "Menarik! Kamu memang pantas dapat cap persetujuan Nanami!",
+    "12": "Nanami tahu apa yang kamu pikirkan. Kamu cukup memberi perintah, dan Nanami akan melaksanakannya!",
+    "15": "Yap! Ini kesempatan sekali seumur hidup! Soalnya biasanya Nanami cuma menerima perintah dari kakek bertutup mata itu!",
+    "16": "Jadi, gimana? Komandan Gray Raven?",
+    "19": "Hahaha! Nah, gitu dong! Satu misi untuk Nanami, segera meluncur!",
+    "5.0": "Di mana Watanabe?",
+    "9.0": "Kamu mau meninggalkannya begitu saja?",
+    "13.0": "Memerintah... kamu?",
+    "17.0": "...Nanami, aku perintahkan kamu untuk membantu Watanabe!"
+  },
+  "speakers": {},
+  "src": {
+    "4": "ca51fc76",
+    "8": "b28121de",
+    "10": "01164da8",
+    "11": "c1df62c2",
+    "12": "16d30ce9",
+    "15": "d3e397f7",
+    "16": "07c00e1a",
+    "19": "3b880796",
+    "5.0": "bdaee38a",
+    "9.0": "66a6e871",
+    "13.0": "4f9d2155",
+    "17.0": "16cc57cf"
+  }
+}

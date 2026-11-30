@@ -1,0 +1,24 @@
+{
+  "id": "zx00402ba",
+  "lines": {
+    "3": "Getaran tak dikenal.",
+    "4": "Struktur di sini rapuh. Waspadai musuh yang muncul dari celah.",
+    "6": "Kenapa jebakan-jebakan ini nggak aktif waktu si Roland busuk itu dan para Corrupted lewat?",
+    "7": "Jadinya kerjaan kita makin banyak.",
+    "10": "Tidak masalah. Mereka tidak akan jadi hambatan besar.",
+    "11": "Liv, tidak apa-apa. Pelan-pelan saja, kami akan melindungimu.",
+    "13": "Te-terima kasih!",
+    "15": "Komandan, tolong ambil alih posisi yang tadi dijaga Liv."
+  },
+  "speakers": {},
+  "src": {
+    "3": "d2ab0073",
+    "4": "89d8cc04",
+    "6": "f4b87009",
+    "7": "951ec6d8",
+    "10": "fd725874",
+    "11": "0a9e7095",
+    "13": "ca706442",
+    "15": "1263e21d"
+  }
+}

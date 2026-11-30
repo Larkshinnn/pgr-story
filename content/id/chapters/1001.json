@@ -1,0 +1,54 @@
+{
+  "id": 1001,
+  "name": "01 Seni Grafiti",
+  "stages": {
+    "100101": {
+      "name": "Persinggahan Singkat",
+      "description": "Demi memastikan kemenangan di Zona Perang, Gray Raven memutuskan untuk bergerak lebih jauh ke dalam zona tersebut."
+    },
+    "100102": {
+      "name": "Hadiah Perpisahan",
+      "description": "Berkat lengan dari Construct itu, Lucia bisa bertarung lagi."
+    },
+    "100103": {
+      "name": "Ledakan Grafiti",
+      "description": "Jejak-jejak grafiti. Menghadapi karya seni yang begitu ganjil, Liv memutuskan untuk ikut bertarung."
+    },
+    "100104": {
+      "name": "Kekuatan Penuh",
+      "description": "Cobalah bertarung bersama Liv!"
+    },
+    "100105": {
+      "name": "Rekonstruksi Adegan",
+      "description": "Dalam putaran ulang simulasi, yang dilihat Gray Raven hanyalah para Corrupted yang melahap rekan-rekan mereka..."
+    },
+    "100106": {
+      "name": "Tersesat dalam Kabut",
+      "description": "Kreasi seni?"
+    },
+    "100107": {
+      "name": "Hati yang Lembut",
+      "description": "Setelah menerima boneka itu, Lucia terdiam sejenak, menatapnya tanpa berkedip."
+    },
+    "100108": {
+      "name": "Tujuan",
+      "description": "Kalau kau bingung, terus saja melangkah maju. Melangkah maju itu sendiri sudah cukup bermakna."
+    },
+    "100109": {
+      "name": "Para Pengikut",
+      "description": "Grafiti-grafiti ini ternyata memikat banyak Corrupted..."
+    },
+    "100110": {
+      "name": "Warna Dasar",
+      "description": "Hehe... ini cuma... sedikit... pewarnaan dasar..."
+    },
+    "100111": {
+      "name": "Analisis Diri",
+      "description": "Aku... adalah mesin yang bebas."
+    },
+    "100112": {
+      "name": "Karya Terakhir",
+      "description": "Terimalah... kutukan... dari... karyaku...!"
+    }
+  }
+}

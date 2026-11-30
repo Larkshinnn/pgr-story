@@ -1,0 +1,26 @@
+{
+  "id": "zx00808ba",
+  "lines": {
+    "4": "Sialan...",
+    "5": "Benar-benar tidak berguna... Tapi tak apa, ini sudah cukup menyita waktu kalian.",
+    "6": "...Menatapku dengan mata berapi-api begitu, apa maumu?",
+    "7": "Balas dendam untuk rekan-rekanmu?",
+    "8": "Kau akan membayar semua ini.",
+    "9": "Oh, aku takuuut sekali! Seandainya saja aku tidak kebetulan tahu kelemahan kalian semua sekarang!",
+    "10": "Ahahaha, bisakah kalian lolos dari kendali katup ini?",
+    "11": "Liv, urus mereka. Aku akan menyelesaikan pertarungan ini.",
+    "13": "Dimengerti!"
+  },
+  "speakers": {},
+  "src": {
+    "4": "2f71609d",
+    "5": "618a195b",
+    "6": "238cbc5c",
+    "7": "85f605fc",
+    "8": "f2c685fa",
+    "9": "287e81d2",
+    "10": "d848863c",
+    "11": "3ff4bd0d",
+    "13": "16598d67"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "zx00504ba",
+  "lines": {
+    "4": "Ada satu cara.",
+    "5": "Lee mengeluarkan liontin kecil berbentuk persegi dari balik kerahnya.",
+    "6": "Ini suvenir pemberian Murray.",
+    "9": "Murray... Itu adik laki-lakimu di Babylonia, kan?",
+    "10": "Ya, sesekali kami mengobrol.",
+    "11": "Begitu, baguslah...",
+    "12": "Kau tidak punya keluarga di Babylonia?",
+    "13": "Aku... eh...",
+    "15": "Sudahlah, lagi pula sekarang bukan waktunya membahas ini.",
+    "17": "Mainan ini detektor graviton mini. Cuma barang yang bisa dibeli di toko suvenir dekat kawasan permukiman.",
+    "18": "\"Temukan aku dari mana saja\", itu slogannya. Tentu saja, cuma omongan dagang.",
+    "19": "Jangkauan deteksi mainan ini kecil, sangat tidak akurat, dan mudah terganggu.",
+    "20": "Tapi kalau kita bergerak sambil membawanya dan mencatat sinyal reaksinya, secara teori kita bisa menyusun peta yang kasar tapi masih bisa dipakai.",
+    "21": "Dan dari peta itu, kita bukan cuma bisa menemukan arah, tapi juga lokasi proyektor-proyektornya.",
+    "22": "Kalau begitu... kuserahkan padamu, Lee."
+  },
+  "speakers": {},
+  "src": {
+    "4": "423be8ae",
+    "5": "13fe9f88",
+    "6": "38b23e14",
+    "9": "5ac51032",
+    "10": "aac3ab6f",
+    "11": "1f4f789f",
+    "12": "a39d54dd",
+    "13": "30a1f05a",
+    "15": "b704de74",
+    "17": "6698dc15",
+    "18": "53ea3a5e",
+    "19": "82ae836f",
+    "20": "1fbb68bc",
+    "21": "e86b7b62",
+    "22": "a705779e"
+  }
+}

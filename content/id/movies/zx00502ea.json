@@ -1,0 +1,38 @@
+{
+  "id": "zx00502ea",
+  "lines": {
+    "3": "Permintaan komunikasi—",
+    "5": "Lee! Tolong jawab kalau kamu bisa mendengarku!",
+    "8": "Aku bisa mendengarmu, tapi bukan karena komunikasinya, melainkan karena pendengaranku sudah pulih...",
+    "11": "Bagaimana dengan penglihatanmu? Kamui, apa yang kamu lihat di sekitarmu?",
+    "14": "Dia tidak ada di sini.",
+    "20": "Pokoknya, kita cari cara untuk berkumpul lagi dulu.",
+    "21": "Kalau ini cuma gangguan pada indra kita, mestinya kita belum terpisah terlalu jauh, toh kejadiannya belum lama.",
+    "24": "Kamu benar... Tunggu, sepertinya aku menyentuh sesuatu.",
+    "27": "Itu bahuku.",
+    "30": "Oh, maaf... Komandan, bagaimana keadaanmu?",
+    "33": "Komandan, kamu menyentuh wajahku... Sepertinya Komandan juga terpengaruh.",
+    "36": "Tapi Komandan itu manusia seutuhnya... Kenapa gangguannya juga berpengaruh pada Komandan?",
+    "37": "(Merenung) ...",
+    "40": "Kamui masih belum menjawab... Upaya menghubungi Babylonia juga gagal.",
+    "43": "Kalau aku tidak salah... Lucia, Komandan, ikut aku."
+  },
+  "speakers": {},
+  "src": {
+    "3": "c61b6b9e",
+    "5": "d83008a4",
+    "8": "99bda5c0",
+    "11": "b8eda16c",
+    "14": "c1baa4b9",
+    "20": "53da7ebb",
+    "21": "1a2b0a58",
+    "24": "373b5945",
+    "27": "01d813be",
+    "30": "0e44a22d",
+    "33": "94569b57",
+    "36": "e8624e9b",
+    "37": "84ad5e01",
+    "40": "d36d8467",
+    "43": "72d24a53"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "zx00209ba",
+  "lines": {
+    "4": "Apa yang mau kamu lakukan dengan Inver-Device ini?",
+    "5": "Tifa disuntik kekuatan asing oleh musuh... Kekuatan itu memungkinkan Construct menjaga kesadarannya tetap stabil meski di bawah pengaruh virus, sekaligus memanfaatkan kekuatan virus itu...",
+    "6": "Tapi kalau kekuatan sebesar itu harus dibayar dengan sifat manusiawi... mereka yang menguasainya tetap saja budak Punishing Virus...",
+    "7": "Meski Tifa sudah kehilangan kemanusiaannya... kita mungkin masih bisa memulihkan M.I.N.D.-nya kalau dia tersambung ke Inver-Device...",
+    "8": "Tunggu aku, Tifa... Aku akan... membawamu kembali ke... Babylonia...",
+    "11": "Kita tidak boleh membiarkannya pergi sendirian.",
+    "14": "Oke, aku sudah mengirim koordinatnya ke semua skuad lain di area ini!",
+    "16": "Kita tetap harus menjaga jarak aman darinya. Lagi pula, kita tidak punya informasi apa pun soal kemampuan Iron Maiden.",
+    "18": "Lucia, kau tahu dia tidak bisa diselamatkan, kan?",
+    "20": "Dibantu atau tidak, hasilnya tidak akan berubah.",
+    "22": "Meski begitu... setidaknya aku tetap ingin membantunya sampai akhir.",
+    "24": "Jangan berharap terlalu banyak... Awasi Tifa dan waspadai pergerakan para Corrupted.",
+    "26": "Baik. Ayo kita ikuti dia.",
+    "12.0": "Kumpulkan tim-tim terdekat.",
+    "12.1": "Ikuti dia."
+  },
+  "speakers": {
+    "Suzaku Squad Construct": "Construct Skuad Suzaku"
+  },
+  "src": {
+    "4": "0621039d",
+    "5": "38cf0b0c",
+    "6": "4acd3250",
+    "7": "0466874f",
+    "8": "86951c6d",
+    "11": "3b0f6d9b",
+    "14": "04a5a083",
+    "16": "b048ef77",
+    "18": "42de6064",
+    "20": "1af8dc5d",
+    "22": "d377ae13",
+    "24": "d0ec1d7b",
+    "26": "19065719",
+    "12.0": "8dda449b",
+    "12.1": "1e035b9c"
+  }
+}

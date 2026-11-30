@@ -1,0 +1,54 @@
+{
+  "id": 1003,
+  "name": "03 Pameran Terakhir",
+  "stages": {
+    "100301": {
+      "name": "Benih",
+      "description": "Di antara manusia-manusia munafik dan kacau itu, akan kutemukan... yang pantas untuk dijadikan... benih..."
+    },
+    "100302": {
+      "name": "Terminal",
+      "description": "Inilah Museum Estate. Jejak Ascendant berakhir di sini."
+    },
+    "100303": {
+      "name": "Digerakkan Insting",
+      "description": "Sebilah pedang raksasa melesat berputar—Kalau gitu aku maju! Hiyaa—"
+    },
+    "100304": {
+      "name": "Si Baik Hati",
+      "description": "Menolong orang bikin hatiku senang!"
+    },
+    "100305": {
+      "name": "Masuk Tanpa Izin",
+      "description": "Meski sempat mengalami sedikit masalah, kami berhasil masuk ke kediaman itu."
+    },
+    "100306": {
+      "name": "Jebakan",
+      "description": "Rahasia apa yang disembunyikan kediaman ini? Dan apa sebenarnya warisan itu?"
+    },
+    "100307": {
+      "name": "Peringatan Terakhir",
+      "description": "Itu pasti Ascendant."
+    },
+    "100308": {
+      "name": "Tetap Waspada",
+      "description": "Varian baru, beserta banyak bala bantuan Corrupted, tiba-tiba muncul di kediaman ini. Lewati pelataran ini secepat mungkin."
+    },
+    "100309": {
+      "name": "Misi Khusus",
+      "description": "Hanya Lucia yang bisa menghancurkan musuh tanpa suara."
+    },
+    "100310": {
+      "name": "Modifikasi Menyimpang",
+      "description": "Sebaiknya kita siapkan mental untuk... apa pun yang akan datang."
+    },
+    "100311": {
+      "name": "Kesetiaan Masing-Masing",
+      "description": "Kukira kau... orang baik."
+    },
+    "100312": {
+      "name": "Benih Baru",
+      "description": "Begitukah menurutmu... Kau tidak sadar bahwa sejak awal targetku adalah kau?"
+    }
+  }
+}

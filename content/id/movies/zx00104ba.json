@@ -1,0 +1,42 @@
+{
+  "id": "zx00104ba",
+  "lines": {
+    "4": "Apa aku... sudah cukup membantu?",
+    "8": "Pertempurannya jadi jauh lebih mudah berkat dukungan meriammu, Liv.",
+    "10": "Yah, itulah kekuatan penuh Gray Raven.",
+    "12": "Sekarang... mari kita selesaikan misinya.",
+    "15": "Komandan, aku bisa mencoba terhubung ke M.I.N.D. para Construct ini...",
+    "16": "Kalau ingatan mereka masih utuh, kita seharusnya bisa menemukan petunjuk tentang musuh.",
+    "21": "Bagi Construct biasa, memasuki M.I.N.D. Construct yang mungkin sudah terinfeksi tentu saja sangat berbahaya.",
+    "22": "Tapi Liv adalah model tipe Pendukung terbaru. Efisiensi analisis dan perlindungannya terhadap virus sama-sama berkelas tertinggi. Secara teori, kemungkinan dia terinfeksi sangat kecil.",
+    "25": "Lagi pula, dengan Mind Beacon Komandan sebagai pengaman, aku yakin semuanya akan baik-baik saja.",
+    "26": "Karena sistem M.I.N.D. sangat rumit, membacanya akan sangat membebani Liv—lebih berat daripada menangkal virus. Meski Liv model tipe Pendukung terbaru, dia tetap harus menghentikan sebagian besar fungsi lainnya saat menganalisis.",
+    "29": "Jadi kita harus melindunginya selama dia menjalankan analisis.",
+    "32": "Tepat.",
+    "35": "Jadi... bagaimana keputusannya, Komandan?",
+    "38": "Siap!",
+    "17.0": "Apa itu berbahaya?",
+    "17.1": "Apa yang bisa kami bantu?",
+    "36.0": "Lakukan tugasmu, Liv."
+  },
+  "speakers": {},
+  "src": {
+    "4": "b0931ab0",
+    "8": "cd41cc48",
+    "10": "1949857c",
+    "12": "3f99847a",
+    "15": "0f1f1525",
+    "16": "41d5a610",
+    "21": "871cc609",
+    "22": "54a65b8e",
+    "25": "844a0b56",
+    "26": "cdf5c13d",
+    "29": "df7ed059",
+    "32": "2bb56707",
+    "35": "f63a8a25",
+    "38": "1d529ff1",
+    "17.0": "67352657",
+    "17.1": "b73d4811",
+    "36.0": "ab62d7a8"
+  }
+}

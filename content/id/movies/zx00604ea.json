@@ -1,0 +1,24 @@
+{
+  "id": "zx00604ea",
+  "lines": {
+    "5": "Semuanya, aku sudah mendekripsi cangkang memori Corrupted jenis ini.",
+    "6": "Ada catatan pertempuran dengan Corrupted kuat lainnya...",
+    "7": "Corrupted lain?",
+    "8": "Apakah itu para Ascendant? Kita sudah sering melihat Corrupted saling bertarung di City 015.",
+    "9": "Kurasa bukan... Cangkang memorinya sama sekali tidak menyebut Ascendant...",
+    "10": "Lagi pula, catatan pertempuran ini berasal dari bertahun-tahun yang lalu...",
+    "11": "Kita catat saja dulu hal ini.",
+    "12": "Baik, segera."
+  },
+  "speakers": {},
+  "src": {
+    "5": "9e6545cf",
+    "6": "b051fe9f",
+    "7": "79e1146d",
+    "8": "ae7f34ce",
+    "9": "235eeb4c",
+    "10": "ef6e05db",
+    "11": "98e3ac32",
+    "12": "370e5029"
+  }
+}

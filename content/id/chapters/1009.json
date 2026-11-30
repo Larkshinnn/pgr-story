@@ -1,0 +1,58 @@
+{
+  "id": 1009,
+  "name": "09 Bintang Jatuh",
+  "stages": {
+    "100901": {
+      "name": "Pasir Beterbangan",
+      "description": "Perang ini kemungkinan besar akan menentukan arah masa depan dunia."
+    },
+    "100902": {
+      "name": "Kontak Kedua",
+      "description": "Pesan ramah dari Korolev: Anak-anak sekalian, mohon rawat fasilitas umum dengan penuh kasih sayang—"
+    },
+    "100903": {
+      "name": "Retakan Bintang",
+      "description": "Isi sinyal itu... adalah dialog dari sebuah drama... \"The Tempest\" karya Shakespeare."
+    },
+    "100904": {
+      "name": "Reuni",
+      "description": "Setidaknya untuk sekarang, kami saling memanfaatkan."
+    },
+    "100905": {
+      "name": "Kekebalan Diri",
+      "description": "Sel yang terinfeksi bakteri atau virus akan... dihancurkan dan dibuang..."
+    },
+    "100906": {
+      "name": "Bilah Digital",
+      "description": "Kalau ada bahaya, Komandan, tolong segera bangunkan kami."
+    },
+    "100907": {
+      "name": "Pendidikan Keras",
+      "description": "Benda berkepadatan tinggi ini berniat memberi Gray Raven pelajaran."
+    },
+    "100908": {
+      "name": "Tepi Gravitasi",
+      "description": "Prism sudah siap."
+    },
+    "100909": {
+      "name": "Komunikasi Instan",
+      "description": "Kata Selena, sebagian informasi itu berkaitan dengan desain... cincin-cincin ini."
+    },
+    "100910": {
+      "name": "Hetero-Core",
+      "description": "Pria bermantel. Kubus melayang."
+    },
+    "100911": {
+      "name": "Bersiap",
+      "description": "Salib di depan sana bernama Punishing Heteromer."
+    },
+    "100912": {
+      "name": "Hancur Berkeping",
+      "description": "Kami sudah berdiskusi dan memutuskan bahwa akulah kandidat terbaik untuk menembakkan Prism."
+    },
+    "100913": {
+      "name": "Pengejaran",
+      "description": "Watanabe berbalik dan berlari menuju pintu keluar ruang gravitasi."
+    }
+  }
+}

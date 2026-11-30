@@ -1,0 +1,36 @@
+{
+  "id": "zx00409ea",
+  "lines": {
+    "3": "Apa lagi yang kalian tunggu?! Naik ke mobil!",
+    "5": "Kamui! Berhenti menyerang!",
+    "7": "Sial, aku tertangkap!",
+    "9": "Lee, bantu Kamui!",
+    "13": "Kamui, tundukkan kepalamu!",
+    "14": "Apa?",
+    "15": "Kalau begitu, jangan salahkan aku kalau kau terluka!",
+    "16": "Aaaah! Hampir aja kena aku! Kau nggak tahu itu bahaya banget?!",
+    "17": "Yang paling berbahaya itu kalau kau tidak naik ke mobil!",
+    "20": "Baik, jalan.",
+    "22": "Semuanya, naik ke mobil! Tunggu... Di mana Liv?",
+    "26": "Liv ada di mobil Forsaken!",
+    "29": "Apa?!",
+    "30": "Watanabe!"
+  },
+  "speakers": {},
+  "src": {
+    "3": "ec441bfb",
+    "5": "d72e955e",
+    "7": "3dd64d2d",
+    "9": "5c60f6d6",
+    "13": "7ad73cfe",
+    "14": "29829b50",
+    "15": "f3e8931b",
+    "16": "9f984c8f",
+    "17": "220c9736",
+    "20": "325ce4f4",
+    "22": "93306337",
+    "26": "e96d8c52",
+    "29": "c99ab2e3",
+    "30": "ed1dfe31"
+  }
+}

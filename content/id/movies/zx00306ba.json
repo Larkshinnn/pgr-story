@@ -1,0 +1,42 @@
+{
+  "id": "zx00306ba",
+  "lines": {
+    "2": "Saya kepala pelayan kediaman ini.",
+    "3": "Saya bertugas melindungi warisan pemilik kediaman ini, Tuan Copperfield.",
+    "5": "Selamat siang, Tuan!",
+    "9": "Saya menghubungi kalian lewat saluran pribadi, jadi ini harus singkat.",
+    "10": "Singkatnya, pergilah selagi masih bisa. Itu saran saya.",
+    "12": "Nggak bisa, kami punya misi yang harus diselesaikan, Tuan Kepala Pelayan. Ngomong-ngomong, kau tahu di mana Ascendant itu?",
+    "13": "Maaf, saya tidak bisa membantu.",
+    "14": "Ya sudahlah. Ngomong-ngomong, kenapa kau menghubungi kami lewat saluran pribadi?",
+    "16": "Kau bukan Corrupted, kan? Kalau gitu keluar aja dan ngobrol langsung, kita bahkan bisa berteman!",
+    "18": "Halo? Kau masih di situ?",
+    "20": "Kamui itu cukup...",
+    "22": "Cukup simpel pikirannya.",
+    "24": "Um... maksudku... terlalu ramah...",
+    "26": "Yaah, kukira bakal dapat bantuan atau semacamnya.",
+    "30": "Kita harus tetap mengikuti rute semula dan melewati pintu itu.",
+    "31": "Coba kita lihat apa gerbangnya bisa dibuka paksa."
+  },
+  "speakers": {
+    "Estate Butler": "Kepala Pelayan Kediaman"
+  },
+  "src": {
+    "2": "3e67b2b0",
+    "3": "df1c5eaa",
+    "5": "a1d06feb",
+    "9": "18b2d3eb",
+    "10": "22263513",
+    "12": "24077a9f",
+    "13": "0c9826cb",
+    "14": "e2b062c8",
+    "16": "cef5c197",
+    "18": "f7b6e086",
+    "20": "b9c21f92",
+    "22": "b30fad00",
+    "24": "ac884d47",
+    "26": "d642eb21",
+    "30": "7b2e856c",
+    "31": "d1f1fc8c"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "zx02813ba",
+  "lines": {
+    "4": "Tidak! ****... Aku sama sekali tidak bisa mendekat!",
+    "5": "Karenina mencoba mematikan pasokan daya reaktor titik nol secara manual, tapi gelombang gravitasi yang abnormal itu telah memengaruhi area yang lebih luas dari perkiraannya. Ia sama sekali tidak bisa mencapai mesinnya.",
+    "6": "Aku harus kembali ke lab propulsi... Mungkin aku bisa mematikan reaktornya dari jarak jauh.",
+    "7": "Namun, jalan kembali sudah runtuh. Ia harus mencari rute lain—",
+    "8": "Seberkas cahaya menembus langit-langit di atas. Karenina mendongak dan menyadari bahwa tadi gelombang gravitasi melontarkan sesosok Corrupted ke atas hingga menjebol langit-langit ruang deretan reaktor.",
+    "9": "Pangkalan Bulan dibangun untuk menahan meteorit dan puing-puing luar angkasa. Dinding luarnya terlindungi dengan baik, tapi strukturnya tidak sekuat itu dalam menahan benturan dari dalam.",
+    "10": "Benar juga, Corrupted itu meretakkan dindingnya!",
+    "13": "Sambil mengangkat Blast Hammer-nya, Karenina menerjang ke arah retakan itu..."
+  },
+  "speakers": {},
+  "src": {
+    "4": "0f37a2b8",
+    "5": "0a0fe5a9",
+    "6": "997fac75",
+    "7": "ad4153a4",
+    "8": "c0bd4647",
+    "9": "0f9a122d",
+    "10": "15ba092f",
+    "13": "f315c6b6"
+  }
+}
