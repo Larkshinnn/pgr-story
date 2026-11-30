@@ -1,0 +1,94 @@
+{
+  "id": 8001,
+  "name": "EX01 Biru Agung",
+  "stages": {
+    "800101": {
+      "name": "HelloWorld",
+      "description": "Awal Musim Panas"
+    },
+    "800102": {
+      "name": "Keseruan di Pantai",
+      "description": "Laut sebiru akuamarin, pasir yang lembut, dan sedikit kejutan kecil."
+    },
+    "800103": {
+      "name": "Obrolan tentang Masa Depan",
+      "description": "Para anggota Gray Raven sudah menetap dan mulai bersenang-senang di pantai..."
+    },
+    "800104": {
+      "name": "Kucing dan Tikus - Palsu",
+      "description": "Tikus hanyalah makhluk kecil, tapi setidaknya mereka bisa menghiburmu..."
+    },
+    "800105": {
+      "name": "Transcendant",
+      "description": "Kamui telah terbangun, tapi ia tampak seperti orang yang sama sekali berbeda..."
+    },
+    "800106": {
+      "name": "Realitas yang Tak Terkendali",
+      "description": "Keadaan tampaknya sudah lepas dari kendalimu..."
+    },
+    "800107": {
+      "name": "Memasuki Jurang",
+      "description": "Masuki alam yang tak dikenal."
+    },
+    "800108": {
+      "name": "Terik",
+      "description": "Hari yang panas, darah yang mendidih."
+    },
+    "800109": {
+      "name": "Pasti Berhasil",
+      "description": "Saat kamu tidak yakin fungsi sebuah tombol atau sakelar, kamu harus mengandalkan intuisimu."
+    },
+    "800110": {
+      "name": "Peringatan Sistem",
+      "description": "Operasi ilegal terdeteksi."
+    },
+    "800111": {
+      "name": "Racun Semut",
+      "description": "Rasa sakit yang mendidih di dalam hati."
+    },
+    "800112": {
+      "name": "Solusi Ilmiah",
+      "description": "Bom adalah yang terbaik!"
+    },
+    "800113": {
+      "name": "Jalan Buntu",
+      "description": "Orang itu tidak boleh menangkapmu, tidak sekarang."
+    },
+    "800114": {
+      "name": "Hitung Mundur",
+      "description": "Aku akan menunggumu di sana."
+    },
+    "800115": {
+      "name": "Pengakuan Berdarah",
+      "description": "Kau akan mati di sini, hari ini."
+    },
+    "800116": {
+      "name": "M.A.D",
+      "description": "Kapan kamu akan mengerti bahwa mereka tidak lain hanyalah musuh?"
+    },
+    "800117": {
+      "name": "Akhir Masa Kanak-kanak",
+      "description": "Semua orang mati, dan masa kanak-kanak kita pun ikut mati."
+    },
+    "800118": {
+      "name": "Batang Mawar",
+      "description": "Mungkin ia berduri. Mungkin juga ia diam-diam ingin kamu menggenggamnya."
+    },
+    "800119": {
+      "name": "Kisah Hidupmu",
+      "description": "Setelah serangkaian kejadian mengerikan, musim panasmu akhirnya dimulai."
+    },
+    "800120": {
+      "name": "Domba Hitam yang Diperlukan",
+      "description": "Benar, kami belum melupakanmu."
+    },
+    "601001": {
+      "name": "Bersiap Menghadapi Musim Dingin",
+      "description": "Percakapan rahasia setelah perang yang kacau."
+    },
+    "601002": {
+      "name": "Patung",
+      "description": "Setelah merebut Huaxu, para Ascendant bersiap untuk operasi berikutnya."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": 8004,
+  "name": "EX04 Aria Gema",
+  "stages": {
+    "800401": {
+      "name": "Operasi Red Tide",
+      "description": "Mereka sedang menuju garis pantai."
+    },
+    "800402": {
+      "name": "Elang Tunggal",
+      "description": "Tak tampak sedikit pun rasa takut pada Wanshi. Dia malah menguap lebar."
+    },
+    "800403": {
+      "name": "Tanah Tanpa Manusia",
+      "description": "Untuk menyambut masa depan, seseorang harus menghadapi kelemahannya sendiri."
+    },
+    "800404": {
+      "name": "Jurang Gravitasi",
+      "description": "Lahir di sini, maka memilih mati di sini pula."
+    },
+    "800405": {
+      "name": "Tiada Akhir",
+      "description": "Kalian meninggalkan kami seperti barang rongsokan, lalu sekarang berani-beraninya kembali untuk \"menyelamatkan\" kami? Yang benar saja?"
+    },
+    "800406": {
+      "name": "Dari Abu Kembali ke Abu",
+      "description": "Demi kebaikan bersama. Ah, tak pernah basi. Betapa bermoralnya. Aku benar-benar kagum."
+    },
+    "800407": {
+      "name": "Alasan untuk Bertarung",
+      "description": "Meski kami tidak tahu apa yang menanti di sana."
+    },
+    "800408": {
+      "name": "Suara Kemarin",
+      "description": "Hanya dari lagu pengantar tidur itu mereka bisa merasakan sisa kehangatan terakhir dari masa lalu mereka."
+    },
+    "800409": {
+      "name": "Nyanyian Paus",
+      "description": "Nyanyiannya berhenti, tetapi lagunya tak pernah berakhir, karena paus yang kesepian itu tak pernah menemukan kawanannya."
+    },
+    "800410": {
+      "name": "Sirene",
+      "description": "Selena."
+    },
+    "800411": {
+      "name": "Requiem",
+      "description": "Keabadian dalam satu jam."
+    },
+    "800412": {
+      "name": "Buaian Keabadian",
+      "description": "Dia hanya ingin menceritakan semua keajaiban yang ia lihat sepanjang perjalanan."
+    },
+    "800413": {
+      "name": "Medan Perang Sunyi",
+      "description": "Di awal siang, Kamui tanpa sengaja menemukan kaleng logam yang sedikit menggembung di gudang Wanshi. Benda itu mengingatkan Wanshi pada masa lalunya yang jauh."
+    },
+    "800414": {
+      "name": "Gear?",
+      "description": "Hanya \"gear\" yang tak berarti. Tugasku memastikan semua operasi berjalan lancar."
+    },
+    "800415": {
+      "name": "Pertaruhan",
+      "description": "Aku mempertaruhkan nama Langston Smith untuk ini."
+    },
+    "800416": {
+      "name": "Terbangun",
+      "description": "Dunia tak lagi pucat saat Wanshi sadar kembali. Dia menyadari dirinya berada di dalam sebuah bangunan."
+    },
+    "800417": {
+      "name": "Gema Masa Lalu",
+      "description": "Kota putih itu terus-menerus berubah bentuk. Cahaya matahari yang terbias dari atas memperlihatkan lautan data biru di baliknya."
+    },
+    "800418": {
+      "name": "Pertemuan",
+      "description": "Jadi ini orang di balik semua kecelakaan tak terduga itu."
+    },
+    "800419": {
+      "name": "Katak dalam Tempurung",
+      "description": "Aku sudah terlalu lama bersembunyi, tetapi hari ini aku ingin keluar ke sana."
+    },
+    "800420": {
+      "name": "Akhir Perjalanan",
+      "description": "Kalian bisa menjelajahi angkasa, atau merebut kembali Bumi untuk diri kalian sendiri. Tidak masalah."
+    }
+  }
+}

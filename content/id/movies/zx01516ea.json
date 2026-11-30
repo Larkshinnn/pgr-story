@@ -1,0 +1,38 @@
+{
+  "id": "zx01516ea",
+  "lines": {
+    "3": "Ngh...",
+    "5": "Kamu masih bisa jalan?",
+    "7": "Aku... aku nggak apa-apa...",
+    "9": "Semua ini terlalu berat untuk anak manusia. Kita cari tempat untuk beristirahat.",
+    "11": "Nggak, aku... aku nggak apa-apa...!",
+    "13": "Kamu sudah melakukan yang terbaik.",
+    "15": "Melihat wajah sedih gadis itu, HNB1 menepuk kepala gadis itu dengan lembut untuk menenangkannya.",
+    "17": "Istirahat beberapa jam tidak akan merugikan. Kamu lapar? Tadi aku dengar perutmu berbunyi.",
+    "19": "Nggak! Perutku nggak bunyi!",
+    "20": "(Perut keroncongan)",
+    "21": "O-oke, baiklah... Mungkin sedikit...",
+    "23": "Tidak apa-apa. Aku tidak akan menertawakanmu.",
+    "24": "Aku cari makanan dulu. Carikan tempat dekat sini untuknya beristirahat, G3.",
+    "26": "Dimengerti."
+  },
+  "speakers": {
+    "Little Girl": "Gadis Kecil"
+  },
+  "src": {
+    "3": "a9ad5e70",
+    "5": "a1c967e6",
+    "7": "7bd3fc6b",
+    "9": "de50905a",
+    "11": "52dc58cb",
+    "13": "a5cc6d5d",
+    "15": "d481bc64",
+    "17": "49c963c5",
+    "19": "e9c496c7",
+    "20": "13ba7bc1",
+    "21": "85ff4580",
+    "23": "6146df11",
+    "24": "7cb59f8a",
+    "26": "0b597c16"
+  }
+}

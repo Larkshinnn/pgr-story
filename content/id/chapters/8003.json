@@ -1,0 +1,90 @@
+{
+  "id": 8003,
+  "name": "EX03 Bab yang Hilang",
+  "stages": {
+    "800301": {
+      "name": "Kenangan Berdebu",
+      "description": "Setiap kota di KCC memiliki sebuah teater, di sudut yang dikelilingi halaman dan jalan-jalan tua. Megah dan agung, tetapi sekaligus tua dan usang."
+    },
+    "800302": {
+      "name": "Krisis Teater",
+      "description": "Kita masih bisa mundur dengan kepala tegak. Jika teater dijual, uang itu bisa menjadi awal yang baru bagi kita semua. Jika kita menunggu sampai badai ini berlalu, maka... tak ada lagi uang untuk mengisi kantong kita."
+    },
+    "800303": {
+      "name": "Melawan Arus",
+      "description": "Di dunia anak muda, merekalah yang seharusnya menjadi bintang."
+    },
+    "800304": {
+      "name": "Pasang Surut",
+      "description": "KCC... akan segera berubah."
+    },
+    "800305": {
+      "name": "Reuni",
+      "description": "Changyu tersenyum kaget ketika melihat wajah yang sudah lama tak dijumpainya."
+    },
+    "800306": {
+      "name": "Pertempuran Changban",
+      "description": "Para pahlawan tak pernah takut mati."
+    },
+    "800307": {
+      "name": "Terputus",
+      "description": "Asap perang menyelimuti kota yang dulu makmur, memutus rakyat Kowloong dari masa depan dan masa lalu mereka."
+    },
+    "800308": {
+      "name": "Jawaban",
+      "description": "Qu perlahan memejamkan mata mendengar jawaban Huaxu."
+    },
+    "800309": {
+      "name": "Sebelum Badai",
+      "description": "KCC yang dulu makmur kini sudah lama lenyap. Beberapa pejalan kaki berkumpul di dekat siaran di jalan."
+    },
+    "800310": {
+      "name": "Kehendak Kowloong",
+      "description": "Kowloong adalah kristal yang terbentuk dari sejarah. Warga Kowloong tidak takut pada perang, karena perang tak akan mampu mematahkan kehendak Kowloong."
+    },
+    "800311": {
+      "name": "Warisan",
+      "description": "Aku akan mewarisi kehendakmu."
+    },
+    "800312": {
+      "name": "Kepulangan",
+      "description": "Kau sudah pulang, Moyuan..."
+    },
+    "800313": {
+      "name": "Tabula Akasha",
+      "description": "Sejarah kita tidak akan berakhir seperti ini."
+    },
+    "800314": {
+      "name": "Perang Tanpa Nama",
+      "description": "Dua Tai'E diaktifkan di sebuah pabrik terbengkalai, hanya untuk mendapati bahwa perang apokaliptik telah pecah selagi mereka tertidur."
+    },
+    "800315": {
+      "name": "Pertemuan Tak Terduga",
+      "description": "Tai'E memutuskan mengikuti perintah dan kembali, tetapi tanpa sengaja bertemu seorang anak manusia. Prioritas yang tertulis dalam program mereka berarti mereka kini punya hal yang lebih penting untuk dikerjakan."
+    },
+    "800316": {
+      "name": "Area Pertahanan",
+      "description": "Kita harus segera melewati area pertahanan ini sebelum lebih banyak dari mereka muncul. Aku jalan duluan, kamu bawa dia dan ikuti aku."
+    },
+    "800317": {
+      "name": "Janji Kecil",
+      "description": "Apakah ini karena perintah yang sudah terprogram, atau dia sedang mengalami galat? Dia sendiri tidak bisa memastikannya."
+    },
+    "800318": {
+      "name": "Tugas Tai'E",
+      "description": "Aku akan menjalankan tugas Tai'E."
+    },
+    "800319": {
+      "name": "Perpisahan",
+      "description": "Selama bertugas di Kowloong, tak ada yang bisa ia banggakan. Kenangan-kenangan itulah satu-satunya yang menopangnya dan membuatnya bahagia."
+    },
+    "800320": {
+      "name": "Penjaga Hitam",
+      "description": "Seni Kowloong"
+    },
+    "800321": {
+      "name": "Requiem",
+      "description": "Seorang Melawan Seribu"
+    }
+  }
+}

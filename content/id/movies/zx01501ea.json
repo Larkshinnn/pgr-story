@@ -1,0 +1,50 @@
+{
+  "id": "zx01501ea",
+  "lines": {
+    "3": "Tiket diterima dari Pulao Crew. Memulai penghentian otomatis.",
+    "5": "(Terengah-engah)",
+    "8": "Tiket dikirim.",
+    "10": "Identitas: Changyu, District 12. Anda diduga melakukan enam insiden perusakan fasilitas publik secara ilegal dan...",
+    "12": "Hei! Bukan aku! Aku korban di sini!",
+    "13": "Apa yang tergantung di drone itu... Apakah itu milik Anda?",
+    "15": "Eh... Iya.",
+    "16": "Ini barang hilang Anda.",
+    "17": "Oh... Eh, terima kasih...",
+    "18": "Menegakkan hukum dan peraturan adalah tugas saya, tetapi membantu warga yang membutuhkan juga merupakan tugas saya.",
+    "19": "Hidup berdampingan secara harmonis dengan rakyat adalah prinsip tertinggi mesin layanan di bawah yurisdiksi Kowloong Chamber of Commerce, tanpa kecuali.",
+    "20": "Mengenai dugaan perusakan fasilitas publik secara ilegal oleh Anda...",
+    "22": "Pihak yang bersangkutan telah memilih untuk tidak mengajukan pengaduan. Tuntutan Anda secara resmi dicabut.",
+    "24": "Menurut keterangan pihak terkait, kerusakan yang Anda timbulkan tampaknya terjadi karena perlu membantu mereka. Bahkan jika ada tuntutan, mereka bersedia menanggung dendanya untuk Anda.",
+    "26": "Hmm... Oh, wow...",
+    "27": "Ini pemberitahuan resmi. Anda bebas pergi.",
+    "28": "...Terima kasih sekali lagi.",
+    "29": "Mengapa Anda berterima kasih?",
+    "30": "...Karena sudah memberitahuku.",
+    "31": "Sama-sama. Hidup berdampingan secara harmonis dengan rakyat adalah prinsip tertinggi mesin layanan di bawah yurisdiksi Kowloong Chamber of Commerce, tanpa kecuali."
+  },
+  "speakers": {
+    "Transport Drone": "Drone Transportasi"
+  },
+  "src": {
+    "3": "784ba2bd",
+    "5": "c9fc4269",
+    "8": "05cb2d96",
+    "10": "68664659",
+    "12": "94c010cd",
+    "13": "c276b67a",
+    "15": "a3ba9a61",
+    "16": "cbf802eb",
+    "17": "040f76c2",
+    "18": "c09fbd5c",
+    "19": "e49a1c08",
+    "20": "dbdc6989",
+    "22": "34f820e5",
+    "24": "8fee3c0b",
+    "26": "729546d3",
+    "27": "c35ebd62",
+    "28": "0da9884a",
+    "29": "1f046dc0",
+    "30": "96e21843",
+    "31": "c2643893"
+  }
+}

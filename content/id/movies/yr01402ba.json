@@ -1,0 +1,36 @@
+{
+  "id": "yr01402ba",
+  "lines": {
+    "5": "...Jadi, frame saya sudah selesai?",
+    "6": "Divisi teknik yang memberitahu saya. Apa Anda merasa ada yang tidak beres?",
+    "8": "Kit Centaur...",
+    "9": "Tapi sebagai kompensasi, bukankah divisi teknik sudah memasangkan senjata untuk Anda dan mengizinkan Anda datang ke lapangan latihan karena hal itu?",
+    "10": "Lagi pula, Anda akan berangkat mendukung rute kapal aliansi. Manfaatkan kesempatan ini untuk lebih mengenal frame baru Anda.",
+    "12": "Saya tidak menyangka Babylonia akan setuju membantu kapten kapal itu.",
+    "13": "Apa karena mereka berutang budi kepada Forest Guard akibat pertempuran sebelumnya? Bahkan kalau saya tidak menerima, Anda pasti akan menemukan cara untuk kembali, bukan?",
+    "15": "Saya tidak menyangkalnya.",
+    "16": "Jadi, ini solusi terbaik. Tapi ingat, saya hanya akan memberi dukungan terbatas.",
+    "17": "Ya, saya bahkan tidak pernah berpikir masalah bisa diselesaikan dengan mengandalkan orang lain.",
+    "19": "Kalau begitu, mari kita mulai latihannya.",
+    "22": "Memulai simulasi di arena. Menempatkan mesin latihan.",
+    "24": "Setelah peneliti menyalakan sistemnya, area tempat Rosetta berdiri berubah penampilannya berkat proyeksi, dan mesin Recycled muncul dari proyeksi itu.",
+    "26": "Rosetta... Mulai pertempuran."
+  },
+  "speakers": {},
+  "src": {
+    "5": "940c2eab",
+    "6": "3ac20cce",
+    "8": "7cca8f8d",
+    "9": "ca5ab590",
+    "10": "6f672e88",
+    "12": "934f5652",
+    "13": "cb202b53",
+    "15": "27100b7d",
+    "16": "0a19c7b8",
+    "17": "981c3ac1",
+    "19": "9197086c",
+    "22": "039d17d3",
+    "24": "e1dff2a9",
+    "26": "a769fc35"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": 9003,
+  "name": "EX03 Bab yang Hilang",
+  "stages": {
+    "900301": {
+      "name": "Keheningan",
+      "description": "Aku tidak menyangka AI bisa terdiam."
+    },
+    "900302": {
+      "name": "Pengasingan",
+      "description": "Kau benar. Maksudku, Huaxu mungkin punya tuan baru, tapi apakah tuannya... benar-benar berubah?"
+    },
+    "900303": {
+      "name": "Kehancuran Bersama",
+      "description": "Seberapa kali pun kalian menghancurkan kami, manusia akan tetap mengingat. Di atas reruntuhan ini, mereka akan membangun kembali. Kalian takkan pernah mengerti."
+    }
+  }
+}

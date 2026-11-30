@@ -1,0 +1,58 @@
+{
+  "id": 6002,
+  "name": "EX00 Kegelapan Beku",
+  "stages": {
+    "600201": {
+      "name": "Narwhal",
+      "description": "Informasi tersimpan"
+    },
+    "600202": {
+      "name": "Kembali ke Permukaan",
+      "description": "Anggota Gray Raven dihadang saat menumpang pesawat airdrop menuju permukaan..."
+    },
+    "600203": {
+      "name": "Forest Guard",
+      "description": "Setelah mendarat darurat di tengah hujan salju, Gray Raven bertemu pasukan bersenjata setempat."
+    },
+    "600204": {
+      "name": "Aurora",
+      "description": "Informasi tersimpan"
+    },
+    "600205": {
+      "name": "Memandang dari Kejauhan",
+      "description": "Informasi tersimpan"
+    },
+    "600206": {
+      "name": "Bilah Bersilang",
+      "description": "Informasi tersimpan"
+    },
+    "600207": {
+      "name": "Keteguhan dan Keberanian",
+      "description": "Warga pelabuhan ternyata gigih menghadapi musuh yang tangguh."
+    },
+    "600208": {
+      "name": "Alasan untuk Bertarung",
+      "description": "Informasi tersimpan"
+    },
+    "600209": {
+      "name": "Gelombang Mesin",
+      "description": "Gelombang mesin Corrupted sedang menyerbu Murmansk Port!"
+    },
+    "600210": {
+      "name": "Kekacauan",
+      "description": "Informasi tersimpan"
+    },
+    "600211": {
+      "name": "Reuni",
+      "description": "Informasi tersimpan"
+    },
+    "600212": {
+      "name": "Kegagalan",
+      "description": "Informasi tersimpan"
+    },
+    "600213": {
+      "name": "Harapan",
+      "description": "Derek menyimpan sedikit harapan untuk Rosetta, tapi masa depan seperti apa yang menantinya...?"
+    }
+  }
+}

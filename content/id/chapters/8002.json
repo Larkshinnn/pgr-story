@@ -1,0 +1,90 @@
+{
+  "id": 8002,
+  "name": "EX02 Malam Firn",
+  "stages": {
+    "800201": {
+      "name": "Reuni di Arktik",
+      "description": "Komandan memutuskan menerima permintaan Rosetta dan ikut bersamanya ke ARU."
+    },
+    "800202": {
+      "name": "Bala Bantuan",
+      "description": "Tersesat di tengah salju, Komandan dan Rosetta bertemu bala bantuan yang datang untuk menyelamatkan mereka."
+    },
+    "800203": {
+      "name": "Kapten dan Gelombang",
+      "description": "ARU kewalahan menghadapi gelombang yang kian parah dan berharap Komandan serta bala bantuan Babylonia dapat membantu menahannya."
+    },
+    "800204": {
+      "name": "Bentrokan di Salju",
+      "description": "Para nelayan sudah bertempur melawan bionik. Mereka butuh bantuan segera."
+    },
+    "800205": {
+      "name": "Pelari Kilat",
+      "description": "Setelah bertemu kembali dengan Simon dan Forest Guard, Rosetta memutuskan memakai wujud centaur-nya untuk melawan gelombang."
+    },
+    "800206": {
+      "name": "Mimpi Buruk Bersama",
+      "description": "Nama 'Amberia' terdengar selama pertempuran."
+    },
+    "800207": {
+      "name": "Masa Lalu",
+      "description": "Amberia seharusnya sudah lama dihancurkan. Setelah Kapten ditanyai, akhirnya ia menjelaskan apa yang terjadi di masa lalu."
+    },
+    "800208": {
+      "name": "Gedung Riset",
+      "description": "Tim menuju tempat kelahiran Forest Guard untuk mencari 'kode' yang bisa mengendalikan Amberia."
+    },
+    "800209": {
+      "name": "Kode",
+      "description": "Setelah mengalahkan bionik di dekat gedung riset, tim akhirnya menemukan kode dan data para humanoid-hybrid."
+    },
+    "800210": {
+      "name": "Inver-Narwhal",
+      "description": "Gelombang bionik menyerbu kerumunan, dan seseorang membawa kabur kodenya."
+    },
+    "800211": {
+      "name": "Jejak Darah",
+      "description": "Tim mengikuti sang pengkhianat dan menemukan jalan menuju lokasi Amberia."
+    },
+    "800212": {
+      "name": "Medan Perang Beku",
+      "description": "Di bawah daratan beku tersimpan banyak senjata dan jalur produksi bionik. Sebuah suara mengungkap kebenaran kepada tim."
+    },
+    "800213": {
+      "name": "Ekspedisi Es",
+      "description": "Terpisah dari Diana dan yang lain, Rosetta memutuskan terus maju berdua saja bersama Komandan."
+    },
+    "800214": {
+      "name": "Medan Perang Lain",
+      "description": "Semua orang bertempur dengan caranya masing-masing."
+    },
+    "800215": {
+      "name": "Amberia",
+      "description": "Di laboratorium paling bawah, Komandan dan Rosetta akhirnya bertemu Amberia, yang kini menguasai frame Atiel."
+    },
+    "800216": {
+      "name": "Yang Malang",
+      "description": "Rosetta mengarahkan senjatanya ke Amberia, bersumpah akan mengakhiri mimpi buruk ini untuk selamanya bersama Komandan."
+    },
+    "800217": {
+      "name": "Selamat Tinggal, Mimpi Buruk",
+      "description": "Amberia telah tumbang. Saatnya mengucapkan selamat tinggal pada mimpi buruk ini."
+    },
+    "800218": {
+      "name": "Kami Segelintir yang Beruntung",
+      "description": "Rosetta dan Komandan menyaksikan berakhirnya Amberia dan mimpi buruknya. Hari baru telah dimulai."
+    },
+    "601801": {
+      "name": "Di Atas Salju",
+      "description": "Di dataran bersalju wilayah ARU, Komandan Simon dan sekelompok Construct sedang memikirkan situasi mereka."
+    },
+    "601802": {
+      "name": "Subjek Uji Rosetta",
+      "description": "Setelah frame ditingkatkan, Nikola ingin Rosetta menjalani simulasi tempur."
+    },
+    "601803": {
+      "name": "Berangkat",
+      "description": "Saatnya seseorang bertindak."
+    }
+  }
+}

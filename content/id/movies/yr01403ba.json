@@ -1,0 +1,48 @@
+{
+  "id": "yr01403ba",
+  "lines": {
+    "5": "Roland, kau lihat Lamia?",
+    "6": "Tidak. Kenapa kau mencarinya?",
+    "7": "Aku hanya ingin memeriksa kondisi semua orang setiap saat. Lamia tidak begitu stabil, dan aku khawatir dia akan melakukan sesuatu yang aneh.",
+    "8": "Tidak apa-apa. Lagi pula, dia sudah terbiasa sendirian.",
+    "13": "Kau tidak akan menyudahi perempuan ini, Roland?",
+    "15": "Biarkan begini dulu. Aku belum mau kehilangan sampel secantik ini.",
+    "20": "Hei, tadi kau bilang apa?",
+    "21": "Taman itu kini sepi, dan di sudut yang kosong, Nanami bermain air sambil mengejek mesin di depannya.",
+    "25": "Nanami tidak mau kerja dulu! Tidak! Nanami tidak pernah mau kerja dari awal!",
+    "26": "Kerja itu sendiri adalah kegagalan! Paham?",
+    "27": "Menghadapi ceramah Nanami, mesin itu diam tak bergerak dan tidak memberi tanda apa pun.",
+    "28": "Akhirnya, Nanami kehabisan alasan, dan mesin itu pun bergerak.",
+    "30": "Nanami, sekarang sudah...",
+    "32": "Nanami tidak dengar! Nanami tidak dengar!",
+    "33": "Nanami berguling di tanah seperti anak kecil yang sedang merajuk. Kekuatan frame-nya belum disesuaikan, dan lantai pun hancur.",
+    "35": "Aku juga tidak punya kuasa untuk menghentikanmu. Tapi Nanami, kau harus ingat untuk melakukan apa yang seharusnya kau lakukan.",
+    "37": "Nanami tahu!",
+    "38": "Nanami tetap berbaring dan membelakangi mesin itu sambil mengomel.",
+    "39": "Pokoknya, Nanami mau kabur, jadi kalian jangan ikuti Nanami!"
+  },
+  "speakers": {
+    "Machine": "Mesin"
+  },
+  "src": {
+    "5": "d475d076",
+    "6": "ca7ad033",
+    "7": "8619efce",
+    "8": "e39ad99f",
+    "13": "4a0c1024",
+    "15": "59304e1b",
+    "20": "cfa54f03",
+    "21": "193fd880",
+    "25": "68bbb47d",
+    "26": "b52e3464",
+    "27": "9ed04d01",
+    "28": "c60f56f1",
+    "30": "7f03b0c8",
+    "32": "382a44a3",
+    "33": "7c2c6719",
+    "35": "660c2336",
+    "37": "513cab42",
+    "38": "1c1c7eb3",
+    "39": "fde432c9"
+  }
+}

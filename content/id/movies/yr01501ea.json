@@ -1,0 +1,47 @@
+{
+  "id": "yr01501ea",
+  "lines": {
+    "4": "Mau lari ke mana kau!",
+    "6": "Anak muda itu menghadang pelarian para pemberontak dan menjatuhkan pemimpin mereka.",
+    "7": "Melihat pemimpin mereka tumbang, para pencuri berlutut ketakutan dan menyerah.",
+    "8": "Hanya anak muda berjubah hitam yang tetap berdiri teguh di atas panggung, disambut tepuk tangan meriah.",
+    "9": "Ini hanyalah malam biasa di Kowloong, di masa lampau...",
+    "13": "Pemulihan rekaman selesai.",
+    "14": "Tidak dapat dipastikan mengapa \"ia\" ingin mengakses data semacam itu.",
+    "15": "Huaxu menunjukkan jeda singkat sebagai respons.",
+    "16": "Mungkin karena baru memiliki tuan baru. Atau mungkin Huaxu belum terbiasa dengan cara ia menangani sesuatu.",
+    "17": "Bahkan untuk tujuan \"mempelajari kemanusiaan\", tetap tidak diketahui mengapa seseorang mengakses data sebanyak itu.",
+    "18": "Saat ini Huaxu melayang di tengah ruang virtual, dan di hadapannya... ada simpul-simpul data yang diminta \"ia\".",
+    "19": "Tapi... saya akan menjalankan perintah.",
+    "20": "Huaxu melambaikan tangan, mengirim data ke simpul keluaran.",
+    "21": "Siarkan data yang telah diakses.",
+    "22": "Karena Huaxu adalah AI.",
+    "23": "Dan hak prerogatif sebuah AI ditentukan oleh penciptanya.",
+    "24": "Selama itu kehendak sang tuan, sebuah AI akan melakukan apa pun untuk memenuhi kehendaknya.",
+    "25": "Sekarang memproses perintah berikutnya."
+  },
+  "speakers": {
+    "Young Lad": "Anak Muda",
+    "System Notice": "Notifikasi Sistem"
+  },
+  "src": {
+    "4": "5ae5d11c",
+    "6": "705427a8",
+    "7": "a9a10068",
+    "8": "4d000048",
+    "9": "d6eab765",
+    "13": "0292ce57",
+    "14": "a607f273",
+    "15": "2acdbb27",
+    "16": "55ed4b92",
+    "17": "d1abc066",
+    "18": "28dbcec0",
+    "19": "04293e4b",
+    "20": "fc987ebe",
+    "21": "82fffae1",
+    "22": "30912739",
+    "23": "740fff4f",
+    "24": "c086229e",
+    "25": "5393d7f3"
+  }
+}

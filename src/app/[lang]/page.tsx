@@ -6,7 +6,8 @@ import { GameImage } from "@/components/game-image";
 import { ContinueReading } from "@/components/last-read";
 import { LoadError } from "@/components/load-error";
 import { ProgressBar } from "@/components/progress";
-import { getGroups } from "@/lib/api";
+import { RoadmapTimeline } from "@/components/roadmap-timeline";
+import { getGroups, getRoadmap } from "@/lib/api";
 import { getGroupNames, getManifest } from "@/lib/content";
 import { getDict, isLang } from "@/lib/i18n";
 import { localized } from "@/lib/names";
@@ -29,7 +30,7 @@ async function Home({ params }: Pick<PageProps<"/[lang]">, "params">) {
   const { lang } = await params;
   if (!isLang(lang)) notFound();
   const t = getDict(lang);
-  const [groups, names, manifest] = await Promise.all([getGroups(), getGroupNames(), getManifest()]);
+  const [groups, names, manifest, roadmap] = await Promise.all([getGroups(), getGroupNames(), getManifest(), getRoadmap()]);
 
   return (
     <div className="mx-auto max-w-5xl px-4 pt-10 sm:pt-14">
@@ -39,6 +40,27 @@ async function Home({ params }: Pick<PageProps<"/[lang]">, "params">) {
       </section>
 
       <ContinueReading lang={lang} label={t.continueReading} />
+
+      {roadmap.length > 0 && (
+        <RoadmapTimeline
+          labels={{
+            title: t.readingOrder,
+            expand: t.roadmapExpand,
+            collapse: t.roadmapCollapse,
+            notTranslated: t.englishOnly,
+          }}
+          items={roadmap.flatMap((step, i) =>
+            step.chapters.map((c) => ({
+              key: `${i}-${c.id}`,
+              href: c.translated ? `/${lang}/story/${c.groupId}/${c.id}` : null,
+              category: c.groupName,
+              code: c.code,
+              title: c.title,
+              background: c.background,
+            })),
+          )}
+        />
+      )}
 
       <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted">{t.categories}</h2>
       {!groups.ok ? (

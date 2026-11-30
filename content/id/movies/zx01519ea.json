@@ -1,0 +1,42 @@
+{
+  "id": "zx01519ea",
+  "lines": {
+    "3": "Ia bergerak. Menuju titik evakuasi.",
+    "4": "Matahari terbit dari selatan, memancarkan sinar kuning cerah yang miring. Ia melihat sebuah titik berkilau di utara, seperti bintang, berpendar samar.",
+    "5": "Ia berjalan. Pelan-pelan. Maju.",
+    "6": "Lihat! Corrupted datang lagi!",
+    "7": "Semua pasukan, bersiap untuk bertempur! Lawan anak-anak ****!",
+    "8": "Ia mengangkat gadis itu tinggi-tinggi seperti Cawan Suci.",
+    "9": "B1…! Namaku...",
+    "10": "Penerimanya rusak parah, tidak mampu membedakan tangisan gadis itu dari hiruk-pikuk di sekitarnya.",
+    "11": "Tunggu, itu manusia?",
+    "13": "Lalu ia mendorong gadis itu ke depan.",
+    "15": "Pastikan keselamatan anak itu! Sialan, para Corrupted ****ing itu benar-benar jahat!",
+    "16": "Siapkan tembakan! Hitung mundur!",
+    "18": "HNB1 memindai disk memorinya, menemukan adegan pahlawan manusia tewas dalam pertempuran. Ia berusaha memaksakan senyum.",
+    "19": "Meski bagi orang-orang ia mungkin tampak seperti monster kejam dan menakutkan...",
+    "20": "Tapi ia tahu misinya sudah selesai. Bagaimanapun, ia dibuat sebagai Tai'E untuk melindungi umat manusia.",
+    "21": "Setelah itu, ia tak pernah lagi merasakan apa pun."
+  },
+  "speakers": {
+    "A noise?": "Suara bising?"
+  },
+  "src": {
+    "3": "40525693",
+    "4": "e162cc39",
+    "5": "009fc297",
+    "6": "c0850e21",
+    "7": "6d6cabc0",
+    "8": "1fc975b3",
+    "9": "a1a08472",
+    "10": "0dac74fc",
+    "11": "66cb1744",
+    "13": "44b273a3",
+    "15": "3ae08592",
+    "16": "0b7775b8",
+    "18": "f73eaed1",
+    "19": "f0ecaa85",
+    "20": "be3dbe0d",
+    "21": "313a20a0"
+  }
+}

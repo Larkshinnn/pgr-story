@@ -1,0 +1,30 @@
+{
+  "id": "zx02003ea",
+  "lines": {
+    "3": "Corrupted berbentuk bola berserakan di lantai, sesekali berkedut, jarum-jarum di dalamnya tersembur tak beraturan.",
+    "4": "Seorang Ascendant tidak akan membuat kekacauan seperti ini. Kalau boleh dibilang, ini lebih mirip jebakan yang dibuat asal-asalan.",
+    "5": "...Seperti peringatan, menyuruhmu pergi.",
+    "8": "Kau mungkin benar...",
+    "9": "Tapi mungkin mereka bukan menyuruh kita pergi. Mungkin mereka sedang menunjukkan jalan.",
+    "11": "Kata Noctis sambil menyingkir dan memperlihatkan dinding di depannya.",
+    "12": "Lihat.",
+    "13": "Dinding yang bernoda dan lapuk itu dihiasi satu baris tulisan dengan cat merah darah: LEWAT SINI.",
+    "15": "Hahaha! Persis film horor Zaman Keemasan!",
+    "6.0": "(Ungkapkan teorimu)",
+    "14.0": "Urgh... \"kuno\" sekali gaya mereka."
+  },
+  "speakers": {},
+  "src": {
+    "3": "01e8c1fb",
+    "4": "ea94a5bd",
+    "5": "e004eca9",
+    "8": "7c892cb8",
+    "9": "02e41855",
+    "11": "b8507412",
+    "12": "cf344048",
+    "13": "d8613bef",
+    "15": "4a89016c",
+    "6.0": "69e84267",
+    "14.0": "c3496ff1"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zx01411ba",
+  "lines": {
+    "4": "Jejaknya ketemu. Sini!",
+    "5": "Percobaan serangan itu memang gagal, tapi kamu berhasil memasang pelacak pada Atiel.",
+    "6": "Cairan vital dan pecahan komponen Construct yang rusak tampak berserakan di salju putih. Para Forest Guard telah berpencar meninggalkan pertempuran, mencoba melacak keberadaan Atiel.",
+    "7": "Jejaknya berakhir di sini...",
+    "8": "Setelah menelusuri sebentar, jejaknya tiba-tiba terputus.",
+    "9": "Kalau dia bisa, dia pasti sudah melakukannya sambil berjalan, daripada meninggalkan petunjuk untuk kita ikuti sampai sejauh ini.",
+    "10": "Tempat ini kemungkinan adalah tujuan Atiel. Tapi di mana...?",
+    "11": "Kurasa begitu juga. Tapi semuanya terlihat sama di sini. Bagaimana kita akan menemukannya...?",
+    "12": "Di depan sana, kurasa.",
+    "13": "Mengikuti ujung tombak Rosetta, kamu melihat sebuah bangunan yang belum pernah kamu perhatikan di tengah salju.",
+    "14": "Tempat apa itu?",
+    "15": "Aku tidak tahu, Komandan. Tapi ini kemungkinan ada hubungannya dengan Atiel.",
+    "16": "Baiklah, semuanya, ikuti Komandan!",
+    "1002.0": "Mungkin dia melakukan perbaikan darurat?",
+    "1002.1": "Sepertinya kita sudah menemukan tempatnya.",
+    "1003.0": "Ayo pergi."
+  },
+  "speakers": {
+    "Forest Guards": "Para Forest Guard"
+  },
+  "src": {
+    "4": "6b284b21",
+    "5": "fbc82506",
+    "6": "8308a506",
+    "7": "bbbda705",
+    "8": "60323b84",
+    "9": "be3bc6c1",
+    "10": "dcbe0b9a",
+    "11": "493754ad",
+    "12": "316803de",
+    "13": "8498397d",
+    "14": "5b260532",
+    "15": "fcf229c7",
+    "16": "2d8719c2",
+    "1002.0": "b33d5d6b",
+    "1002.1": "693887bb",
+    "1003.0": "484add54"
+  }
+}

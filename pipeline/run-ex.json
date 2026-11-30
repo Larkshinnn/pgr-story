@@ -1,0 +1,418 @@
+{
+ "batches": [
+  {
+   "batchId": "6002-1",
+   "groupId": 8,
+   "chapterId": 6002,
+   "chapter": "EX00 Frozen Darkness",
+   "words": 6132,
+   "movies": [
+    "hd00401ea",
+    "hd00402ba",
+    "hd00403ba",
+    "hd00404ba",
+    "hd00404ea",
+    "hd00405ba",
+    "hd00406ba",
+    "hd00406ea",
+    "hd00407ba",
+    "hd00408ba",
+    "hd00409ba",
+    "hd00410ba",
+    "hd00411ba",
+    "hd00412ba",
+    "hd00412ea",
+    "hd00413ba"
+   ],
+   "prevMovie": "hd04208ba"
+  },
+  {
+   "batchId": "8001-1",
+   "groupId": 8,
+   "chapterId": 8001,
+   "chapter": "EX01 Grand Blue",
+   "words": 9249,
+   "movies": [
+    "zx01301ba",
+    "zx01302ba",
+    "zx01302ea",
+    "zx01303ba",
+    "zx01304ba",
+    "zx01304ea",
+    "zx01305ba",
+    "zx01305ea",
+    "zx01306ba",
+    "zx01306ea",
+    "zx01307ba",
+    "zx01308ba"
+   ],
+   "prevMovie": "hd00413ba"
+  },
+  {
+   "batchId": "8001-2",
+   "groupId": 8,
+   "chapterId": 8001,
+   "chapter": "EX01 Grand Blue",
+   "words": 8927,
+   "movies": [
+    "zx01309ba",
+    "zx01310ba",
+    "zx01310ea",
+    "zx01311ba",
+    "zx01312ea",
+    "zx01313ba",
+    "zx01314ba",
+    "zx01314ea",
+    "zx01315ba",
+    "zx01316ba",
+    "zx01316ea",
+    "zx01317ba",
+    "zx01317ea",
+    "zx01318ba",
+    "zx01319ba",
+    "zx01320ba",
+    "yr01301ba",
+    "yr01302ba"
+   ],
+   "prevMovie": "zx01308ba"
+  },
+  {
+   "batchId": "8002-1",
+   "groupId": 8,
+   "chapterId": 8002,
+   "chapter": "EX02 Firn Night",
+   "words": 9408,
+   "movies": [
+    "zx01401ba",
+    "zx01402ba",
+    "zx01403ba",
+    "zx01404ba",
+    "zx01404ea",
+    "zx01405ba",
+    "zx01406ba",
+    "zx01407ba",
+    "zx01408ba",
+    "zx01409ba",
+    "zx01410ba",
+    "zx01411ba",
+    "zx01412ba",
+    "zx01413ba",
+    "zx01414ba",
+    "zx01415ba"
+   ],
+   "prevMovie": "yr01302ba"
+  },
+  {
+   "batchId": "8002-2",
+   "groupId": 8,
+   "chapterId": 8002,
+   "chapter": "EX02 Firn Night",
+   "words": 2920,
+   "movies": [
+    "zx01416ba",
+    "zx01416ea",
+    "zx01417ba",
+    "zx01418ba",
+    "yr01401ba",
+    "yr01402ba",
+    "yr01403ba"
+   ],
+   "prevMovie": "zx01415ba"
+  },
+  {
+   "batchId": "8003-1",
+   "groupId": 8,
+   "chapterId": 8003,
+   "chapter": "EX03 Lost Chapter",
+   "words": 9415,
+   "movies": [
+    "yr01501ba",
+    "yr01501ea",
+    "yr01502ba",
+    "yr01502ea",
+    "zx01501ba",
+    "zx01501ea",
+    "zx01502ba",
+    "zx01503ba",
+    "zx01504ba",
+    "zx01504ea",
+    "zx01505ba",
+    "zx01506ba",
+    "zx01507ba",
+    "zx01507ea"
+   ],
+   "prevMovie": "yr01403ba"
+  },
+  {
+   "batchId": "8003-2",
+   "groupId": 8,
+   "chapterId": 8003,
+   "chapter": "EX03 Lost Chapter",
+   "words": 9779,
+   "movies": [
+    "zx01508ba",
+    "zx01509ba",
+    "zx01510ba",
+    "zx01510ea",
+    "zx01511ba",
+    "zx01511ea",
+    "zx01512ba",
+    "zx01512ea",
+    "zx01513ba",
+    "zx01514ba",
+    "zx01515ba"
+   ],
+   "prevMovie": "zx01507ea"
+  },
+  {
+   "batchId": "8003-3",
+   "groupId": 8,
+   "chapterId": 8003,
+   "chapter": "EX03 Lost Chapter",
+   "words": 2459,
+   "movies": [
+    "zx01516ba",
+    "zx01516ea",
+    "zx01517ba",
+    "zx01518ba",
+    "zx01518ea",
+    "zx01519ba",
+    "zx01519ea"
+   ],
+   "prevMovie": "zx01515ba"
+  },
+  {
+   "batchId": "8004-1",
+   "groupId": 8,
+   "chapterId": 8004,
+   "chapter": "EX04 Echo Aria",
+   "words": 9286,
+   "movies": [
+    "zx01801ba",
+    "zx01802ba",
+    "zx01802ea",
+    "zx01803ba"
+   ],
+   "prevMovie": "zx01519ea"
+  },
+  {
+   "batchId": "8004-2",
+   "groupId": 8,
+   "chapterId": 8004,
+   "chapter": "EX04 Echo Aria",
+   "words": 9684,
+   "movies": [
+    "zx01804ba",
+    "zx01805ba",
+    "zx01805ea",
+    "zx01806ba",
+    "zx01807ba",
+    "zx01807ea",
+    "zx01808ba"
+   ],
+   "prevMovie": "zx01803ba"
+  },
+  {
+   "batchId": "8004-3",
+   "groupId": 8,
+   "chapterId": 8004,
+   "chapter": "EX04 Echo Aria",
+   "words": 9676,
+   "movies": [
+    "zx01809ba",
+    "zx01809ea",
+    "zx01810ba",
+    "zx01811ba",
+    "zx01812ba",
+    "zx01813ba"
+   ],
+   "prevMovie": "zx01808ba"
+  },
+  {
+   "batchId": "8004-4",
+   "groupId": 8,
+   "chapterId": 8004,
+   "chapter": "EX04 Echo Aria",
+   "words": 9846,
+   "movies": [
+    "zx01814ba",
+    "zx01814ea",
+    "zx01815ba",
+    "zx01816ba",
+    "zx01817ba",
+    "zx01818ba",
+    "zx01819ba",
+    "zx01820ba",
+    "zx01820ea"
+   ],
+   "prevMovie": "zx01813ba"
+  },
+  {
+   "batchId": "8005-1",
+   "groupId": 8,
+   "chapterId": 8005,
+   "chapter": "EX05 Inscription of Labyrinth",
+   "words": 8980,
+   "movies": [
+    "zx02001ba",
+    "zx02002ba",
+    "zx02003ba",
+    "zx02003ea",
+    "zx02004ba"
+   ],
+   "prevMovie": "zx01820ea"
+  },
+  {
+   "batchId": "8005-2",
+   "groupId": 8,
+   "chapterId": 8005,
+   "chapter": "EX05 Inscription of Labyrinth",
+   "words": 9689,
+   "movies": [
+    "zx02005ba",
+    "zx02006ba",
+    "zx02006ea",
+    "zx02007ba",
+    "zx02007ea",
+    "zx02008ba",
+    "zx02008ea",
+    "zx02009ba",
+    "zx02009ea",
+    "zx02010ba"
+   ],
+   "prevMovie": "zx02004ba"
+  },
+  {
+   "batchId": "8005-3",
+   "groupId": 8,
+   "chapterId": 8005,
+   "chapter": "EX05 Inscription of Labyrinth",
+   "words": 4239,
+   "movies": [
+    "zx02011ba",
+    "zx02011ea",
+    "zx02012ba"
+   ],
+   "prevMovie": "zx02010ba"
+  },
+  {
+   "batchId": "9001-1",
+   "groupId": 9,
+   "chapterId": 9001,
+   "chapter": "EX01 Grand Blue",
+   "words": 7604,
+   "movies": [
+    "yc01301ba",
+    "yc01302ba",
+    "yc01303ba",
+    "yc01303ea",
+    "yc01304ba",
+    "yc01304ea",
+    "yc01305ba",
+    "yc01306ba",
+    "yc01307ba",
+    "yc01308ba",
+    "yc01308ea"
+   ],
+   "prevMovie": "zx02012ba"
+  },
+  {
+   "batchId": "9002-1",
+   "groupId": 9,
+   "chapterId": 9002,
+   "chapter": "EX02 Firn Night",
+   "words": 3849,
+   "movies": [
+    "yc01401ba",
+    "yc01402ba",
+    "yc01403ba",
+    "yc01404ba",
+    "yc01405ba",
+    "yc01406ba",
+    "yc01407ba",
+    "yc01408ba"
+   ],
+   "prevMovie": "yc01308ea"
+  },
+  {
+   "batchId": "9003-1",
+   "groupId": 9,
+   "chapterId": 9003,
+   "chapter": "EX03 Lost Chapter",
+   "words": 5982,
+   "movies": [
+    "yc01501ba",
+    "yc01502ba",
+    "yc01503ba",
+    "yc01503ea"
+   ],
+   "prevMovie": "yc01408ba"
+  },
+  {
+   "batchId": "9004-1",
+   "groupId": 9,
+   "chapterId": 9004,
+   "chapter": "EX04 Echo Aria",
+   "words": 8794,
+   "movies": [
+    "yc01801ba",
+    "yc01802ba",
+    "yc01803ba",
+    "yc01804ba",
+    "yc01804ea",
+    "yc01805ba",
+    "yc01806ba",
+    "yc01806ea",
+    "yc01807ba"
+   ],
+   "prevMovie": "yc01503ea"
+  },
+  {
+   "batchId": "9004-2",
+   "groupId": 9,
+   "chapterId": 9004,
+   "chapter": "EX04 Echo Aria",
+   "words": 1664,
+   "movies": [
+    "yc01808ba"
+   ],
+   "prevMovie": "yc01807ba"
+  },
+  {
+   "batchId": "9005-1",
+   "groupId": 9,
+   "chapterId": 9005,
+   "chapter": "EX05 Inscription of Labyrinth",
+   "words": 9609,
+   "movies": [
+    "yc02001ba",
+    "yc02002ba",
+    "yc02003ba",
+    "yc02004ba",
+    "yc02005ba",
+    "yc02005ea",
+    "yc02006ba"
+   ],
+   "prevMovie": "yc01808ba"
+  },
+  {
+   "batchId": "9005-2",
+   "groupId": 9,
+   "chapterId": 9005,
+   "chapter": "EX05 Inscription of Labyrinth",
+   "words": 7305,
+   "movies": [
+    "yc02007ba",
+    "yc02007ea",
+    "yc02008ba",
+    "yc02008ea",
+    "yc02009ba",
+    "yc02009ea",
+    "yc02010ba",
+    "yc02011ba",
+    "yc02012ba"
+   ],
+   "prevMovie": "yc02006ba"
+  }
+ ]
+}

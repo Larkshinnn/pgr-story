@@ -1,0 +1,54 @@
+{
+  "id": 8005,
+  "name": "EX05 Inskripsi Labirin",
+  "stages": {
+    "800501": {
+      "name": "Anak-Anak yang Terlupakan",
+      "description": "Ini Babylonia, bukan lembaga riset atau Kurono. Tidak ada ancaman tak terduga dan eksperimen di jalannya yang bisa mengekangnya."
+    },
+    "800502": {
+      "name": "Suspiria",
+      "description": "\"Selamat datang di rumah!\""
+    },
+    "800503": {
+      "name": "The Mist",
+      "description": "Berbentuk seperti boneka binatang, ia begitu kotor sehingga warna aslinya tak terlihat, kecuali merah cerah pada bibirnya yang retak. Dua bola mata kaca yang kaku dan muram, jahitannya buruk dan kini meleleh, menatap lurus ke arah No. 21."
+    },
+    "800504": {
+      "name": "Kairo",
+      "description": "Sebuah mobil polisi melaju kencang lalu berhenti di depanmu. Noctis menjulurkan kepala dari jendela yang diturunkan, memakai kacamata hitam yang baru ditemukannya, sambil bersiul keras."
+    },
+    "800505": {
+      "name": "Let the Right One In",
+      "description": "Kabut hitam itu menipis, tidak sepenuhnya hilang, hanya mundur ke suatu tempat tak jauh di belakangmu. Namun untuk saat ini kabut itu cukup jauh dari No. 21, sehingga ia aman dari dilahap seketika."
+    },
+    "800506": {
+      "name": "Insidious",
+      "description": "No. 21 secara naluriah mendekati bayangan itu untuk melihat lebih dekat. Namun begitu ia melangkah maju, semua citra menghilang dan hanya menyisakan Medic Bot serta peralatan di lorong-lorong yang runtuh, seolah tidak terjadi apa-apa."
+    },
+    "800507": {
+      "name": "Cabin in the Woods",
+      "description": "Angin malam melolong dan cahaya tak wajar bersinar di atas, membuat No. 21 berdiri dalam bayang-bayang rumah raksasa di balik gerbang besi."
+    },
+    "800508": {
+      "name": "The Skeleton Key",
+      "description": "Gudang di depanmu berubah menjadi beberapa rak kosong di dinding. Di atasnya ada gambar coretan seperti buatan anak kecil, dilukis dengan krayon merah, dengan tulisan \"Pergi ke Neraka dan temui Voooo\" di sampingnya. Konyol, tetapi menyeramkan."
+    },
+    "800509": {
+      "name": "The Thirteenth Floor",
+      "description": "Kedua gadis itu saling menatap lalu mengangguk. Itulah komunikasi terakhir di antara mereka."
+    },
+    "800510": {
+      "name": "Hour of the Wolf",
+      "description": "\"—Akan kubunuh kau! Akan kucabik-cabik kau! Akan kukeluarkan isi perutmu dan kugosokkan ke wajahmu!\""
+    },
+    "800511": {
+      "name": "The Chasers",
+      "description": "Meriam lasernya melesat bersama Buddy, dan ia mematahkan belenggunya seperti binatang buas yang lepas kendali. Tubuh mungilnya melontarkan gelombang energi raksasa, seperti serigala yang akhirnya memperlihatkan taringnya."
+    },
+    "800512": {
+      "name": "Sixth Sense",
+      "description": "Angin melewati pohon yang layu dan rumah-rumah tak berpenghuni di atas makam-makam tanpa nama yang dipenuhi salib putih. Sekuntum bunga daisy putih yang tak berarti di tepi makam bergoyang, berharap angin membawanya pergi, tetapi angin tidak mampu."
+    }
+  }
+}

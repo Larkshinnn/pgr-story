@@ -105,7 +105,9 @@ interface IndexChapter {
   translated: boolean;
   background: string;
 }
-const leadingNumber = (name: string) => name.match(/^\d+/)?.[0];
+/** Chapter code at the start of an English title ("21", "EX01", "ER03"); no title text is kept. */
+const leadingCode = (name: string) => name.match(/^(?:[A-Z]{1,3})?\d+/)?.[0];
+const isCode = (name: string) => /^(?:[A-Z]{1,3})?\d+$/.test(name);
 const warnings: string[] = [];
 let movieCount = 0;
 let translatedChapters = 0;
@@ -117,7 +119,7 @@ const index = tree.map((group) => ({
   chapters: (group.chapters ?? []).map((c, i): IndexChapter => {
     const metaPath = join(CONTENT, "chapters", `${c.id}.json`);
     if (!existsSync(metaPath)) {
-      return { id: String(c.id), name: leadingNumber(c.name ?? "") ?? `Bagian ${i + 1}`, translated: false, background: c.background };
+      return { id: String(c.id), name: leadingCode(c.name ?? "") ?? `Bagian ${i + 1}`, translated: false, background: c.background };
     }
     const meta = readJson<ChapterMeta>(metaPath);
     translatedChapters++;
@@ -164,6 +166,58 @@ const index = tree.map((group) => ({
 }));
 
 writeJson(join(OUT, "index.json"), { groups: index });
+
+// Reading roadmap (content/roadmap.json): every step whose chapters exist in the index, in the
+// given order; untranslated chapters are kept and marked. Steps with unknown chapters are skipped.
+interface RoadmapStep {
+  label: string;
+  chapters: number[];
+}
+interface ChapterInfo {
+  groupId: string;
+  groupName: string;
+  translated: boolean;
+  name: string;
+  background: string;
+}
+const roadmapDefs = readJson<RoadmapStep[]>(join(ROOT, "content", "roadmap.json"));
+const chapterInfo = new Map<number, ChapterInfo>();
+for (const g of index) {
+  for (const c of g.chapters) {
+    chapterInfo.set(Number(c.id), { groupId: g.id, groupName: g.name, translated: c.translated, name: c.name, background: c.background });
+  }
+}
+const roadmap = roadmapDefs
+  .map((step) => ({
+    label: step.label,
+    chapters: step.chapters.flatMap((id) => {
+      const info = chapterInfo.get(id);
+      if (!info) return [];
+      // Card heading = code ("00", "EX01", "ER03"); title = Indonesian title (translated) or the step
+      // label when the chapter has no code (e.g. "Recitatico di Fantasia").
+      const code = info.translated ? leadingCode(info.name) : isCode(info.name) ? info.name : undefined;
+      const title = info.translated
+        ? info.name.replace(/^(?:[A-Z]{1,3})?\d+\s*/, "") || undefined
+        : code
+          ? undefined
+          : step.label;
+      return [
+        {
+          id: String(id),
+          groupId: info.groupId,
+          groupName: info.groupName,
+          code,
+          title,
+          translated: info.translated,
+          background: info.background,
+        },
+      ];
+    }),
+  }))
+  .filter((step) => step.chapters.length > 0);
+writeJson(join(OUT, "roadmap.json"), roadmap);
+const readable = roadmap.filter((s) => s.chapters.some((c) => c.translated)).length;
+console.log(`roadmap: ${roadmap.length} steps (${readable} with translated chapters)`);
 
 console.log(`story: ${translatedChapters} translated chapters, ${movieCount} movies`);
 console.log(`size: ${(sizeOf(OUT) / 1048576).toFixed(1)} MB`);

@@ -1,0 +1,38 @@
+{
+  "id": 9002,
+  "name": "EX02 Malam Firn",
+  "stages": {
+    "900201": {
+      "name": "Nanami dan Martin",
+      "description": "Ketika si gadis bertemu sang beruang, mereka memutuskan untuk merayakannya dengan kembang api."
+    },
+    "900202": {
+      "name": "Mesin Bionik",
+      "description": "Nanami mengetahui bahwa Amberia akan mengendalikan para bionik untuk melukai manusia. Ia memutuskan untuk melakukan sesuatu."
+    },
+    "900203": {
+      "name": "Sosok Hitam di Atas Salju",
+      "description": "Beberapa sosok hitam aneh merayap di antara para bionik."
+    },
+    "900204": {
+      "name": "Pendapat yang Berbeda",
+      "description": "Tidak semua bionik percaya bahwa mereka \"dimanipulasi\". Sebaliknya, mereka menganggap kehendak Amberia sebagai kehendak mereka sendiri."
+    },
+    "900205": {
+      "name": "Raungan",
+      "description": "Nanami memutuskan untuk menemui Amberia secara langsung, tetapi perang pecah sebelum ia sempat pergi ke bawah tanah."
+    },
+    "900206": {
+      "name": "Gema Amarah",
+      "description": "Tidak ada yang tersisa dalam pertempuran antara para bionik dan ARU selain kesedihan. Nanami memutuskan untuk mengerahkan segenap kemampuannya demi menghentikan perang."
+    },
+    "900207": {
+      "name": "Sosok Hitam",
+      "description": "\"Aku takkan pernah memaafkan kalian, para Ascendant!\""
+    },
+    "900208": {
+      "name": "Nanami dan Para Bionik",
+      "description": "Perang telah usai, tetapi luka-lukanya masih tertinggal. Nanami dengan riang membawa para bionik pergi dari daratan bersalju."
+    }
+  }
+}

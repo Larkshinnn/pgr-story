@@ -1,0 +1,31 @@
+{
+  "id": "zx01518ba",
+  "lines": {
+    "3": "Ketiganya berangkat sebelum fajar.",
+    "5": "Kita semakin dekat ke zona perang.",
+    "7": "Tanah masih panas akibat pertempuran, membuat perjalanan mereka berat saat mendaki reruntuhan.",
+    "9": "Ah...!",
+    "11": "Gadis itu memekik kaget melihat tumpukan mayat di dekat sana, tapi segera terdiam.",
+    "13": "Sebentar lagi, kita sampai.",
+    "17": "(Suara gemerisik)",
+    "18": "Seekor monster mekanis melompat turun dari gedung tinggi dan meraung, memanggil mesin-mesin lain untuk keluar dari sekitarnya.",
+    "21": "Bilang padaku kamu punya rencana cadangan.",
+    "23": "Rencana cadangannya—berlindung di belakang saya!"
+  },
+  "speakers": {
+    "Little Girl": "Gadis Kecil",
+    "Unknown Corrupted": "Corrupted Tak Dikenal"
+  },
+  "src": {
+    "3": "e770fc68",
+    "5": "d564b574",
+    "7": "6b95da8b",
+    "9": "727f8b99",
+    "11": "c9d68e6d",
+    "13": "2fbfbe1a",
+    "17": "7f15208f",
+    "18": "e81bacfe",
+    "21": "d53cc8ad",
+    "23": "218f52bc"
+  }
+}

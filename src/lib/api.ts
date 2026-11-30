@@ -84,6 +84,35 @@ export async function getGroups(): Promise<Loaded<Group[]>> {
   return { ok: true, data: index.groups.map((g) => ({ id: Number(g.id), name: g.name, background: g.background })) };
 }
 
+export interface RoadmapChapter {
+  id: number;
+  groupId: string;
+  groupName: string;
+  /** Chapter code shown as the card heading ("00", "EX01", "ER03"). */
+  code?: string;
+  /** Indonesian title, or the roadmap label for chapters without a code. */
+  title?: string;
+  translated: boolean;
+  background: string;
+}
+
+export interface RoadmapStep {
+  label: string;
+  chapters: RoadmapChapter[];
+}
+
+/** Reading order from content/roadmap.json (steps whose chapters exist; untranslated ones marked). */
+export async function getRoadmap(): Promise<RoadmapStep[]> {
+  "use cache";
+  cacheTag("story", "roadmap");
+  cacheLife("max");
+  const steps = await readStory<{ label: string; chapters: (Omit<RoadmapChapter, "id"> & { id: string })[] }[]>("roadmap.json");
+  return (steps ?? []).map((s) => ({
+    label: s.label,
+    chapters: s.chapters.map((c) => ({ ...c, id: Number(c.id) })),
+  }));
+}
+
 export async function getGroup(groupId: string): Promise<Loaded<{ group: Group; chapters: Chapter[] }>> {
   const index = await loadIndex();
   if (!index) return UNAVAILABLE;
@@ -139,11 +168,7 @@ export async function getMovie(movieId: string): Promise<Loaded<MovieData>> {
   return { ok: true, data: { id: file.id, blocks: buildFlow(file.actions ?? []) } };
 }
 
-/** Game asset path ("image/bgcg/cg001_1") to its CDN URL (loaded by the reader's browser). */
-export function assetUrl(path: string): string {
-  const clean = path.replace(/^\/+/, "").replace(/\.(png|jpe?g|webp)$/i, "");
-  return `https://assets.huaxu.app/glb/${clean}.webp`;
-}
+export { assetUrl } from "./assets.ts";
 
 /** Movies of a chapter in reading order: each stage's "before" then "after" part. */
 export function chapterMovies(details: Stage[]): { movieId: string; stage: Stage; part: "before" | "after" }[] {

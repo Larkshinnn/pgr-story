@@ -1,0 +1,38 @@
+{
+  "id": 9004,
+  "name": "EX04 Aria Gema",
+  "stages": {
+    "900401": {
+      "name": "Transportasi Udara",
+      "description": "Yang bisa dilakukan awak hanyalah duduk di kursi masing-masing, memastikan peralatan dan senjata berfungsi, serta meninjau detail misi untuk bersiap menghadapi pertempuran begitu mendarat di permukaan."
+    },
+    "900402": {
+      "name": "Komandan Tertinggi",
+      "description": "Izinkan aku memperkenalkan diri lagi. Namaku Vanessa, komandan Egret sekaligus komandan tertinggi operasi ini."
+    },
+    "900403": {
+      "name": "Di Bawah Jebakan",
+      "description": "Potongan anggota tubuh Corrupted jatuh ke dalam lubang, diselimuti statis biru, lalu menghantam dasar dengan bunyi berdebum berat."
+    },
+    "900404": {
+      "name": "Penurunan Cepat",
+      "description": "Pikiranmu mendadak kosong saat jatuh bebas dalam gravitasi nol."
+    },
+    "900405": {
+      "name": "Jeda Malam",
+      "description": "Cahaya bulan yang tak terhalang menembus jendela, memberi penerangan remang ke dalam ruangan yang gelap."
+    },
+    "900406": {
+      "name": "Rahasia Kemenangan",
+      "description": "Tipu daya, eksploitasi, pengabaian... itulah hukum kemenangan di medan perang."
+    },
+    "900407": {
+      "name": "Pertukaran Sumber Daya",
+      "description": "Nah, bawa dia pergi. Aku sudah bosan bermain dengan mainan yang sama terus."
+    },
+    "900408": {
+      "name": "Tepi Gray Raven",
+      "description": "Bingkai foto digital di meja ruang santai akhirnya punya foto yang pas."
+    }
+  }
+}

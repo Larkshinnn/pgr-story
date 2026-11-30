@@ -1,0 +1,48 @@
+{
+  "id": "yr01502ea",
+  "lines": {
+    "3": "Perang sudah lama menghancurkan kota ini... Mungkin, terlalu lama.",
+    "4": "Jalan-jalan kota yang dulu makmur dan tertib kini terpecah menjadi reruntuhan yang berdebu dan kacau.",
+    "5": "Setelah membunuh Corrupted terakhir di barikade, Qu akhirnya bisa menarik napas saat para prajurit yang tersisa memindahkan artileri berat.",
+    "7": "Barikade ke-43... Orang ke-6.903.",
+    "8": "Adapun tempat-tempat lain... Tidak ada gunanya menyelamatkan mereka.",
+    "9": "Karena saluran komunikasi mereka semua sudah sunyi tanpa suara.",
+    "10": "Tidak ada kelalaian dalam komando, dan persiapan kami sudah memadai. Tapi itu tidak banyak mengubah hasilnya...",
+    "11": "Meski begitu... Warga Kowloong tetap membutuhkan perang ini.",
+    "12": "\"Tanpa rasa sakit yang nyata, orang tidak menyadari pilihan yang harus mereka buat.\"",
+    "13": "...Aku kalah.",
+    "14": "Qu mengibaskan glaive-nya ke samping, memercikkan ichor hitam ke tiang kayu yang patah di sebelahnya.",
+    "15": "Hubungkan aku dengan Heng Ji.",
+    "16": "Terhubung ke saluran terenkripsi Heng Ji.",
+    "17": "Mulai persiapan terakhir.",
+    "20": "Ini... data milik Qu...",
+    "21": "Apa yang Qu pikirkan... saat ia membuat pilihan ini...?",
+    "22": "Setelah sesaat ragu, Huaxu mengirim data itu ke keluaran.",
+    "23": "Dan AI seharusnya tidak ragu atau bimbang.",
+    "24": "Apalagi Huaxu."
+  },
+  "speakers": {
+    "System Notice": "Notifikasi Sistem"
+  },
+  "src": {
+    "3": "5b17210c",
+    "4": "7c185187",
+    "5": "4a643609",
+    "7": "a59c1aba",
+    "8": "174604f9",
+    "9": "74e4034f",
+    "10": "b594eb26",
+    "11": "b7dce7e8",
+    "12": "847b04fa",
+    "13": "4f193538",
+    "14": "6ed4ced8",
+    "15": "9d2432eb",
+    "16": "7ecf4911",
+    "17": "b9f12309",
+    "20": "05e3086f",
+    "21": "f5b6c019",
+    "22": "2d8900a7",
+    "23": "a78e99ee",
+    "24": "fbb91692"
+  }
+}

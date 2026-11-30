@@ -1,0 +1,36 @@
+{
+  "id": "zx01310ba",
+  "lines": {
+    "4": "Bianglala... Sudah menyala!",
+    "5": "Tepat ketika semua orang hendak memeriksa akibat ledakan tadi, bianglala tiba-tiba menyala.",
+    "8": "...Apakah ini ulah para Ascendant?",
+    "10": "Para Ascendant itu bukan tipe yang akan membantu kita, 'kan?",
+    "12": "Kalau begitu, jangan-jangan...",
+    "14": "Tidak diketahui kenapa Vera mengaktifkan bianglala, tapi dengan menyalanya bianglala, kamu dan yang lain kini bisa mencapai area lain di taman hiburan.",
+    "16": "Aku penasaran apa yang terjadi di bawah tanah...",
+    "19": "Orang itu? Eh, dia pasti bisa mengatasinya.",
+    "20": "Tidak ada alasan khusus, tapi orang itu kelihatannya tangguh juga.",
+    "22": "Maksudmu Camu yang kalian bicarakan itu? Hmm... Iya, dia kelihatannya seru.",
+    "24": "Seru...?",
+    "6.0": "Ada apa ini?",
+    "13.0": "Itu Vera, 'kan?",
+    "17.0": "Camu pasti baik-baik saja."
+  },
+  "speakers": {},
+  "src": {
+    "4": "68a508fb",
+    "5": "928e1153",
+    "8": "6ba3c14a",
+    "10": "d3220883",
+    "12": "bc1faee9",
+    "14": "eafd7650",
+    "16": "5be8cb25",
+    "19": "d27b8d5c",
+    "20": "609e8b28",
+    "22": "75fc20f7",
+    "24": "4dd41c39",
+    "6.0": "2ea696dd",
+    "13.0": "95c64071",
+    "17.0": "8ce36260"
+  }
+}

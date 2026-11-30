@@ -1,0 +1,48 @@
+{
+  "id": "zx01519ba",
+  "lines": {
+    "3": "Waktunya habis.",
+    "4": "Sekelompok Corrupted meraung ke arahnya. Mereka merentangkan apa yang dulunya anggota tubuh, dan cakar-cakar tajam tak terhitung menembus tubuhnya.",
+    "5": "Ia memeluk gadis itu erat-erat, sementara lapis bajanya terkoyak berkeping-keping.",
+    "7": "Aku...",
+    "8": "Tidak akan... berhenti...!",
+    "10": "Waktu seolah melambat, seakan hanya ia dan manusia ini yang tersisa di dunia. Angin meraung di telinganya. Ia berjuang menggenggam senjatanya, yang dibuat untuk berperang demi umat manusia—sama seperti dirinya sendiri.",
+    "12": "Bagi Tai'E, inilah misi dan tugasnya. Frame-nya, dalam istilah manusia, sudah kelelahan. Tapi meski ia hancur di sini, ia hanya perlu dibangun ulang di pabrik.",
+    "13": "Namun kali ini berbeda. HNB1 melindungi gadis itu atas kehendaknya sendiri. Ia melindungi gadis itu karena ingin.",
+    "15": "Dibanding mesin pembunuh seperti kalian... aku punya keyakinan untuk berjuang demi umat manusia—dan aku akan menang!",
+    "17": "Ia merindukan manusia tertawa di sekelilingnya. Ia merindukan bulan bersinar di atas menara KCC. Ia merindukan Kowloong Theater. Ia merindukan anak-anak tertawa dan bermain.",
+    "18": "Selama bertugas di Kowloong, mungkin ia tidak pernah melakukan sesuatu yang luar biasa hingga layak dipuji, tetapi serpihan-serpihan remeh ini adalah kenangan yang menenangkannya.",
+    "19": "Mungkin itulah yang membedakannya dari unit Tai'E lainnya.",
+    "20": "(Terisak)",
+    "22": "Kenapa. Kamu. Menangis?",
+    "23": "Kamu. Terluka?",
+    "25": "(Menangis tersedu-sedu)",
+    "27": "Jangan. Menangis.",
+    "29": "Ketakutan bahwa gadis itu akan terluka, kesakitan, atau dilanda kesedihan seakan mengoyak sesuatu di dalam modul emosinya. Tangisan pilu gadis itu membakar menjadi keyakinan, mendorongnya maju.",
+    "1004": "Ia merindukan Kowloong kembali seperti dulu."
+  },
+  "speakers": {
+    "Little Girl": "Gadis Kecil"
+  },
+  "src": {
+    "3": "9eedf70d",
+    "4": "07537cf7",
+    "5": "c103790a",
+    "7": "27db997a",
+    "8": "41bc0ebf",
+    "10": "276b2a0b",
+    "12": "ab5e12c4",
+    "13": "3308b75c",
+    "15": "fd3daaec",
+    "17": "2854bf0a",
+    "18": "e69675ec",
+    "19": "9b920f3f",
+    "20": "a68ac9ed",
+    "22": "a9f49227",
+    "23": "e2a333ee",
+    "25": "ea1267bd",
+    "27": "2f867f01",
+    "29": "2ee9ff24",
+    "1004": "127cf30e"
+  }
+}

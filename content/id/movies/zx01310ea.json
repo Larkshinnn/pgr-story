@@ -1,0 +1,34 @@
+{
+  "id": "zx01310ea",
+  "lines": {
+    "3": "Sementara itu, di ujung lain dari rangkaian ledakan...",
+    "5": "...Baiklah, saatnya mencari jalan keluar.",
+    "9": "——PERINGATAN, PERINGATAN——",
+    "10": "—Kerusakan struktural pada beberapa tiang penyangga di dalam taman—",
+    "11": "—Seluruh personel diharapkan berlindung di tempat aman. Kelalaian mengikuti prosedur keselamatan dapat menggugurkan klaim asuransi atas cedera atau kematian—",
+    "16": "Menyusul rangkaian ledakan sebelumnya, ledakan-ledakan yang lebih dahsyat menggema di seluruh taman, disertai suara runtuhnya struktur bangunan.",
+    "18": "Apa yang terjadi?!",
+    "20": "Ledakan dari para hyena itu membuat seluruh tempat ini ambruk!",
+    "23": "Akses langsung terblokir! Satu-satunya jalan tersisa adalah lorong tersembunyi di area bianglala!",
+    "25": "Tapi Camu masih...!",
+    "28": "...Ya.",
+    "21.0": "Situasinya bagaimana?!",
+    "26.0": "Kita hanya bisa menunggu."
+  },
+  "speakers": {},
+  "src": {
+    "3": "ec0587e8",
+    "5": "fced924f",
+    "9": "e7010abd",
+    "10": "0f3a080c",
+    "11": "b9e86e85",
+    "16": "a601076a",
+    "18": "6c3faeb4",
+    "20": "c8c8ca7b",
+    "23": "f9b4552f",
+    "25": "6d8acbcd",
+    "28": "1777cee8",
+    "21.0": "64ec4d2a",
+    "26.0": "5d214d92"
+  }
+}

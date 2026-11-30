@@ -1,0 +1,36 @@
+{
+  "id": "zx01417ba",
+  "lines": {
+    "4": "Setelah serangan terakhir Rosetta, Amberia sepenuhnya tertelan ledakan. Gua mulai runtuh akibat dampaknya.",
+    "5": "Ya. Komandan, sebaiknya kamu meringankan mech-mu.",
+    "6": "Aku masih bisa bergerak. Tapi kita harus segera pergi, Komandan.",
+    "7": "Kamu membuang peralatan yang tidak berguna untuk mengurangi bobot Polar Soldier. Rosetta juga memasang kembali perisainya.",
+    "8": "Komandan, kita mungkin tidak bisa keluar lewat jalan tadi. Ingat pintu-pintu tertutup di sepanjang jalan kita ke sini?",
+    "9": "Pintu-pintu itu mungkin mengarah ke tempat lain, atau bahkan mungkin pintu darurat.",
+    "10": "Semoga saja.",
+    "11": "Bagaimanapun, lewat pintu-pintu itu seharusnya lebih aman daripada tetap di sini. Gua ini akan segera runtuh. Dengan kamu di sini, Komandan, aku yakin kita akan menemukan jalan keluar.",
+    "12": "Setelah langkah berikutnya diputuskan, Rosetta menoleh ke arah reruntuhan pertempuran sebelum mengevakuasi diri.",
+    "13": "Selamat tinggal... \"Sinner\".",
+    "1001.0": "Ayo keluar dari sini.",
+    "1001.1": "Kamu baik-baik saja, Rosetta?",
+    "1002.0": "Ya.",
+    "1002.1": "Kamu pikir ada jalan keluar?"
+  },
+  "speakers": {},
+  "src": {
+    "4": "92af375c",
+    "5": "35637d63",
+    "6": "a0ee4846",
+    "7": "f5c0cffa",
+    "8": "f9e9f185",
+    "9": "e0e054ef",
+    "10": "d1b37a32",
+    "11": "10150e21",
+    "12": "7047c829",
+    "13": "71199730",
+    "1001.0": "b633ad6d",
+    "1001.1": "a2023e4d",
+    "1002.0": "e981313a",
+    "1002.1": "6ef5153b"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "zx01314ea",
+  "lines": {
+    "3": "Kamu dan yang lain menunggu dengan cemas, saat sosok gelap yang familiar akhirnya muncul di depan kalian.",
+    "6": "...Kalian memang mencolok sekali.",
+    "9": "...Aku juga bertemu wanita ikan murung itu di bawah tanah.",
+    "10": "Apa pun yang diperlukan, ayo kita akhiri ini secepatnya.",
+    "13": "Sinyal Ascnet terdeteksi! Ada beberapa!",
+    "15": "Sinyalnya datang dari sisi lain lorong tersembunyi di plaza utama!",
+    "17": "Komandan, sepertinya kita tidak punya waktu lagi.",
+    "7.0": "Kami tidak meledakkan tempat ini.",
+    "11.0": "Ya.",
+    "14.0": "Di mana koordinatnya?",
+    "18.0": "Ya, ayo pergi."
+  },
+  "speakers": {},
+  "src": {
+    "3": "ea874dff",
+    "6": "af470d6a",
+    "9": "1a306594",
+    "10": "7dc361c3",
+    "13": "8c8df8db",
+    "15": "441b52f4",
+    "17": "248afd22",
+    "7.0": "83564fee",
+    "11.0": "165294ec",
+    "14.0": "96595942",
+    "18.0": "569245e5"
+  }
+}

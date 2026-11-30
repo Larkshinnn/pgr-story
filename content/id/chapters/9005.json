@@ -1,0 +1,54 @@
+{
+  "id": 9005,
+  "name": "EX05 Inskripsi Labirin",
+  "stages": {
+    "900501": {
+      "name": "Seperti Takdir",
+      "description": "Kenapa—ternyata kau?"
+    },
+    "900502": {
+      "name": "Koleksi",
+      "description": "Apa yang terjadi di sepanjang jalan."
+    },
+    "900503": {
+      "name": "Kehampaan",
+      "description": "Hermano."
+    },
+    "900504": {
+      "name": "Pemandu Tumpangan Gratis",
+      "description": "Harus kubilang ini tak terduga, atau memang sudah bisa ditebak?"
+    },
+    "900505": {
+      "name": "Dunia Luna",
+      "description": "Monster? Mayat? Makhluk lemah? Domba yang tersesat?"
+    },
+    "900506": {
+      "name": "Menyusup",
+      "description": "Aku suka menambahkan beberapa variabel di luar kendali mereka saat mereka mengira rencananya sudah sempurna."
+    },
+    "900507": {
+      "name": "Lelucon Tak Mematikan",
+      "description": "Mereka... mereka datang...!"
+    },
+    "900508": {
+      "name": "Ingatan Timpang",
+      "description": "Kau tidak bisa main-main begitu saja, \"Voodoo\"..."
+    },
+    "900509": {
+      "name": "Pertarungan Sangkar",
+      "description": "Roland tak pernah melihat siklus dan jalinan ekspresi-ekspresi ini pada satu wajah yang sama."
+    },
+    "900510": {
+      "name": "Kutipan Penutup",
+      "description": "Aku bisa mengambil nyawamu sekarang, tapi belum kulakukan."
+    },
+    "900511": {
+      "name": "Pemancing",
+      "description": "Aku bisa memberimu apa yang kau inginkan."
+    },
+    "900512": {
+      "name": "Babak Tengah yang Belum Pasti",
+      "description": "Dengan seringai penuh pencerahan, Roland melangkah menuju takdirnya yang belum diketahui."
+    }
+  }
+}
