@@ -1,4 +1,5 @@
 import type { Block, ChoiceOption, Unit } from "@/lib/story/flow";
+import { HIDDEN_TEXT } from "@/lib/story/units";
 import type { Dict, Lang } from "@/lib/i18n";
 import { ChoiceBlock } from "./choice-block";
 import { GameImage } from "./game-image";
@@ -13,29 +14,25 @@ interface Ctx {
   firstScene?: number;
 }
 
-const SYSTEM = /^(system|broadcast|radio|computer|terminal|announcement|ai)\b/i;
+const SYSTEM = /^(system|sistem|broadcast|siaran|radio|computer|komputer|terminal|announcement|pengumuman|ai)\b/i;
 
-/** A text unit in the reader's language, with the English original alongside when translated. */
+/**
+ * A text unit in Indonesian. The published structure has no English text: a line without
+ * a translation is simply not shown (its key is counted as missing by the page).
+ */
 function Text({ unit, ctx }: { unit: Unit; ctx: Ctx }) {
-  const translated = ctx.lang === "id" ? ctx.lines?.[unit.key] : undefined;
-  const fallback = ctx.lang === "id" && translated === undefined;
+  const translated = ctx.lines?.[unit.key];
+  if (translated === undefined && unit.en === HIDDEN_TEXT) return null;
   return (
-    <>
-      <span className="text" lang={fallback ? "en" : undefined}>
-        <RichText text={translated ?? unit.en} playerName={translated !== undefined ? ctx.t.commandant : "Commandant"} />
-      </span>
-      {translated !== undefined && (
-        <span className="orig text" lang="en">
-          <RichText text={unit.en} playerName="Commandant" />
-        </span>
-      )}
-    </>
+    <span className="text">
+      <RichText text={translated ?? unit.en} playerName={ctx.t.commandant} />
+    </span>
   );
 }
 
 function speakerName(name: string, ctx: Ctx): string {
   if (name.includes("[player name]")) return name.replaceAll("[player name]", ctx.t.commandant);
-  return ctx.lang === "id" ? (ctx.speakers[name] ?? name) : name;
+  return ctx.speakers[name] ?? name;
 }
 
 function BlockView({ b, ctx }: { b: Block; ctx: Ctx }) {

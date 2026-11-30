@@ -18,7 +18,7 @@ const nextConfig: NextConfig = {
   },
   // Translations are read from content/ by dynamic path, which file tracing can't see.
   outputFileTracingIncludes: {
-    "/*": ["content/**/*.json"],
+    "/*": ["content/**/*.json", "data/story/**/*.json"],
   },
   async redirects() {
     return [{ source: "/", destination: "/id", permanent: false }];

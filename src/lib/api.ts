@@ -1,18 +1,18 @@
 /**
- * Server-side access to the huaxu story API (English source text and structure).
+ * Story structure from data/story/ (written by scripts/export-story.mts).
  *
- * Every getter returns a Loaded<T>: either the data, or a failure that says whether the
- * thing doesn't exist (404/400 → show "not found") or couldn't be loaded right now
- * (5xx, timeout, network → show the load-error message). Data is cached for a day;
- * failures only for minutes, so a flaky upstream doesn't pin an error page.
+ * The site no longer calls the upstream game API at runtime: the data is exported locally
+ * and shipped with the repo. Chapters without an Indonesian translation are listed as
+ * not translated and have no pages. English story text is never in these files.
+ *
+ * Every getter returns a Loaded<T>: the data, or a failure that says whether the thing
+ * doesn't exist (→ not found) or couldn't be read (→ load error).
  */
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { cacheLife, cacheTag } from "next/cache";
 import { buildFlow, type Block } from "./story/flow.ts";
 import type { RawAction } from "./story/units.ts";
-
-const BASE = (process.env.HUAXU_API_BASE ?? "https://api.huaxu.app/servers/ap").replace(/\/$/, "");
-const KEY = process.env.HUAXU_API_KEY ?? "";
-const TIMEOUT_MS = 10_000;
 
 export type Loaded<T> = { ok: true; data: T } | { ok: false; notFound: boolean };
 
@@ -26,6 +26,8 @@ export interface Chapter {
   id: number;
   name: string;
   background: string;
+  /** False = no Indonesian translation yet; listed, but has no pages. */
+  translated: boolean;
 }
 
 export interface Stage {
@@ -42,58 +44,58 @@ export interface MovieData {
   blocks: Block[];
 }
 
-const NOT_FOUND = { ok: false, notFound: true } as const;
-const UNAVAILABLE = { ok: false, notFound: false } as const;
-
-/** Temporary diagnostics: shows in the Vercel runtime logs when the upstream API fails. */
-function logFailure(path: string, detail: string) {
-  console.error(`[huaxu] ${path} failed: ${detail}`);
+interface IndexFile {
+  groups: { id: string; name: string; background: string; chapters: { id: string; name: string; translated: boolean; background: string }[] }[];
 }
 
-async function fetchData<T>(path: string): Promise<Loaded<T>> {
-  const headers: Record<string, string> = { Accept: "application/json" };
-  if (KEY) headers.Authorization = `Bearer ${KEY}`;
+interface ChapterFile {
+  id: string;
+  group: string;
+  name: string;
+  background: string;
+  stages: { id: number; subName?: string; name: string; description?: string; before: string | null; after: string | null }[];
+}
+
+const NOT_FOUND = { ok: false, notFound: true } as const;
+const UNAVAILABLE = { ok: false, notFound: false } as const;
+const DIR = path.join(process.cwd(), "data", "story");
+const SAFE = /^[A-Za-z0-9_-]{1,40}$/;
+
+/** Reads one exported JSON file; null when it does not exist. */
+async function readStory<T>(...parts: string[]): Promise<T | null> {
   try {
-    const res = await fetch(`${BASE}${path}`, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
-    if (res.status === 404 || res.status === 400) return NOT_FOUND;
-    if (!res.ok) {
-      const snippet = (await res.text()).slice(0, 200).replace(/\s+/g, " ");
-      logFailure(path, `HTTP ${res.status} server=${res.headers.get("server") ?? "-"} cf-ray=${res.headers.get("cf-ray") ?? "-"} body="${snippet}"`);
-      return UNAVAILABLE;
-    }
-    const body = (await res.json()) as { status?: string; data?: T };
-    if (body.status === "success" && body.data) return { ok: true, data: body.data };
-    logFailure(path, `unexpected body status=${body.status ?? "-"} hasData=${Boolean(body.data)}`);
-    return UNAVAILABLE;
+    return JSON.parse(await readFile(path.join(DIR, ...parts), "utf8")) as T;
   } catch (e) {
-    const reason = e instanceof Error ? `${e.name}: ${e.message}` : String(e);
-    logFailure(path, `exception ${reason}`);
-    return UNAVAILABLE;
+    if ((e as NodeJS.ErrnoException).code === "ENOENT") return null;
+    throw e;
   }
 }
 
-function lifetime(r: Loaded<unknown>) {
-  if (r.ok) cacheLife("days");
-  else if (r.notFound) cacheLife("hours");
-  else cacheLife("minutes");
+async function loadIndex(): Promise<IndexFile | null> {
+  "use cache";
+  cacheTag("story", "index");
+  cacheLife("max");
+  return readStory<IndexFile>("index.json");
 }
 
-const isNum = (v: string) => /^\d{1,12}$/.test(v);
-
 export async function getGroups(): Promise<Loaded<Group[]>> {
-  "use cache";
-  cacheTag("huaxu", "groups");
-  const r = await fetchData<{ groups: Group[] }>("/movies");
-  lifetime(r);
-  return r.ok ? { ok: true, data: r.data.groups ?? [] } : r;
+  const index = await loadIndex();
+  if (!index) return UNAVAILABLE;
+  return { ok: true, data: index.groups.map((g) => ({ id: Number(g.id), name: g.name, background: g.background })) };
 }
 
 export async function getGroup(groupId: string): Promise<Loaded<{ group: Group; chapters: Chapter[] }>> {
-  "use cache";
-  cacheTag("huaxu", `group-${groupId}`);
-  const r = isNum(groupId) ? await fetchData<{ group: Group; chapters: Chapter[] }>(`/movies/${groupId}`) : NOT_FOUND;
-  lifetime(r);
-  return r.ok ? { ok: true, data: { group: r.data.group, chapters: r.data.chapters ?? [] } } : r;
+  const index = await loadIndex();
+  if (!index) return UNAVAILABLE;
+  const g = SAFE.test(groupId) ? index.groups.find((x) => x.id === groupId) : undefined;
+  if (!g) return NOT_FOUND;
+  return {
+    ok: true,
+    data: {
+      group: { id: Number(g.id), name: g.name, background: g.background },
+      chapters: g.chapters.map((c) => ({ id: Number(c.id), name: c.name, background: c.background, translated: c.translated })),
+    },
+  };
 }
 
 export async function getChapter(
@@ -101,42 +103,43 @@ export async function getChapter(
   chapterId: string,
 ): Promise<Loaded<{ group: Group; chapter: Chapter; details: Stage[] }>> {
   "use cache";
-  cacheTag("huaxu", `chapter-${chapterId}`);
-  const r =
-    isNum(groupId) && isNum(chapterId)
-      ? await fetchData<{ group: Group; chapter: Chapter; details: Stage[] }>(`/movies/${groupId}/${chapterId}`)
-      : NOT_FOUND;
-  lifetime(r);
-  if (!r.ok) return r;
+  cacheTag("story", `chapter-${chapterId}`);
+  cacheLife("max");
+  if (!SAFE.test(groupId) || !SAFE.test(chapterId)) return NOT_FOUND;
+  const file = await readStory<ChapterFile>("chapters", `${chapterId}.json`);
+  if (!file || file.group !== groupId) return NOT_FOUND;
+  const index = await loadIndex();
+  const g = index?.groups.find((x) => x.id === groupId);
+  if (!g) return NOT_FOUND;
   return {
     ok: true,
     data: {
-      group: r.data.group,
-      chapter: r.data.chapter,
-      details: (r.data.details ?? []).map((d) => ({
-        id: d.id,
-        name: d.name,
-        subName: d.subName,
-        description: d.description,
-        before: d.before ?? null,
-        after: d.after ?? null,
+      group: { id: Number(g.id), name: g.name, background: g.background },
+      chapter: { id: Number(file.id), name: file.name, background: file.background, translated: true },
+      details: file.stages.map((st) => ({
+        id: st.id,
+        name: st.name,
+        subName: st.subName,
+        description: st.description,
+        before: st.before,
+        after: st.after,
       })),
     },
   };
 }
 
-/** A transcript, already turned into reader blocks (the raw payload is much larger). */
+/** A transcript, already turned into reader blocks. */
 export async function getMovie(movieId: string): Promise<Loaded<MovieData>> {
   "use cache";
-  cacheTag("huaxu", `movie-${movieId}`);
-  const r = /^[A-Za-z0-9_-]{3,40}$/.test(movieId)
-    ? await fetchData<{ movie: { id: string; actions: RawAction[] } }>(`/movies/full/${movieId}`)
-    : NOT_FOUND;
-  lifetime(r);
-  return r.ok ? { ok: true, data: { id: r.data.movie.id, blocks: buildFlow(r.data.movie.actions ?? []) } } : r;
+  cacheTag("story", `movie-${movieId}`);
+  cacheLife("max");
+  if (!SAFE.test(movieId)) return NOT_FOUND;
+  const file = await readStory<{ id: string; actions: RawAction[] }>("movies", `${movieId}.json`);
+  if (!file) return NOT_FOUND;
+  return { ok: true, data: { id: file.id, blocks: buildFlow(file.actions ?? []) } };
 }
 
-/** Game asset path ("image/bgcg/cg001_1") to its CDN URL. */
+/** Game asset path ("image/bgcg/cg001_1") to its CDN URL (loaded by the reader's browser). */
 export function assetUrl(path: string): string {
   const clean = path.replace(/^\/+/, "").replace(/\.(png|jpe?g|webp)$/i, "");
   return `https://assets.huaxu.app/glb/${clean}.webp`;

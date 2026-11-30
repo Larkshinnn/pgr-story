@@ -12,6 +12,7 @@
     "content:extract": "node --no-warnings scripts/extract.mts",
     "content:validate": "node --no-warnings scripts/validate.mts",
     "content:manifest": "node --no-warnings scripts/build-manifest.mts",
+    "story:export": "node --no-warnings scripts/export-story.mts",
     "check:flow": "node --no-warnings scripts/check-flow.mts"
   },
   "dependencies": {

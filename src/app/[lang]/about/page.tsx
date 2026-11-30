@@ -14,32 +14,17 @@ const copy: Record<Lang, { title: string; body: string[]; howTitle: string; how:
   id: {
     title: "Tentang situs ini",
     body: [
-      "Arsip Cerita PGR adalah proyek penggemar untuk membaca cerita Punishing: Gray Raven dalam Bahasa Indonesia. Teks asli bahasa Inggris tetap bisa dibaca kapan saja lewat tombol ID / EN di bagian atas.",
+      "Arsip Cerita PGR adalah proyek penggemar untuk membaca cerita Punishing: Gray Raven dalam Bahasa Indonesia. Situs ini hanya memuat terjemahan; teks asli bahasa Inggris tidak ditampilkan di sini.",
       "Setiap chapter dilengkapi ringkasan singkat dan lengkap, daftar tokoh, serta peristiwa kunci agar alur cerita lebih mudah dipahami.",
     ],
     howTitle: "Cara kerja",
     how: [
-      "Teks asli dan gambar diambil dari arsip data game di huaxu.app.",
+      "Struktur cerita dan gambar berasal dari arsip data game di huaxu.app.",
       "Terjemahan dibuat dengan bantuan AI mengikuti glosarium istilah PGR, lalu diperiksa ulang oleh peninjau terpisah. Kesalahan masih mungkin ada.",
-      "Episode yang belum diterjemahkan otomatis ditampilkan dalam teks asli.",
-      "Di halaman baca, buka pengaturan (Aa) untuk mengubah ukuran huruf, jenis huruf, tema, atau menampilkan teks asli di bawah terjemahan.",
+      "Chapter yang belum diterjemahkan ditandai di daftar cerita dan belum bisa dibuka.",
+      "Di halaman baca, buka pengaturan (Aa) untuk mengubah ukuran huruf, jenis huruf, atau tema.",
     ],
     progress: "Episode yang sudah diterjemahkan",
-  },
-  en: {
-    title: "About this site",
-    body: [
-      "PGR Story Archive is a fan project for reading the story of Punishing: Gray Raven, with an Indonesian translation and the original English text one click away (the ID / EN switch at the top).",
-      "Every chapter comes with a short and a full summary, the main characters and the key events, so the plot is easier to follow.",
-    ],
-    howTitle: "How it works",
-    how: [
-      "The original text and artwork come from the game data archive at huaxu.app.",
-      "Translations are AI-assisted, follow a glossary of PGR terms, and are checked by a separate reviewer. Mistakes are still possible.",
-      "Episodes that aren't translated yet are shown in the original English.",
-      "On a reading page, open the settings (Aa) to change font size, typeface or theme.",
-    ],
-    progress: "Episodes translated into Indonesian",
   },
 };
 

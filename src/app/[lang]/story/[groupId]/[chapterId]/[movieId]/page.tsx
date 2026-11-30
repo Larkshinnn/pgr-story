@@ -13,12 +13,12 @@ import { localized, stageCode, stageText } from "@/lib/names";
 import { alternates } from "@/lib/seo";
 import { movieParams } from "@/lib/static-params";
 import { flowUnits } from "@/lib/story/flow";
-import { fingerprint, needsTranslation } from "@/lib/story/units";
+import { HIDDEN_TEXT } from "@/lib/story/units";
 
 type Props = PageProps<"/[lang]/story/[groupId]/[chapterId]/[movieId]">;
 
-export async function generateStaticParams({ params }: { params: { lang: string } }) {
-  return movieParams(params.lang);
+export async function generateStaticParams() {
+  return movieParams();
 }
 
 /** "1-3 Hitchhiker · Before battle" (the part only when the stage has both parts). */
@@ -101,21 +101,11 @@ async function Reader({ params }: Pick<Props, "params">) {
   const nextChapterMeta = nextChapter ? await getChapterMeta(nextChapter.id) : null;
 
   const blocks = movieRes.ok ? movieRes.data.blocks : [];
-  const units = flowUnits(blocks).filter((u) => needsTranslation(u.en));
-  // A line whose English changed upstream since it was translated falls back to English.
-  const enByKey = new Map(units.map((u) => [u.key, u.en]));
-  const lines = translation
-    ? Object.fromEntries(
-        Object.entries(translation.lines).filter(([k]) => {
-          const src = translation.src?.[k];
-          const en = enByKey.get(k);
-          return !src || en === undefined || src === fingerprint(en);
-        }),
-      )
-    : null;
+  // Lines with letters are published as HIDDEN_TEXT; only their translation can show them.
+  const units = flowUnits(blocks).filter((u) => u.en === HIDDEN_TEXT);
+  const lines = translation ? translation.lines : null;
   const missing = units.filter((u) => !lines || !(u.key in lines)).length;
-  const notice =
-    lang !== "id" || !units.length ? null : !translation ? t.notTranslated : missing > 0 ? t.partlyTranslatedNotice : null;
+  const notice = !units.length ? null : !translation ? t.notTranslated : missing > 0 ? t.partlyTranslatedNotice : null;
 
   const title = `${entry.stage.subName ? `${stageCode(entry.stage.subName)} ` : ""}${stageName.name}`;
 
@@ -133,12 +123,10 @@ async function Reader({ params }: Pick<Props, "params">) {
         </Link>
         <div className="ml-auto">
           <ReaderSettings
-            allowOriginal={lang === "id"}
             labels={{
               settings: t.settings,
               fontSize: t.fontSize,
               fontFamily: t.fontFamily,
-              showOriginal: t.showOriginal,
               theme: t.theme,
               dark: t.dark,
               light: t.light,

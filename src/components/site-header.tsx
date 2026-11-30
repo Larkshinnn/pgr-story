@@ -1,7 +1,5 @@
 import Link from "next/link";
-import { Suspense } from "react";
 import { getDict, type Lang } from "@/lib/i18n";
-import { LanguageSwitch, LanguageSwitchFallback } from "./language-switch";
 import { Logo } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -18,9 +16,6 @@ export function SiteHeader({ lang }: { lang: Lang }) {
           <Link href={`/${lang}/about`} className="hidden rounded-md px-2 py-1 text-sm text-muted hover:text-text sm:block">
             {t.about}
           </Link>
-          <Suspense fallback={<LanguageSwitchFallback lang={lang} label={t.language} />}>
-            <LanguageSwitch lang={lang} label={t.language} />
-          </Suspense>
           <ThemeToggle label={t.toggleTheme} />
         </nav>
       </div>

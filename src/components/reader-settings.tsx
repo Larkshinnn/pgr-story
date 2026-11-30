@@ -7,7 +7,6 @@ interface Labels {
   settings: string;
   fontSize: string;
   fontFamily: string;
-  showOriginal: string;
   theme: string;
   dark: string;
   light: string;
@@ -66,8 +65,8 @@ function Segmented<T extends string>({
   );
 }
 
-/** "Aa" button + popover for font size, typeface, original text and theme. */
-export function ReaderSettings({ labels, allowOriginal }: { labels: Labels; allowOriginal: boolean }) {
+/** "Aa" button + popover for font size, typeface and theme. */
+export function ReaderSettings({ labels }: { labels: Labels }) {
   const [open, setOpen] = useState(false);
   const [s, setS] = useState<Settings>({});
   const root = useRef<HTMLDivElement>(null);
@@ -164,17 +163,6 @@ export function ReaderSettings({ labels, allowOriginal }: { labels: Labels; allo
               ]}
             />
           </div>
-          {allowOriginal && (
-            <label className="flex cursor-pointer items-center justify-between gap-3 text-sm">
-              <span>{labels.showOriginal}</span>
-              <input
-                type="checkbox"
-                checked={!!s.orig}
-                onChange={(e) => update({ orig: e.target.checked })}
-                className="h-4 w-4 accent-[var(--accent)]"
-              />
-            </label>
-          )}
           <button
             type="button"
             onClick={() => close(true)}

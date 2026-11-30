@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
+import { Suspense, type ElementType } from "react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { GameImage } from "@/components/game-image";
 import { LoadError } from "@/components/load-error";
@@ -75,11 +75,13 @@ async function Group({ params }: Pick<Props, "params">) {
         {data.chapters.map((c, i) => {
           const { name, original } = localized(lang, c.name, metas[i]?.name);
           const p = manifest.chapters[String(c.id)];
+          // Chapters without an Indonesian translation are listed but cannot be opened yet.
+          const Wrap = (c.translated ? Link : "div") as ElementType;
           return (
             <li key={c.id}>
-              <Link
-                href={`/${lang}/story/${groupId}/${c.id}`}
-                className="flex items-center gap-4 p-3 transition-colors hover:bg-surface-2 sm:p-4"
+              <Wrap
+                href={c.translated ? `/${lang}/story/${groupId}/${c.id}` : undefined}
+                className={`flex items-center gap-4 p-3 sm:p-4 ${c.translated ? "transition-colors hover:bg-surface-2" : "opacity-60"}`}
               >
                 <GameImage
                   path={c.background}
@@ -90,6 +92,7 @@ async function Group({ params }: Pick<Props, "params">) {
                 />
                 <div className="min-w-0 flex-1">
                   <h2 className="font-medium leading-snug">{name}</h2>
+                  {!c.translated && <p className="mt-1 text-xs text-muted">{t.englishOnly}</p>}
                   {original && (
                     <p className="truncate text-xs text-muted" lang="en">
                       {original}
@@ -110,7 +113,7 @@ async function Group({ params }: Pick<Props, "params">) {
                 <span aria-hidden="true" className="text-muted">
                   →
                 </span>
-              </Link>
+              </Wrap>
             </li>
           );
         })}

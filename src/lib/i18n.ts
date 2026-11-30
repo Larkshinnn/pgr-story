@@ -1,4 +1,5 @@
-export const LANGS = ["id", "en"] as const;
+/** The site is Indonesian-only: English story text is not published (see data/story). */
+export const LANGS = ["id"] as const;
 export type Lang = (typeof LANGS)[number];
 
 export const isLang = (v: string): v is Lang => (LANGS as readonly string[]).includes(v);
@@ -42,7 +43,6 @@ const id = {
   settings: "Pengaturan baca",
   fontSize: "Ukuran huruf",
   fontFamily: "Jenis huruf",
-  showOriginal: "Tampilkan teks asli",
   theme: "Tema",
   dark: "Gelap",
   light: "Terang",
@@ -100,7 +100,6 @@ const en: Dict = {
   settings: "Reading settings",
   fontSize: "Font size",
   fontFamily: "Typeface",
-  showOriginal: "Show original text",
   theme: "Theme",
   dark: "Dark",
   light: "Light",

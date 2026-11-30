@@ -42,6 +42,12 @@ export function needsTranslation(text: string): boolean {
   return /\p{L}/u.test(plainText(text));
 }
 
+/**
+ * Stands in for English story text in the published structure (data/story). It is
+ * non-empty, so the flow logic still sees the unit, and it is invisible.
+ */
+export const HIDDEN_TEXT = "⁣";
+
 /** Short stable fingerprint of a source line (FNV-1a, 32-bit hex), used to detect upstream edits. */
 export function fingerprint(text: string): string {
   let h = 0x811c9dc5;
@@ -60,6 +66,9 @@ const words = (text: string) => plainText(text).toLowerCase().match(/[\p{L}\p{N}
  * at least 80% covered by the few text-bearing actions before them.
  */
 export function redundantReviewIds(actions: RawAction[]): Set<number> {
+  // Published structure carries the answer precomputed (its text is hidden).
+  const flagged = actions.filter((a) => typeof a.redundant === "boolean");
+  if (flagged.length) return new Set(flagged.filter((a) => a.redundant === true).map((a) => a.actionId));
   const out = new Set<number>();
   const recent: string[][] = [];
   for (const a of actions) {

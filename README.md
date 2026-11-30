@@ -1,7 +1,8 @@
 # Arsip Cerita PGR — Punishing: Gray Raven dalam Bahasa Indonesia
 
 Website (frontend saja, Next.js 16) untuk membaca cerita *Punishing: Gray Raven* dalam Bahasa
-Indonesia, dengan tombol ganti ke teks asli Inggris dan ringkasan di setiap chapter.
+Indonesia, dengan ringkasan di setiap chapter. Teks asli Inggris tidak ditampilkan di situs;
+chapter yang belum diterjemahkan hanya ditandai di daftar.
 
 - Rencana proyek: [docs/PLAN.md](docs/PLAN.md)
 - Desain UI: [docs/DESIGN.md](docs/DESIGN.md)
@@ -12,7 +13,6 @@ Indonesia, dengan tombol ganti ke teks asli Inggris dan ringkasan di setiap chap
 Butuh Node.js ≥ 22.18.
 
 ```bash
-cp .env.example .env.local   # isi HUAXU_API_KEY bila perlu (API saat ini juga bisa tanpa key)
 npm install
 npm run dev                  # http://localhost:3000 → dialihkan ke /id
 ```
@@ -25,15 +25,18 @@ Build produksi: `npm run build && npm start`. Untuk build uji yang cepat (preren
 | Bagian | Lokasi |
 |---|---|
 | Rute halaman (`/[lang]/story/[groupId]/[chapterId]/[movieId]`) | `src/app/[lang]/` |
-| Ambil data API (cache 1 hari) | `src/lib/api.ts` |
+| Baca struktur cerita dari `data/story/` | `src/lib/api.ts` |
 | Baca terjemahan/ringkasan dari `content/` | `src/lib/content.ts` |
 | Penelusur alur cerita (pilihan bercabang) | `src/lib/story/flow.ts` |
 | Parser markup teks game (`<i>`, `<color>`, `<phonetic>`) | `src/lib/story/rich-text.ts` |
 | Key baris yang diterjemahkan | `src/lib/story/units.ts` |
-| Label UI ID/EN | `src/lib/i18n.ts` |
+| Label UI | `src/lib/i18n.ts` |
 
-Teks Inggris selalu diambil langsung dari API, jadi cerita baru otomatis muncul. Teks Indonesia
-adalah file JSON di `content/`; baris yang belum diterjemahkan otomatis tampil dalam bahasa Inggris.
+Struktur cerita (chapter, stage, pilihan bercabang, latar) disimpan di `data/story/` tanpa teks
+Inggris; dibuat dari `.cache/` oleh `npm run story:export`. Teks Indonesia ada di `content/`.
+Chapter tanpa terjemahan Indonesia tidak punya halaman dan hanya ditandai di daftar.
+
+Setelah menambah terjemahan atau chapter baru, jalankan `npm run story:export` lalu build ulang.
 
 ## Menambah terjemahan
 
