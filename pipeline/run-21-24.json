@@ -1,0 +1,342 @@
+{
+ "batches": [
+  {
+   "batchId": "1021-1",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 7261,
+   "movies": [
+    "zx03201ba",
+    "zx03202ba",
+    "zx03203ba"
+   ],
+   "prevMovie": "zx03014ba"
+  },
+  {
+   "batchId": "1021-2",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 8664,
+   "movies": [
+    "zx03204ba",
+    "zx03205ba",
+    "zx03205ea",
+    "zx03206ba"
+   ],
+   "prevMovie": "zx03203ba"
+  },
+  {
+   "batchId": "1021-3",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 9482,
+   "movies": [
+    "zx03207ba",
+    "zx03208ba",
+    "zx03209ba"
+   ],
+   "prevMovie": "zx03206ba"
+  },
+  {
+   "batchId": "1021-4",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 9413,
+   "movies": [
+    "zx03210ba",
+    "zx03211ba",
+    "zx03211ea",
+    "zx03212ba",
+    "zx03213ba"
+   ],
+   "prevMovie": "zx03209ba"
+  },
+  {
+   "batchId": "1021-5",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 8429,
+   "movies": [
+    "zx03213ea",
+    "zx03213bb",
+    "zx03213eb",
+    "zx03213bc",
+    "zx03213ec",
+    "zx03214bb",
+    "zx03214eb",
+    "zx03214ec",
+    "zx03215bb"
+   ],
+   "prevMovie": "zx03213ba"
+  },
+  {
+   "batchId": "1021-6",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 8342,
+   "movies": [
+    "zx03215eb",
+    "zx03215ec",
+    "zx03216bb",
+    "zx03216eb",
+    "zx03216ec",
+    "zx03217ba",
+    "zx03217ea",
+    "zx03218ba",
+    "zx03218ea"
+   ],
+   "prevMovie": "zx03215bb"
+  },
+  {
+   "batchId": "1021-7",
+   "groupId": 1,
+   "chapterId": 1021,
+   "chapter": "21 Spiral of Chronos",
+   "words": 3384,
+   "movies": [
+    "zx03219ba"
+   ],
+   "prevMovie": "zx03218ea"
+  },
+  {
+   "batchId": "1022-1",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 8980,
+   "movies": [
+    "zx03300ba",
+    "zx03301ba"
+   ],
+   "prevMovie": "zx03219ba"
+  },
+  {
+   "batchId": "1022-2",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 8814,
+   "movies": [
+    "zx03302ba",
+    "zx03303ba",
+    "zx03304ba",
+    "zx03305ba"
+   ],
+   "prevMovie": "zx03301ba"
+  },
+  {
+   "batchId": "1022-3",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 8491,
+   "movies": [
+    "zx03305ea",
+    "zx03306ba",
+    "zx03307ea",
+    "zx03308ba",
+    "zx03309ba",
+    "zx03310ba",
+    "zx03311ea"
+   ],
+   "prevMovie": "zx03305ba"
+  },
+  {
+   "batchId": "1022-4",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 9068,
+   "movies": [
+    "zx03312ba",
+    "zx03313ba",
+    "zx03314ba",
+    "zx03316ba"
+   ],
+   "prevMovie": "zx03311ea"
+  },
+  {
+   "batchId": "1022-5",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 8014,
+   "movies": [
+    "zx03318ea",
+    "zx03319ba",
+    "zx03320ba",
+    "zx03320ea"
+   ],
+   "prevMovie": "zx03316ba"
+  },
+  {
+   "batchId": "1022-6",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 7330,
+   "movies": [
+    "zx03321ba",
+    "zx03322ea",
+    "zx03323ba"
+   ],
+   "prevMovie": "zx03320ea"
+  },
+  {
+   "batchId": "1022-7",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 9334,
+   "movies": [
+    "zx03324ba",
+    "zx03324ea",
+    "zx03325ba",
+    "zx03326ba",
+    "zx03327ba"
+   ],
+   "prevMovie": "zx03323ba"
+  },
+  {
+   "batchId": "1022-8",
+   "groupId": 1,
+   "chapterId": 1022,
+   "chapter": "22 Renaissance du Fantastique",
+   "words": 4760,
+   "movies": [
+    "zx03327ea",
+    "zx03328ba"
+   ],
+   "prevMovie": "zx03327ba"
+  },
+  {
+   "batchId": "1023-1",
+   "groupId": 1,
+   "chapterId": 1023,
+   "chapter": "23 Wintry Shackles",
+   "words": 9517,
+   "movies": [
+    "zx03401ba",
+    "zx03402ba",
+    "zx03403ba",
+    "zx03404ba",
+    "zx03405ba",
+    "zx03405ea"
+   ],
+   "prevMovie": "zx03328ba"
+  },
+  {
+   "batchId": "1023-2",
+   "groupId": 1,
+   "chapterId": 1023,
+   "chapter": "23 Wintry Shackles",
+   "words": 7977,
+   "movies": [
+    "zx03406ba",
+    "zx03407ba",
+    "zx03407ea",
+    "zx03408ba",
+    "zx03409ba",
+    "zx03409ea",
+    "zx03410ba"
+   ],
+   "prevMovie": "zx03405ea"
+  },
+  {
+   "batchId": "1023-3",
+   "groupId": 1,
+   "chapterId": 1023,
+   "chapter": "23 Wintry Shackles",
+   "words": 9893,
+   "movies": [
+    "zx03411ba",
+    "zx03411ea",
+    "zx03412ba",
+    "zx03412ea",
+    "zx03413ba",
+    "zx03413ea",
+    "zx03414ba",
+    "zx03414ea",
+    "zx03415ba",
+    "zx03416ba",
+    "zx03416ea"
+   ],
+   "prevMovie": "zx03410ba"
+  },
+  {
+   "batchId": "1023-4",
+   "groupId": 1,
+   "chapterId": 1023,
+   "chapter": "23 Wintry Shackles",
+   "words": 2814,
+   "movies": [
+    "zx03417ba"
+   ],
+   "prevMovie": "zx03416ea"
+  },
+  {
+   "batchId": "1024-1",
+   "groupId": 1,
+   "chapterId": 1024,
+   "chapter": "24 Chaos Unsnarled",
+   "words": 8441,
+   "movies": [
+    "zx03601ba",
+    "zx03602ba",
+    "zx03603ba"
+   ],
+   "prevMovie": "zx03417ba"
+  },
+  {
+   "batchId": "1024-2",
+   "groupId": 1,
+   "chapterId": 1024,
+   "chapter": "24 Chaos Unsnarled",
+   "words": 9572,
+   "movies": [
+    "zx03604ba",
+    "zx03605ba",
+    "zx03605ea",
+    "zx03606ba",
+    "zx03607ba",
+    "zx03608ea",
+    "zx03609ea"
+   ],
+   "prevMovie": "zx03603ba"
+  },
+  {
+   "batchId": "1024-3",
+   "groupId": 1,
+   "chapterId": 1024,
+   "chapter": "24 Chaos Unsnarled",
+   "words": 8707,
+   "movies": [
+    "zx03610ba",
+    "zx03611ba",
+    "zx03612ba",
+    "zx03613ba"
+   ],
+   "prevMovie": "zx03609ea"
+  },
+  {
+   "batchId": "1024-4",
+   "groupId": 1,
+   "chapterId": 1024,
+   "chapter": "24 Chaos Unsnarled",
+   "words": 8881,
+   "movies": [
+    "zx03614ba",
+    "zx03615ba",
+    "zx03615ea",
+    "zx03616ba"
+   ],
+   "prevMovie": "zx03613ba"
+  }
+ ]
+}
