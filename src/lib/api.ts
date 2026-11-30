@@ -45,16 +45,29 @@ export interface MovieData {
 const NOT_FOUND = { ok: false, notFound: true } as const;
 const UNAVAILABLE = { ok: false, notFound: false } as const;
 
+/** Temporary diagnostics: shows in the Vercel runtime logs when the upstream API fails. */
+function logFailure(path: string, detail: string) {
+  console.error(`[huaxu] ${path} failed: ${detail}`);
+}
+
 async function fetchData<T>(path: string): Promise<Loaded<T>> {
   const headers: Record<string, string> = { Accept: "application/json" };
   if (KEY) headers.Authorization = `Bearer ${KEY}`;
   try {
     const res = await fetch(`${BASE}${path}`, { headers, signal: AbortSignal.timeout(TIMEOUT_MS) });
     if (res.status === 404 || res.status === 400) return NOT_FOUND;
-    if (!res.ok) return UNAVAILABLE;
+    if (!res.ok) {
+      const snippet = (await res.text()).slice(0, 200).replace(/\s+/g, " ");
+      logFailure(path, `HTTP ${res.status} server=${res.headers.get("server") ?? "-"} cf-ray=${res.headers.get("cf-ray") ?? "-"} body="${snippet}"`);
+      return UNAVAILABLE;
+    }
     const body = (await res.json()) as { status?: string; data?: T };
-    return body.status === "success" && body.data ? { ok: true, data: body.data } : UNAVAILABLE;
-  } catch {
+    if (body.status === "success" && body.data) return { ok: true, data: body.data };
+    logFailure(path, `unexpected body status=${body.status ?? "-"} hasData=${Boolean(body.data)}`);
+    return UNAVAILABLE;
+  } catch (e) {
+    const reason = e instanceof Error ? `${e.name}: ${e.message}` : String(e);
+    logFailure(path, `exception ${reason}`);
     return UNAVAILABLE;
   }
 }
