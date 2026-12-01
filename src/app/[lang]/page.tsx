@@ -12,6 +12,7 @@ import { getGroupNames, getManifest } from "@/lib/content";
 import { getDict, isLang } from "@/lib/i18n";
 import { localized } from "@/lib/names";
 import { alternates } from "@/lib/seo";
+import { seqQuery } from "@/lib/sequence";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
   const { lang } = await params;
@@ -52,7 +53,7 @@ async function Home({ params }: Pick<PageProps<"/[lang]">, "params">) {
           items={roadmap.flatMap((step, i) =>
             step.chapters.map((c) => ({
               key: `${i}-${c.id}`,
-              href: c.translated ? `/${lang}/story/${c.groupId}/${c.id}` : null,
+              href: c.translated ? `/${lang}/story/${c.groupId}/${c.id}${seqQuery("roadmap")}` : null,
               category: c.groupName,
               code: c.code,
               title: c.title,

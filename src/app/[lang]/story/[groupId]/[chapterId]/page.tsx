@@ -12,6 +12,7 @@ import { getChapterMeta, getGroupNames, getManifest, getSummary } from "@/lib/co
 import { getDict, isLang } from "@/lib/i18n";
 import { localized, stageCode, stageText } from "@/lib/names";
 import { alternates } from "@/lib/seo";
+import { chapterHref, neighbors, seqQuery, sequenceChapters, sequenceLabel, sequenceOf } from "@/lib/sequence";
 import { chapterParams } from "@/lib/static-params";
 
 type Props = PageProps<"/[lang]/story/[groupId]/[chapterId]">;
@@ -32,24 +33,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default function ChapterPage({ params }: Props) {
+export default function ChapterPage({ params, searchParams }: Props) {
   return (
     <Suspense fallback={<ChapterSkeleton />}>
-      <ChapterView params={params} />
+      <ChapterView params={params} searchParams={searchParams} />
     </Suspense>
   );
 }
 
-async function ChapterView({ params }: Pick<Props, "params">) {
+async function ChapterView({ params, searchParams }: Pick<Props, "params" | "searchParams">) {
   const { lang, groupId, chapterId } = await params;
   if (!isLang(lang)) notFound();
+  const seq = sequenceOf((await searchParams).seq);
   const t = getDict(lang);
-  const [r, meta, summary, names, manifest] = await Promise.all([
+  const [r, meta, summary, names, manifest, list] = await Promise.all([
     getChapter(groupId, chapterId),
     getChapterMeta(chapterId),
     getSummary(chapterId),
     getGroupNames(),
     getManifest(),
+    sequenceChapters(seq, groupId),
   ]);
   if (!r.ok && r.notFound) notFound();
   if (!r.ok) {
@@ -68,6 +71,12 @@ async function ChapterView({ params }: Pick<Props, "params">) {
   const groupName = localized(lang, data.group.name, names[groupId]);
   const title = localized(lang, data.chapter.name, meta?.name);
   const base = `/${lang}/story/${groupId}/${chapterId}`;
+  const q = seqQuery(seq);
+  const { prev, next } = neighbors(list, Number(chapterId));
+  const [prevLabel, nextLabel] = await Promise.all([
+    prev ? sequenceLabel(lang, seq, prev) : null,
+    next ? sequenceLabel(lang, seq, next) : null,
+  ]);
 
   return (
     <div className="mx-auto max-w-3xl px-4 pt-8">
@@ -137,7 +146,7 @@ async function ChapterView({ params }: Pick<Props, "params">) {
                   {parts.map((p, i) => (
                     <Link
                       key={p}
-                      href={`${base}/${st[p]}`}
+                      href={`${base}/${st[p]}${q}`}
                       className={`rounded-lg border border-border px-3 py-1.5 text-sm transition-colors hover:border-accent hover:text-accent ${
                         i === 0 ? "after:absolute after:inset-0 after:rounded-xl after:content-['']" : "relative z-10"
                       }`}
@@ -151,6 +160,30 @@ async function ChapterView({ params }: Pick<Props, "params">) {
           );
         })}
       </ol>
+
+      {(prev || next) && (
+        <nav className="mt-10 grid gap-3 sm:grid-cols-2" aria-label={t.episodes}>
+          {prev && prevLabel ? (
+            <Link href={chapterHref(lang, seq, prev)} className="rounded-xl border border-border bg-surface p-4 transition-colors hover:border-accent">
+              <div className="text-xs text-muted">← {t.prevChapter}</div>
+              <div className="mt-1 font-medium leading-snug">{prevLabel}</div>
+            </Link>
+          ) : (
+            <span className="hidden sm:block" />
+          )}
+          {next && nextLabel ? (
+            <Link
+              href={chapterHref(lang, seq, next)}
+              className="rounded-xl border border-border bg-surface p-4 text-right transition-colors hover:border-accent"
+            >
+              <div className="text-xs text-muted">{t.nextChapter} →</div>
+              <div className="mt-1 font-medium leading-snug">{nextLabel}</div>
+            </Link>
+          ) : (
+            <span className="hidden sm:block" />
+          )}
+        </nav>
+      )}
     </div>
   );
 }

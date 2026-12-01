@@ -6,11 +6,12 @@ import { ReadTracker } from "@/components/last-read";
 import { LoadError } from "@/components/load-error";
 import { ReaderSettings } from "@/components/reader-settings";
 import { StoryScript } from "@/components/story-script";
-import { chapterMovies, getChapter, getGroup, getMovie, type Stage } from "@/lib/api";
+import { chapterMovies, getChapter, getMovie, type Stage } from "@/lib/api";
 import { getChapterMeta, getGroupNames, getMovieTranslation, getSpeakers, type ChapterMeta } from "@/lib/content";
 import { getDict, isLang, type Dict, type Lang } from "@/lib/i18n";
 import { localized, stageCode, stageText } from "@/lib/names";
 import { alternates } from "@/lib/seo";
+import { chapterHref, neighbors, seqQuery, sequenceChapters, sequenceLabel, sequenceOf } from "@/lib/sequence";
 import { movieParams } from "@/lib/static-params";
 import { flowUnits } from "@/lib/story/flow";
 import { HIDDEN_TEXT } from "@/lib/story/units";
@@ -45,25 +46,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default function ReaderPage({ params }: Props) {
+export default function ReaderPage({ params, searchParams }: Props) {
   return (
     <Suspense fallback={<ReaderSkeleton />}>
-      <Reader params={params} />
+      <Reader params={params} searchParams={searchParams} />
     </Suspense>
   );
 }
 
-async function Reader({ params }: Pick<Props, "params">) {
+async function Reader({ params, searchParams }: Pick<Props, "params" | "searchParams">) {
   const { lang, groupId, chapterId, movieId } = await params;
   if (!isLang(lang)) notFound();
+  const seq = sequenceOf((await searchParams).seq);
+  const q = seqQuery(seq);
   const t = getDict(lang);
 
-  const [chapterRes, movieRes, meta, names, groupRes] = await Promise.all([
+  const [chapterRes, movieRes, meta, names, list] = await Promise.all([
     getChapter(groupId, chapterId),
     getMovie(movieId),
     getChapterMeta(chapterId),
     getGroupNames(),
-    getGroup(groupId),
+    sequenceChapters(seq, groupId),
   ]);
   if (!chapterRes.ok && chapterRes.notFound) notFound();
   if (!chapterRes.ok) {
@@ -90,15 +93,14 @@ async function Reader({ params }: Pick<Props, "params">) {
   const groupName = localized(lang, data.group.name, names[groupId]);
   const base = `/${lang}/story/${groupId}/${chapterId}`;
 
-  const prev = index > 0 ? { href: `${base}/${order[index - 1].movieId}`, label: episodeLabel(lang, t, meta, order[index - 1].stage, order[index - 1].part) } : null;
+  const prev = index > 0 ? { href: `${base}/${order[index - 1].movieId}${q}`, label: episodeLabel(lang, t, meta, order[index - 1].stage, order[index - 1].part) } : null;
   const next =
     index < order.length - 1
-      ? { href: `${base}/${order[index + 1].movieId}`, label: episodeLabel(lang, t, meta, order[index + 1].stage, order[index + 1].part) }
+      ? { href: `${base}/${order[index + 1].movieId}${q}`, label: episodeLabel(lang, t, meta, order[index + 1].stage, order[index + 1].part) }
       : null;
-  const chapters = groupRes.ok ? groupRes.data.chapters : [];
-  const chapterIdx = chapters.findIndex((c) => String(c.id) === chapterId);
-  const nextChapter = !next && chapterIdx >= 0 ? chapters[chapterIdx + 1] : undefined;
-  const nextChapterMeta = nextChapter ? await getChapterMeta(nextChapter.id) : null;
+  // After the last episode of a chapter, "next" is the next chapter in the sequence the reader came from.
+  const nextChapter = next ? null : neighbors(list, Number(chapterId)).next;
+  const nextChapterLabel = nextChapter ? await sequenceLabel(lang, seq, nextChapter) : null;
 
   const blocks = movieRes.ok ? movieRes.data.blocks : [];
   // Lines with letters are published as HIDDEN_TEXT; only their translation can show them.
@@ -117,7 +119,7 @@ async function Reader({ params }: Pick<Props, "params">) {
       />
 
       <div className="sticky top-14 z-20 -mx-4 flex items-center gap-3 border-b border-border bg-bg/90 px-4 py-2 backdrop-blur">
-        <Link href={base} className="flex min-w-0 items-center gap-1.5 text-sm text-muted hover:text-text" title={t.backToChapter}>
+        <Link href={`${base}${q}`} className="flex min-w-0 items-center gap-1.5 text-sm text-muted hover:text-text" title={t.backToChapter}>
           <span aria-hidden="true">←</span>
           <span className="truncate">{chapterName.name}</span>
         </Link>
@@ -194,16 +196,16 @@ async function Reader({ params }: Pick<Props, "params">) {
             <div className="text-xs text-muted">{t.nextEpisode} →</div>
             <div className="mt-1 font-medium leading-snug">{next.label}</div>
           </Link>
-        ) : nextChapter ? (
+        ) : nextChapter && nextChapterLabel ? (
           <Link
-            href={`/${lang}/story/${groupId}/${nextChapter.id}`}
+            href={chapterHref(lang, seq, nextChapter)}
             className="rounded-xl border border-border bg-surface p-4 text-right transition-colors hover:border-accent"
           >
             <div className="text-xs text-muted">{t.nextChapter} →</div>
-            <div className="mt-1 font-medium leading-snug">{localized(lang, nextChapter.name, nextChapterMeta?.name).name}</div>
+            <div className="mt-1 font-medium leading-snug">{nextChapterLabel}</div>
           </Link>
         ) : (
-          <Link href={base} className="rounded-xl border border-border bg-surface p-4 text-right transition-colors hover:border-accent">
+          <Link href={`${base}${q}`} className="rounded-xl border border-border bg-surface p-4 text-right transition-colors hover:border-accent">
             <div className="text-xs text-muted">{t.backToChapter} →</div>
             <div className="mt-1 font-medium leading-snug">{chapterName.name}</div>
           </Link>
