@@ -1,0 +1,246 @@
+{
+ "batches": [
+  {
+   "batchId": "13001-1",
+   "groupId": "14",
+   "chapterId": 13001,
+   "chapter": "Recitativo di Fantasia",
+   "words": 8241,
+   "movies": [
+    "zx02401ba",
+    "zx02401ea",
+    "zx02401bb",
+    "zx02401eb",
+    "zx02401ec",
+    "zx02420bd"
+   ],
+   "prevMovie": null
+  },
+  {
+   "batchId": "13001-2",
+   "groupId": "14",
+   "chapterId": 13001,
+   "chapter": "Recitativo di Fantasia",
+   "words": 6114,
+   "movies": [
+    "zx02401ed",
+    "zx02401ee"
+   ],
+   "prevMovie": "zx02420bd"
+  },
+  {
+   "batchId": "14001-1",
+   "groupId": "14",
+   "chapterId": 14001,
+   "chapter": "ER00 Reveries with a Whale",
+   "words": 8460,
+   "movies": [
+    "zx02501ba",
+    "zx02501ea",
+    "zx02502ba",
+    "zx02502ea",
+    "zx02503ba",
+    "zx02503ea",
+    "zx02504ba",
+    "zx02504ea",
+    "zx02505ba",
+    "zx02505ea"
+   ],
+   "prevMovie": "zx02401ee"
+  },
+  {
+   "batchId": "14001-2",
+   "groupId": "14",
+   "chapterId": 14001,
+   "chapter": "ER00 Reveries with a Whale",
+   "words": 4922,
+   "movies": [
+    "zx02506ba",
+    "zx02507ba",
+    "zx02507ea",
+    "zx02508ba",
+    "zx02509ea",
+    "zx02510ba"
+   ],
+   "prevMovie": "zx02505ea"
+  },
+  {
+   "batchId": "14002-1",
+   "groupId": "14",
+   "chapterId": 14002,
+   "chapter": "ER01 The Ark Beyond",
+   "words": 9297,
+   "movies": [
+    "zx02701ba",
+    "zx02702ba",
+    "zx02703ba",
+    "zx02703ea",
+    "zx02704ba",
+    "zx02705ba",
+    "zx02705ea",
+    "zx02706ba",
+    "zx02706ea"
+   ],
+   "prevMovie": "zx02510ba"
+  },
+  {
+   "batchId": "14002-2",
+   "groupId": "14",
+   "chapterId": 14002,
+   "chapter": "ER01 The Ark Beyond",
+   "words": 9709,
+   "movies": [
+    "zx02707ba",
+    "zx02708ba",
+    "zx02708ea",
+    "zx02709ba",
+    "zx02710ba",
+    "zx02710ea",
+    "zx02711ba",
+    "zx02712ba",
+    "zx02712ea",
+    "zx02713ba"
+   ],
+   "prevMovie": "zx02706ea"
+  },
+  {
+   "batchId": "14002-3",
+   "groupId": "14",
+   "chapterId": 14002,
+   "chapter": "ER01 The Ark Beyond",
+   "words": 1349,
+   "movies": [
+    "zx02713ea",
+    "zx02714ba"
+   ],
+   "prevMovie": "zx02713ba"
+  },
+  {
+   "batchId": "14003-1",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 9226,
+   "movies": [
+    "zx02901ba",
+    "zx02902ba",
+    "zx02903ba"
+   ],
+   "prevMovie": "zx02714ba"
+  },
+  {
+   "batchId": "14003-2",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 6549,
+   "movies": [
+    "zx02904ba",
+    "zx02904ea",
+    "zx02905ba"
+   ],
+   "prevMovie": "zx02903ba"
+  },
+  {
+   "batchId": "14003-3",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 8392,
+   "movies": [
+    "zx02906ba",
+    "zx02907ba"
+   ],
+   "prevMovie": "zx02905ba"
+  },
+  {
+   "batchId": "14003-4",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 7768,
+   "movies": [
+    "zx02908ba",
+    "zx02909ba"
+   ],
+   "prevMovie": "zx02907ba"
+  },
+  {
+   "batchId": "14003-5",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 8706,
+   "movies": [
+    "zx02910ba",
+    "zx02911ba"
+   ],
+   "prevMovie": "zx02909ba"
+  },
+  {
+   "batchId": "14003-6",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 7808,
+   "movies": [
+    "zx02912ba",
+    "zx02912ea",
+    "zx02913ba",
+    "zx02914ba",
+    "zx02914ea"
+   ],
+   "prevMovie": "zx02911ba"
+  },
+  {
+   "batchId": "14003-7",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 9726,
+   "movies": [
+    "zx02915ba",
+    "zx02916ba"
+   ],
+   "prevMovie": "zx02914ea"
+  },
+  {
+   "batchId": "14003-8",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 7514,
+   "movies": [
+    "zx02917ba",
+    "zx02918ba",
+    "zx02918ea"
+   ],
+   "prevMovie": "zx02916ba"
+  },
+  {
+   "batchId": "14003-9",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 8713,
+   "movies": [
+    "zx02919ba",
+    "zx02920ba"
+   ],
+   "prevMovie": "zx02918ea"
+  },
+  {
+   "batchId": "14003-10",
+   "groupId": "14",
+   "chapterId": 14003,
+   "chapter": "ER02 Cinder Burns",
+   "words": 7907,
+   "movies": [
+    "zx02921ba",
+    "zx02923ea",
+    "zx02924ba"
+   ],
+   "prevMovie": "zx02920ba"
+  }
+ ]
+}

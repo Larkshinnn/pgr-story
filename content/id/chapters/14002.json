@@ -1,0 +1,62 @@
+{
+  "id": 14002,
+  "name": "ER01 Bahtera di Seberang",
+  "stages": {
+    "1400201": {
+      "name": "Masa Kecil",
+      "description": "Salam. Aku adalah Mesin Perawat Heuristik Kecerdasan Buatan-Alpha."
+    },
+    "1400202": {
+      "name": "Wahyu",
+      "description": "Menurut catatan, manusia cenderung mengembangkan pendapat negatif yang subjektif tentang hal-hal di luar kendali mereka. Lukisanmu sangat istimewa, tapi bukan berarti itu tak bermakna."
+    },
+    "1400203": {
+      "name": "Kelahiran Kedua",
+      "description": "Tolong... temukan dia... lindungi dia..."
+    },
+    "1400204": {
+      "name": "Pencarian Keputusasaan",
+      "description": "Sosok sang wanita tenggelam dalam lautan kaum Corrupted."
+    },
+    "1400205": {
+      "name": "Kebangkitan",
+      "description": "Dunia tempat aku terbangun sudah tak lagi sama seperti dulu."
+    },
+    "1400206": {
+      "name": "Persembahan untuk 'Sang Bijak'",
+      "description": "'Maukah kau mengembalikan edisi Space Knight: Dawnbreak itu?'"
+    },
+    "1400207": {
+      "name": "Perjalanan Sendiri",
+      "description": "Mesin-mesin di Bumi adalah barang-barang yang ditinggalkan manusia. Sejak itu mereka... terus mencari makna keberadaan mereka."
+    },
+    "1400208": {
+      "name": "Kereta Perang",
+      "description": "Tapi karena kau juga kerabat kami yang sedang mengejar kebangkitan, kau bisa bergabung dengan Gereja Machina kami."
+    },
+    "1400209": {
+      "name": "Gereja Machina",
+      "description": "Mesin-mesin yang tercerahkan ini seperti bayi yang baru lahir. Mereka tidak mengerti apa itu 'penciptaan'. Mereka hanya meniru apa yang dilakukan manusia dan mengikuti jejak mereka."
+    },
+    "1400210": {
+      "name": "Ancaman Merah",
+      "description": "Mereka belajar apa itu 'takut'. Mereka hanya ingin mencari rumah baru."
+    },
+    "1400211": {
+      "name": "Kapal Antariksa Berdebu",
+      "description": "Karena Sang Bijak belum datang, menjadi tanggung jawab 'Gear' untuk memilih masa depan bagi para mesin."
+    },
+    "1400212": {
+      "name": "Pilihan para Mechanoid",
+      "description": "Cinta seorang mesin terbebas dari belenggu pemrograman. Kebaikan dan kasih sayang manusia telah membukakan jalan menuju masa depan bagi para mesin."
+    },
+    "1400213": {
+      "name": "Menuju Cahaya",
+      "description": "Meski Haicma tidak mengenal Nanami, Nanami mengingat semua temannya dan tak akan membiarkan mereka berakhir tragis seperti itu."
+    },
+    "1400214": {
+      "name": "Kembali di Jalan",
+      "description": "Selanjutnya, ini perjalanan kita bersama."
+    }
+  }
+}

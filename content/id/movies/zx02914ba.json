@@ -1,0 +1,34 @@
+{
+  "id": "zx02914ba",
+  "lines": {
+    "3": "Bella Bethe...",
+    "4": "Hari itu Noan juga sedang mencari bantuan dari sebuah basis, sama seperti sekarang, tapi...",
+    "10": "Keterlibatan lebih jauh hanya akan membahayakan basis ini. Menjual senjata kepada kalian adalah batas kami.",
+    "17": "Kapten Rachel juga sudah mencoba meminta bantuan ke banyak basis, tapi kebanyakan dari mereka hampir tidak bisa mengurus diri sendiri.",
+    "18": "Apa yang terjadi di kamp Bella? Kenapa dia sekarang ada di dalam Red Tide?",
+    "23": "Kemarilah... Aku akan... memberitahumu...",
+    "25": "Jangan pergi.",
+    "30": "Maaf, tapi orang-orang di Medical Center 09 masih menunggu aku.",
+    "31": "Dia tahu tidak bisa tinggal di sini karena masa lalunya. Meski ingin mencari jawaban atas banyak pertanyaan di dalam Red Tide, dia harus pergi sekarang.",
+    "32": "...Sampai jumpa lagi, Bella.",
+    "33": "Sejak kapan dia berhenti memanggil gadis itu \"Bethe\"? Noan tidak punya waktu untuk memikirkannya.",
+    "35": "Dia hanya memanggilnya dengan cara yang sudah akrab baginya sebelum bergegas pergi menuju basis terdekat."
+  },
+  "speakers": {
+    "Red Tide Projection": "Proyeksi Red Tide"
+  },
+  "src": {
+    "3": "e112c643",
+    "4": "cbca8d83",
+    "10": "386aae75",
+    "17": "efa6f957",
+    "18": "d74ebc46",
+    "23": "6d067939",
+    "25": "a63132f9",
+    "30": "43b6445b",
+    "31": "b33e3028",
+    "32": "ad2db014",
+    "33": "dd389561",
+    "35": "174467e4"
+  }
+}

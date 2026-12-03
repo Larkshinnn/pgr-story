@@ -1,0 +1,46 @@
+{
+  "id": 14001,
+  "name": "ER00 Lamunan Bersama Paus",
+  "stages": {
+    "1400101": {
+      "name": "Omong Kosong yang Masuk Akal",
+      "description": "Apa yang berputar akan kembali berputar. Satu-satunya yang tetap hanyalah perubahan."
+    },
+    "1400102": {
+      "name": "Makhluk Surgawi",
+      "description": "Saat ia menenangkan pikiran untuk mendengarkan, masih terdengar samar-samar lonceng dan nyanyian dari masa lampau."
+    },
+    "1400103": {
+      "name": "Tolong 'Suka' Aku",
+      "description": "Hmm... Kenapa mereka kelihatan marah?"
+    },
+    "1400104": {
+      "name": "Punggung Bukit yang Tak Teratasi",
+      "description": "Tak seorang pun boleh mencari Big Fish."
+    },
+    "1400105": {
+      "name": "Kembang Api",
+      "description": "Kembang api meledak di langit malam dan membuat kerumunan bersemangat, membawa perayaan ke puncaknya."
+    },
+    "1400106": {
+      "name": "Reuni",
+      "description": "Yang terjadi sekarang persis seperti yang pernah terjadi dahulu."
+    },
+    "1400107": {
+      "name": "Kepulangan",
+      "description": "Kini saatnya bagi mereka yang jauh dari rumah untuk kembali."
+    },
+    "1400108": {
+      "name": "Kembali Lagi",
+      "description": "Kami adalah para Gung-hoer."
+    },
+    "1400109": {
+      "name": "Vox dari Kejauhan",
+      "description": "Teriakan paus terdengar dari kejauhan, melewati awan, atap-atap, dan kerumunan yang riuh."
+    },
+    "1400110": {
+      "name": "Awal Musim Semi",
+      "description": "Hmm... Perjalanan seribu mil dimulai dengan satu langkah! Ayo berangkat!"
+    }
+  }
+}
